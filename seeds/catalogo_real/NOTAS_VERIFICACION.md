@@ -43,6 +43,61 @@ resultados durante la extracción. Sus relaciones se cargan con
 `revision_manual=1` en vez de reconstruirse de forma puramente
 automática, tal como documenta el Anexo A.3.
 
+## Resultados de aprendizaje globales (Anexo A.2) — tarea 2.6
+
+`resultados_aprendizaje.csv` contiene los **26 resultados globales**
+verificados manualmente contra el Anexo A.2 de `design.md`. Este fichero
+es la fuente de verdad que carga `backend/app/db/seed_catalogo_real.py` y
+la que debe usar la comparación final de la tarea 2.6. Su contenido para
+HAB1, COMP2 y COMP4 (ver abajo) es correcto y no se modifica por esta
+nota.
+
+### Discrepancia esperada frente al verificador automático (HAB1, COMP2, COMP4)
+
+Al ejecutar la comparación final de la tarea 2.6 contra
+`docs/fuentes/texto/F2_resultados_aprendizaje.txt`, el verificador
+reconstruye el `texto` de tres resultados globales con errores, por la
+**misma clase de limitación del extractor de texto ya documentada más
+arriba para las guías F3** (`docs/fuentes/extract_pdf_text.py` rompe una
+palabra entre dos líneas sin dejar un guion visible, y la deshifenación
+del verificador solo sabe unir una línea que termina en `-` literal con
+la siguiente): no es una categoría nueva de problema, es el mismo gap ya
+conocido, detectado ahora también en F2.
+
+- **HAB1**: en el texto extraído, la línea 51 termina en "...t\351c" y la
+  línea 52 empieza con "nicas matem\341ticas..." (sin guion visible al
+  final de la línea 51). El verificador reconstruye "téc nicas" (palabra
+  rota, con un espacio de más) porque solo deshifena cuando hay un `-`
+  literal. El texto correcto, ya verificado en el CSV, es "...aplicar de
+  forma metodológica **técnicas** matemáticas...".
+- **COMP2**: el texto está partido en varias líneas ("...ingeniería
+  end-" / "to" / "-" / "end desde el ámbito..."). El verificador solo
+  sabe unir un único salto de línea con guion, no una secuencia de 3+
+  líneas, por lo que reconstruye "endto end" (pierde el guion correcto y
+  añade un espacio incorrecto). El texto correcto, ya verificado en el
+  CSV, es "...proyectos de ingeniería **end-to-end** desde...", donde
+  "end-to-end" es un compuesto inglés y el guion debe conservarse.
+- **COMP4**: la línea termina en "...entornos on-" y la siguiente
+  continúa con "site y cloud...". El verificador trata todo guion de fin
+  de línea como un corte de palabra a eliminar, por lo que reconstruye
+  "onsite" (elimina el guion). Aquí el guion no es un corte de palabra:
+  "on-site" es un compuesto inglés y el guion es léxico, debe
+  conservarse. El texto correcto, ya verificado en el CSV, es
+  "...en entornos **on-site** y cloud...".
+
+En los tres casos, el `resultados_aprendizaje.csv` ya contiene el texto
+correcto y verificado manualmente; la discrepancia la produce el
+reconstructor automático del verificador, no el seed. Por eso, en la
+sección "resultados_globales" de la comparación final, una discrepancia
+de campo `"texto"` para exactamente los códigos `HAB1`, `COMP2` y
+`COMP4` **no debe bloquear** el comando único de seed: se registra como
+"advertencia esperada" (nunca en silencio), igual que las discrepancias
+de "relaciones" descritas arriba. Cualquier otra discrepancia en
+"resultados_globales" (otro código, estas mismas filas con un campo
+distinto de `"texto"`, o una discrepancia de existencia) sigue
+bloqueando como antes: no se trata de relajar la regla en general, sino
+de acotar una excepción cerrada y explícita a estos tres códigos.
+
 ## Resultados propios de asignatura (`resultado_asignatura`)
 
 El Anexo A.3 solo da el ejemplo completo de los 5 resultados propios de

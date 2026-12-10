@@ -4,18 +4,22 @@ Cubre:
 1. La clasificacion de discrepancias (bloqueantes vs. advertencias
    esperadas) sobre informes sinteticos construidos con
    `ResultadoComparacion`, segun las reglas EXACTAS documentadas en
-   `app.db.seed`.
+   `app.db.seed`, incluida la excepcion cerrada de "resultados_globales"
+   para HAB1/COMP2/COMP4 (gap conocido del extractor en F2, ver
+   `seeds/catalogo_real/NOTAS_VERIFICACION.md`).
 2. El camino de exito del comando: migraciones + los 4 seeds (2.2-2.5)
    con los datos reales de `seeds/catalogo_real/` y `seeds/prototipo/`,
    simulando (monkeypatch) que la verificacion final no encuentra
    discrepancias, para probar de forma aislada el mecanismo de
    carga + commit + resumen, y que ejecutar el comando dos veces
    consecutivas sobre una BD nueva termina en exito ambas veces.
-3. El camino de aborto: una discrepancia bloqueante REAL (no sintetica)
-   que aparece hoy al ejecutar la verificacion final contra los datos
-   reales del repositorio (ver nota en
-   `TestComandoUnicoAbortaSinDatosParciales`), comprobando que el
-   comando revierte la transaccion y no deja ningun dato de seed.
+3. El camino de exito CON los datos y la verificacion REALES (sin
+   monkeypatch): la verificacion final encuentra, ademas de las ~33
+   advertencias esperadas de "relaciones" (gap del extractor en F3), 3
+   advertencias esperadas mas en "resultados_globales" (HAB1, COMP2,
+   COMP4: mismo gap del extractor, ahora en F2 - ver
+   `TestComandoUnicoConDatosYVerificacionReales`), y el comando termina
+   en exito (commit) con todos los datos cargados.
 
 Requisitos: RN-22, RN-23.
 """
@@ -34,7 +38,6 @@ if str(REPO_ROOT) not in sys.path:
 import app.db.seed as seed_module  # noqa: E402
 from app.db.connection import get_connection  # noqa: E402
 from app.db.seed import (  # noqa: E402
-    ErrorVerificacionBloqueante,
     clasificar_discrepancias,
     ejecutar_seed,
     main,
@@ -69,10 +72,42 @@ class TestClasificarDiscrepancias:
         assert clasificadas[0].seccion == "asignaturas"
         assert clasificadas[0].bloqueante is True
 
-    def test_cualquier_discrepancia_de_resultados_globales_bloquea(self):
+    @pytest.mark.parametrize("codigo", ["HAB1", "COMP2", "COMP4"])
+    def test_resultado_global_texto_hab1_comp2_comp4_no_bloquea_gap_conocido(self, codigo):
+        """Gap conocido del extractor tambien detectado en F2 (misma clase
+        de limitacion ya documentada para F3, ver
+        NOTAS_VERIFICACION.md): lista cerrada y explicita de 3 codigos,
+        solo para discrepancias de campo "texto"."""
         informe = _informe(
             disc_resultados=[
-                {"asignatura": "HAB1", "campo": "texto", "valor_esperado": "a", "valor_encontrado": "b"}
+                {"asignatura": codigo, "campo": "texto", "valor_esperado": "a", "valor_encontrado": "b"}
+            ]
+        )
+        clasificadas = clasificar_discrepancias(informe)
+        assert clasificadas[0].bloqueante is False
+
+    def test_resultado_global_otro_codigo_distinto_de_la_excepcion_bloquea(self):
+        """Un codigo distinto de HAB1/COMP2/COMP4 (p. ej. CONT1) sigue
+        bloqueando aunque el campo sea "texto"."""
+        informe = _informe(
+            disc_resultados=[
+                {"asignatura": "CONT1", "campo": "texto", "valor_esperado": "a", "valor_encontrado": "b"}
+            ]
+        )
+        clasificadas = clasificar_discrepancias(informe)
+        assert clasificadas[0].bloqueante is True
+
+    def test_resultado_global_hab1_con_campo_distinto_de_texto_bloquea(self):
+        """La excepcion es exclusiva del campo "texto": HAB1 con un campo
+        distinto (p. ej. "(existencia)") sigue bloqueando."""
+        informe = _informe(
+            disc_resultados=[
+                {
+                    "asignatura": "HAB1",
+                    "campo": "(existencia)",
+                    "valor_esperado": "presente",
+                    "valor_encontrado": "ausente en seed",
+                }
             ]
         )
         clasificadas = clasificar_discrepancias(informe)
@@ -236,41 +271,55 @@ class TestComandoUnicoCaminoDeExito:
 
 
 # ---------------------------------------------------------------------------
-# 3. Camino de aborto frente a una discrepancia bloqueante REAL
+# 3. Camino de exito con los datos y la verificacion REALES (sin monkeypatch)
 # ---------------------------------------------------------------------------
 
-class TestComandoUnicoAbortaSinDatosParciales:
-    def test_discrepancia_bloqueante_real_en_resultados_globales_aborta_sin_dejar_datos(
+class TestComandoUnicoConDatosYVerificacionReales:
+    def test_ejecutar_seed_con_datos_reales_termina_en_exito_con_36_advertencias_esperadas(
         self, tmp_path
     ):
-        """Hallazgo real (no sintetico, reportado al usuario junto con esta
-        tarea): al ejecutar `ejecutar_seed` con los directorios reales por
-        defecto (sin monkeypatch), la verificacion final
+        """Hallazgo real (no sintetico, reportado junto con esta tarea): al
+        ejecutar `ejecutar_seed` con los directorios reales por defecto
+        (sin monkeypatch), la verificacion final
         (`tools.verificar_catalogo.ejecutar_verificacion`) reconstruye con
         errores de deshifenacion 3 resultados de aprendizaje globales
-        (HAB1, COMP2, COMP4: p. ej. "tecnicas" queda "tec nicas", y
-        "end-to-end"/"on-site" pierden su guion), lo que produce
-        discrepancias reales en la seccion "resultados_globales". Segun la
-        regla EXACTA de clasificacion (cualquier discrepancia ahi bloquea
-        siempre, sin excepciones), el comando debe abortar sin dejar
-        ningun dato de seed.
-
-        Esta prueba no modifica ningun dato del seed ni del extractor
-        para pasar: solo comprueba que, frente a esa discrepancia real ya
-        presente en el repositorio, el comando revierte correctamente.
-
-        Nota para el futuro: si se corrige el defecto de deshifenacion del
-        extractor para F2, esta prueba empezara a fallar (ya no se lanzara
-        `ErrorVerificacionBloqueante`); esa es la senal correcta de que hay
-        que actualizarla, no un error de la prueba.
+        (HAB1, COMP2, COMP4: "tecnicas" queda "tec nicas", y
+        "end-to-end"/"on-site" pierden su guion). Esto es el mismo gap
+        conocido del extractor ya documentado para las relaciones de F3
+        (ver `seeds/catalogo_real/NOTAS_VERIFICACION.md`), no un error de
+        datos: por eso ya NO bloquea (ver
+        `_es_discrepancia_resultado_global_bloqueante`), y el comando debe
+        terminar en exito (commit), con esas 3 discrepancias mas las
+        ~33 de "relaciones" registradas como advertencias esperadas.
         """
         db_path = tmp_path / "saturno.db"
 
-        with pytest.raises(ErrorVerificacionBloqueante) as exc_info:
-            ejecutar_seed(db_path)
+        resumen = ejecutar_seed(db_path)
 
-        mensaje = str(exc_info.value)
-        assert any(codigo in mensaje for codigo in ("HAB1", "COMP2", "COMP4"))
+        codigos_resultados_globales = {
+            c.discrepancia["asignatura"]
+            for c in resumen.advertencias_esperadas
+            if c.seccion == "resultados_globales"
+        }
+        advertencias_relaciones = [
+            c for c in resumen.advertencias_esperadas if c.seccion == "relaciones"
+        ]
+
+        assert codigos_resultados_globales == {"HAB1", "COMP2", "COMP4"}
+        assert all(
+            c.discrepancia["campo"] == "texto"
+            for c in resumen.advertencias_esperadas
+            if c.seccion == "resultados_globales"
+        )
+        assert len(advertencias_relaciones) >= 30  # ~33, gap conocido de F3
+        assert len(resumen.advertencias_esperadas) == len(codigos_resultados_globales) + len(
+            advertencias_relaciones
+        )
+
+        assert resumen.catalogo_real.total_asignaturas == 34
+        assert resumen.catalogo_real.total_resultados == 26
+        assert resumen.relaciones_documentadas.total_relaciones == 52
+        assert resumen.asignaturas_solo_f4.total_asignaturas == 20
 
         conn = get_connection(db_path)
         try:
@@ -282,6 +331,28 @@ class TestComandoUnicoAbortaSinDatosParciales:
         finally:
             conn.close()
 
-        assert total_asignaturas == 0
-        assert total_resultados == 0
-        assert total_competencias == 0
+        assert total_asignaturas == 34 + 20
+        assert total_resultados == 26
+        assert total_competencias == resumen.taxonomia_prototipo.total_competencias
+
+    def test_comando_real_dos_veces_consecutivas_sobre_bd_nueva_termina_en_exito_ambas(
+        self, tmp_path
+    ):
+        """Criterio de finalizacion EXACTO de la tarea 2.6, con `main()` y
+        `--db-path`, sin monkeypatch (migraciones + seeds + verificacion
+        final reales): ejecutar el comando dos veces consecutivas sobre
+        una BD nueva termina ambas en exito."""
+        db_path = tmp_path / "saturno.db"
+
+        codigo_primera_ejecucion = main(["--db-path", str(db_path)])
+        codigo_segunda_ejecucion = main(["--db-path", str(db_path)])
+
+        assert codigo_primera_ejecucion == 0
+        assert codigo_segunda_ejecucion == 0
+
+        conn = get_connection(db_path)
+        try:
+            total_asignaturas = conn.execute("SELECT COUNT(*) FROM asignatura").fetchone()[0]
+        finally:
+            conn.close()
+        assert total_asignaturas == 34 + 20

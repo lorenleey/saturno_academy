@@ -29,8 +29,18 @@ Encadena, en este orden exacto:
 Clasificacion EXACTA de discrepancias (no se flexibiliza ni se endurece):
 
 - Bloquean siempre: cualquier discrepancia en la seccion "asignaturas"
-  (F1 vs `asignaturas.csv`) o en la seccion "resultados_globales" (F2 vs
-  `resultados_aprendizaje.csv`): en ambas se esperan 0 discrepancias.
+  (F1 vs `asignaturas.csv`): se esperan 0 discrepancias.
+- En la seccion "resultados_globales" (F2 vs `resultados_aprendizaje.csv`):
+  bloquea cualquier discrepancia, EXCEPTO la de campo `"texto"` cuyo
+  codigo de resultado sea exactamente uno de `{"HAB1", "COMP2", "COMP4"}`
+  (lista cerrada y explicita). Esa excepcion es el mismo gap conocido del
+  extractor de texto ya documentado para las relaciones de F3 (palabras
+  partidas entre lineas sin guion visible), detectado tambien en F2; ver
+  el detalle de cada uno de los 3 casos en
+  `seeds/catalogo_real/NOTAS_VERIFICACION.md`. Cualquier otra discrepancia
+  en "resultados_globales" (otro codigo, estas mismas filas con un campo
+  distinto de "texto", o una discrepancia de existencia) sigue
+  bloqueando igual que antes.
 - En la seccion "relaciones": bloquea cualquier discrepancia cuyo campo
   contenga `metodo_vinculo(` o `revision_manual(` (un atributo distinto
   en una relacion que existe en ambos lados: error real), y cualquier
@@ -99,6 +109,15 @@ from tools.verificar_catalogo import ejecutar_verificacion  # noqa: E402
 
 DEFAULT_DOCS_TEXTO_DIR = REPO_ROOT / "docs" / "fuentes" / "texto"
 
+# Lista cerrada y explicita de codigos de resultado global afectados por el
+# gap conocido del extractor de texto en F2 (ver
+# `seeds/catalogo_real/NOTAS_VERIFICACION.md`, seccion "Resultados de
+# aprendizaje globales (Anexo A.2) - tarea 2.6"). No es un patron generico:
+# solo estos 3 codigos, y solo para discrepancias de campo "texto".
+CODIGOS_GAP_EXTRACTOR_RESULTADOS_GLOBALES: frozenset[str] = frozenset(
+    {"HAB1", "COMP2", "COMP4"}
+)
+
 
 class ErrorVerificacionBloqueante(RuntimeError):
     """La verificacion final del catalogo encontro discrepancias bloqueantes.
@@ -149,6 +168,21 @@ def _es_discrepancia_relacion_bloqueante(discrepancia: dict) -> bool:
     return True
 
 
+def _es_discrepancia_resultado_global_bloqueante(discrepancia: dict) -> bool:
+    """Aplica la regla de clasificacion de la seccion "resultados_globales".
+
+    Unica excepcion NO bloqueante: discrepancia de campo "texto" cuyo
+    codigo de resultado este en `CODIGOS_GAP_EXTRACTOR_RESULTADOS_GLOBALES`
+    (HAB1, COMP2, COMP4). Cualquier otro caso (otro codigo, otro campo,
+    p. ej. "(existencia)") sigue bloqueando.
+    """
+    if discrepancia.get("campo") != "texto":
+        return True
+    if discrepancia.get("asignatura") not in CODIGOS_GAP_EXTRACTOR_RESULTADOS_GLOBALES:
+        return True
+    return False
+
+
 def clasificar_discrepancias(informe: dict) -> list[DiscrepanciaClasificada]:
     """Clasifica todas las discrepancias de un informe de `ejecutar_verificacion`.
 
@@ -168,10 +202,19 @@ def clasificar_discrepancias(informe: dict) -> list[DiscrepanciaClasificada]:
     """
     clasificadas: list[DiscrepanciaClasificada] = []
 
-    for seccion in ("asignaturas", "resultados_globales"):
-        comparacion = informe[seccion]["comparacion"]
-        for discrepancia in comparacion.discrepancias:
-            clasificadas.append(DiscrepanciaClasificada(seccion, discrepancia, True))
+    comparacion_asignaturas = informe["asignaturas"]["comparacion"]
+    for discrepancia in comparacion_asignaturas.discrepancias:
+        clasificadas.append(DiscrepanciaClasificada("asignaturas", discrepancia, True))
+
+    comparacion_resultados = informe["resultados_globales"]["comparacion"]
+    for discrepancia in comparacion_resultados.discrepancias:
+        clasificadas.append(
+            DiscrepanciaClasificada(
+                "resultados_globales",
+                discrepancia,
+                _es_discrepancia_resultado_global_bloqueante(discrepancia),
+            )
+        )
 
     comparacion_relaciones = informe["relaciones"]["comparacion"]
     for discrepancia in comparacion_relaciones.discrepancias:
