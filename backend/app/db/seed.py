@@ -1,0 +1,370 @@
+"""Comando unico de seed del Sistema 01 (Saturno Academy UFV) (tarea 2.6).
+
+Encadena, en este orden exacto:
+
+1. Aplica las migraciones 001-007 (`app.db.migrate.run_migrations`).
+2. Carga, dentro de una unica transaccion SQLite, los seeds de las tareas
+   2.2-2.5, en este orden (2.3 y 2.4 dependen de que 2.2 ya haya insertado
+   el grado y las asignaturas):
+   - `seed_catalogo_real` (2.2): grado, 34 asignaturas 1o-3o, 26 resultados
+     globales.
+   - `seed_relaciones_documentadas` (2.3): 52 relaciones documentadas +
+     resultados propios de asignatura.
+   - `seed_asignaturas_solo_f4` (2.4): 20 asignaturas solo-F4.
+   - `seed_taxonomia_prototipo` (2.5): competencias del prototipo + reglas
+     de inferencia.
+3. Antes de hacer commit, ejecuta la verificacion final de
+   `tools.verificar_catalogo.ejecutar_verificacion` (construida en la
+   tarea 2.1) contra `seeds/catalogo_real/` y `docs/fuentes/texto/`.
+4. Clasifica las discrepancias del informe (ver :func:`clasificar_discrepancias`)
+   y decide si son bloqueantes o advertencias esperadas (el gap conocido
+   del extractor de texto, documentado en
+   `seeds/catalogo_real/NOTAS_VERIFICACION.md`).
+5. Si hay alguna discrepancia bloqueante: `rollback` de la transaccion de
+   seeds (no se deja ningun dato parcial) y se lanza
+   :class:`ErrorVerificacionBloqueante` con el detalle. Si no hay ninguna:
+   `commit`, e imprime un resumen con los totales cargados y las
+   advertencias esperadas.
+
+Clasificacion EXACTA de discrepancias (no se flexibiliza ni se endurece):
+
+- Bloquean siempre: cualquier discrepancia en la seccion "asignaturas"
+  (F1 vs `asignaturas.csv`) o en la seccion "resultados_globales" (F2 vs
+  `resultados_aprendizaje.csv`): en ambas se esperan 0 discrepancias.
+- En la seccion "relaciones": bloquea cualquier discrepancia cuyo campo
+  contenga `metodo_vinculo(` o `revision_manual(` (un atributo distinto
+  en una relacion que existe en ambos lados: error real), y cualquier
+  discrepancia `relacion(...)` cuyo `valor_encontrado` sea
+  `"ausente en seed"` (el verificador reconstruyo automaticamente una
+  relacion que no esta en el CSV del seed: inesperado).
+- NO bloquea (gap conocido del extractor, ver NOTAS_VERIFICACION.md):
+  cualquier discrepancia `relacion(...)` cuyo `valor_esperado` sea
+  `"ausente en fuente"` (el seed tiene la relacion, verificada
+  manualmente, pero el extractor automatico no la reconstruyo por el
+  problema de palabras partidas entre lineas). Se registran como
+  "advertencias esperadas", nunca en silencio.
+
+Mecanismo de idempotencia elegido (tarea 2.6, punto 2 del criterio de
+finalizacion): los loaders 2.2-2.5 hacen `INSERT` sin `ON CONFLICT`, por
+lo que no son idempotentes frente a una base de datos con datos previos.
+En vez de anadir logica de upsert a cada seed (que complicaria loaders ya
+probados), el comando unico (`main`, uso por CLI) borra el fichero SQLite
+de destino si ya existe antes de aplicar nada, de forma que cada
+ejecucion parte siempre de una base de datos nueva. Ejecutar el comando
+dos veces consecutivas sobre la misma ruta termina ambas en exito porque
+la segunda ejecucion tambien arranca desde cero. `ejecutar_seed` (la
+funcion, usada en pruebas) no borra nada por si misma: quien la llama
+decide si la ruta de BD ya es nueva.
+
+Requisitos: RN-22, RN-23.
+"""
+
+from __future__ import annotations
+
+import argparse
+import sqlite3
+import sys
+from dataclasses import dataclass
+from pathlib import Path
+
+# backend/app/db/seed.py -> backend -> repo root. Necesario para poder
+# importar `tools.verificar_catalogo` (paquete en la raiz del repo, fuera
+# de `backend/`), siguiendo el mismo patron que
+# `backend/tests/test_tools_verificador_catalogo.py`.
+BACKEND_DIR = Path(__file__).resolve().parent.parent.parent
+REPO_ROOT = BACKEND_DIR.parent
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+
+from app.db.connection import get_connection, get_db_path  # noqa: E402
+from app.db.migrate import run_migrations  # noqa: E402
+from app.db.seed_asignaturas_solo_f4 import (  # noqa: E402
+    ResumenSeedAsignaturasSoloF4,
+    seed_asignaturas_solo_f4,
+)
+from app.db.seed_catalogo_real import (  # noqa: E402
+    DEFAULT_SEEDS_DIR as DEFAULT_SEEDS_CATALOGO_REAL_DIR,
+    ResumenSeedCatalogoReal,
+    seed_catalogo_real,
+)
+from app.db.seed_relaciones_documentadas import (  # noqa: E402
+    ResumenSeedRelacionesDocumentadas,
+    seed_relaciones_documentadas,
+)
+from app.db.seed_taxonomia_prototipo import (  # noqa: E402
+    ResumenSeedTaxonomiaPrototipo,
+    seed_taxonomia_prototipo,
+)
+from tools.verificar_catalogo import ejecutar_verificacion  # noqa: E402
+
+DEFAULT_DOCS_TEXTO_DIR = REPO_ROOT / "docs" / "fuentes" / "texto"
+
+
+class ErrorVerificacionBloqueante(RuntimeError):
+    """La verificacion final del catalogo encontro discrepancias bloqueantes.
+
+    Se lanza DESPUES de hacer `rollback` de la transaccion de seeds: la
+    base de datos no queda con datos parciales.
+    """
+
+
+@dataclass(frozen=True)
+class DiscrepanciaClasificada:
+    """Una discrepancia del informe de verificacion, ya clasificada."""
+
+    seccion: str
+    discrepancia: dict
+    bloqueante: bool
+
+
+@dataclass(frozen=True)
+class ResumenSeed:
+    """Resumen de una ejecucion exitosa de :func:`ejecutar_seed`."""
+
+    catalogo_real: ResumenSeedCatalogoReal
+    relaciones_documentadas: ResumenSeedRelacionesDocumentadas
+    asignaturas_solo_f4: ResumenSeedAsignaturasSoloF4
+    taxonomia_prototipo: ResumenSeedTaxonomiaPrototipo
+    advertencias_esperadas: tuple[DiscrepanciaClasificada, ...]
+
+
+def _es_discrepancia_relacion_bloqueante(discrepancia: dict) -> bool:
+    """Aplica la regla de clasificacion de la seccion "relaciones"."""
+    campo = str(discrepancia.get("campo", ""))
+
+    if "metodo_vinculo(" in campo or "revision_manual(" in campo:
+        return True
+
+    if campo.startswith("relacion("):
+        if discrepancia.get("valor_encontrado") == "ausente en seed":
+            return True
+        if discrepancia.get("valor_esperado") == "ausente en fuente":
+            return False
+        # Forma de discrepancia relacion(...) no prevista por las reglas
+        # documentadas (NOTAS_VERIFICACION.md): no se ignora en silencio,
+        # se trata como bloqueante por seguridad.
+        return True
+
+    # Campo no reconocido dentro de "relaciones": tampoco se ignora.
+    return True
+
+
+def clasificar_discrepancias(informe: dict) -> list[DiscrepanciaClasificada]:
+    """Clasifica todas las discrepancias de un informe de `ejecutar_verificacion`.
+
+    Args:
+        informe: el `dict` devuelto por
+            `tools.verificar_catalogo.ejecutar_verificacion` (o uno
+            construido a mano con la misma forma, p. ej. en pruebas):
+            `informe[seccion]["comparacion"]` debe ser un
+            `ResultadoComparacion` (o cualquier objeto con un atributo
+            `discrepancias`, una lista de `dict` con las claves
+            `asignatura`, `campo`, `valor_esperado`, `valor_encontrado`).
+
+    Returns:
+        Una lista de :class:`DiscrepanciaClasificada`, en el mismo orden
+        en que aparecen en el informe (primero "asignaturas", luego
+        "resultados_globales", luego "relaciones").
+    """
+    clasificadas: list[DiscrepanciaClasificada] = []
+
+    for seccion in ("asignaturas", "resultados_globales"):
+        comparacion = informe[seccion]["comparacion"]
+        for discrepancia in comparacion.discrepancias:
+            clasificadas.append(DiscrepanciaClasificada(seccion, discrepancia, True))
+
+    comparacion_relaciones = informe["relaciones"]["comparacion"]
+    for discrepancia in comparacion_relaciones.discrepancias:
+        clasificadas.append(
+            DiscrepanciaClasificada(
+                "relaciones", discrepancia, _es_discrepancia_relacion_bloqueante(discrepancia)
+            )
+        )
+
+    return clasificadas
+
+
+def _formatear_discrepancia(c: DiscrepanciaClasificada) -> str:
+    d = c.discrepancia
+    return (
+        f"    - [{c.seccion}] asignatura={d.get('asignatura')} campo={d.get('campo')} "
+        f"valor_esperado={d.get('valor_esperado')!r} valor_encontrado={d.get('valor_encontrado')!r}"
+    )
+
+
+def ejecutar_seed(
+    db_path: str | Path,
+    *,
+    seeds_catalogo_real_dir: Path | None = None,
+    seeds_prototipo_dir: Path | None = None,
+    docs_texto_dir: Path | None = None,
+) -> ResumenSeed:
+    """Ejecuta el comando unico de seed sobre `db_path`.
+
+    No borra ni recrea `db_path`: eso lo decide el llamador (ver `main`,
+    que recrea la BD en cada ejecucion para garantizar idempotencia a
+    nivel de comando, segun se documenta en el modulo).
+
+    Args:
+        db_path: ruta al fichero SQLite (o `":memory:"`) donde cargar los
+            datos. Se abre con `app.db.connection.get_connection`.
+        seeds_catalogo_real_dir: directorio con los CSV de
+            `seeds/catalogo_real/` (usado tanto por los loaders 2.2/2.3
+            como por la verificacion final). Por defecto, el real del
+            repositorio.
+        seeds_prototipo_dir: directorio con `taxonomia.yaml`. Por
+            defecto, el que usa `seed_taxonomia_prototipo` (`seeds/prototipo/`).
+        docs_texto_dir: directorio con el texto ya extraido de F1/F2/F3,
+            usado por la verificacion final. Por defecto, el real del
+            repositorio (`docs/fuentes/texto/`).
+
+    Returns:
+        Un :class:`ResumenSeed` si todo tuvo exito.
+
+    Raises:
+        ErrorVerificacionBloqueante: si la verificacion final encontro
+            alguna discrepancia bloqueante. La transaccion de seeds ya
+            esta revertida (`rollback`) cuando se lanza esta excepcion.
+    """
+    seeds_catalogo_real_dir = seeds_catalogo_real_dir or DEFAULT_SEEDS_CATALOGO_REAL_DIR
+    docs_texto_dir = docs_texto_dir or DEFAULT_DOCS_TEXTO_DIR
+
+    conn = get_connection(db_path)
+    try:
+        # 1. Migraciones (cada una hace su propio commit; no forman parte
+        #    de la transaccion unica de seeds).
+        run_migrations(conn)
+
+        # 2. Seeds 2.2-2.5, en orden, dentro de una unica transaccion.
+        resumen_catalogo_real = seed_catalogo_real(conn, seeds_dir=seeds_catalogo_real_dir)
+        resumen_relaciones = seed_relaciones_documentadas(conn, seeds_dir=seeds_catalogo_real_dir)
+        resumen_f4 = seed_asignaturas_solo_f4(conn)
+        kwargs_taxonomia = {}
+        if seeds_prototipo_dir is not None:
+            kwargs_taxonomia["seeds_dir"] = seeds_prototipo_dir
+        resumen_taxonomia = seed_taxonomia_prototipo(conn, **kwargs_taxonomia)
+
+        # 3. Verificacion final (lee ficheros, no la conexion SQLite).
+        informe = ejecutar_verificacion(docs_dir=docs_texto_dir, seeds_dir=seeds_catalogo_real_dir)
+
+        # 4. Clasificacion de discrepancias.
+        clasificadas = clasificar_discrepancias(informe)
+        bloqueantes = [c for c in clasificadas if c.bloqueante]
+        advertencias_esperadas = tuple(c for c in clasificadas if not c.bloqueante)
+
+        # 5. Commit o rollback segun corresponda.
+        if bloqueantes:
+            conn.rollback()
+            detalle = "\n".join(_formatear_discrepancia(c) for c in bloqueantes)
+            raise ErrorVerificacionBloqueante(
+                "La verificacion final del catalogo encontro "
+                f"{len(bloqueantes)} discrepancia(s) bloqueante(s). Seed abortado, "
+                "sin commit (no se dejan datos parciales):\n" + detalle
+            )
+
+        conn.commit()
+    finally:
+        conn.close()
+
+    return ResumenSeed(
+        catalogo_real=resumen_catalogo_real,
+        relaciones_documentadas=resumen_relaciones,
+        asignaturas_solo_f4=resumen_f4,
+        taxonomia_prototipo=resumen_taxonomia,
+        advertencias_esperadas=advertencias_esperadas,
+    )
+
+
+def _formatear_resumen(resumen: ResumenSeed) -> str:
+    lineas = ["=== Comando unico de seed: OK (verificacion final pasada) ==="]
+    lineas.append(
+        "- seed_catalogo_real: "
+        f"asignaturas={resumen.catalogo_real.total_asignaturas}, "
+        f"resultados_aprendizaje={resumen.catalogo_real.total_resultados}"
+    )
+    lineas.append(
+        "- seed_relaciones_documentadas: "
+        f"fuentes_guia_docente={resumen.relaciones_documentadas.total_fuentes_guia_docente}, "
+        f"relaciones={resumen.relaciones_documentadas.total_relaciones}, "
+        f"resultados_propios={resumen.relaciones_documentadas.total_resultados_propios}"
+    )
+    lineas.append(
+        "- seed_asignaturas_solo_f4: "
+        f"total={resumen.asignaturas_solo_f4.total_asignaturas}, "
+        f"con_idioma_verificado={resumen.asignaturas_solo_f4.total_con_idioma_verificado}"
+    )
+    lineas.append(
+        "- seed_taxonomia_prototipo: "
+        f"competencias={resumen.taxonomia_prototipo.total_competencias}, "
+        f"competencia_relaciones={resumen.taxonomia_prototipo.total_competencia_relaciones}, "
+        f"reglas_inferencia={resumen.taxonomia_prototipo.total_reglas_inferencia}"
+    )
+    lineas.append(
+        f"- advertencias esperadas (gap conocido del extractor, ver "
+        f"seeds/catalogo_real/NOTAS_VERIFICACION.md): {len(resumen.advertencias_esperadas)}"
+    )
+    for c in resumen.advertencias_esperadas:
+        lineas.append(_formatear_discrepancia(c))
+    return "\n".join(lineas)
+
+
+def _borrar_bd_si_existe(db_path: str) -> None:
+    """Borra el fichero SQLite de `db_path` si existe (y no es `":memory:"`).
+
+    Es el mecanismo de idempotencia elegido para el comando (ver
+    docstring del modulo): cada ejecucion de `main` parte de una base de
+    datos nueva.
+    """
+    if db_path == ":memory:":
+        return
+    ruta = Path(db_path)
+    if ruta.exists():
+        ruta.unlink()
+    # Ficheros auxiliares del modo WAL, si quedaron de una ejecucion previa.
+    for sufijo in ("-wal", "-shm"):
+        auxiliar = ruta.with_name(ruta.name + sufijo)
+        if auxiliar.exists():
+            auxiliar.unlink()
+
+
+def main(argv: list[str] | None = None) -> int:
+    """Punto de entrada CLI: `python -m app.db.seed`."""
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--db-path",
+        type=str,
+        default=str(get_db_path()),
+        help="Ruta del fichero SQLite de destino. Se borra si ya existe (ver "
+        "mecanismo de idempotencia en el docstring del modulo).",
+    )
+    parser.add_argument(
+        "--seeds-catalogo-real-dir", type=Path, default=DEFAULT_SEEDS_CATALOGO_REAL_DIR
+    )
+    parser.add_argument("--docs-dir", type=Path, default=DEFAULT_DOCS_TEXTO_DIR)
+    parser.add_argument(
+        "--keep-existing-db",
+        action="store_true",
+        help="No borrar el fichero de BD existente antes de ejecutar. Rompe la "
+        "garantia de idempotencia documentada: solo para depuracion.",
+    )
+    args = parser.parse_args(argv)
+
+    if not args.keep_existing_db:
+        _borrar_bd_si_existe(args.db_path)
+
+    try:
+        resumen = ejecutar_seed(
+            args.db_path,
+            seeds_catalogo_real_dir=args.seeds_catalogo_real_dir,
+            docs_texto_dir=args.docs_dir,
+        )
+    except ErrorVerificacionBloqueante as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        return 1
+
+    print(_formatear_resumen(resumen))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
