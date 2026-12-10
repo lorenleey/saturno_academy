@@ -1,0 +1,35 @@
+codigo,nombre,curso,cuatrimestre,ects,tipologia,idioma
+8800,Álgebra,1,1º,6,Formación Básica,ES
+8801,Cálculo,1,1º,6,Formación Básica,ES
+8802,Programación,1,1º,6,Formación Básica,ES
+8803,Estadística I,1,1º,6,Formación Básica,ES
+8804,Lógica y Pensamiento Crítico,1,1º,3,Obligatoria,ES
+8805,Gestión del Conocimiento y Habilidades de la Persona,1,Anual,6,Obligatoria,ES
+8806,Matemática Discreta,1,2º,6,Formación Básica,ES
+8807,Álgebra y Cálculo Avanzados,1,2º,6,Formación Básica,ES
+8808,Estructura de Datos,1,2º,6,Formación Básica,ES
+8809,Lógica para la Inteligencia Artificial,1,2º,6,Obligatoria,ES
+8820,Fundamentos de Inteligencia Artificial,1,2º,3,Obligatoria,ES
+8821,Estadística II,2,1º,6,Formación Básica,ES
+8822,Algoritmia,2,1º,6,Formación Básica,ES
+8823,Bases de Datos,2,1º,6,Obligatoria,ES
+8824,Neurociencia Cognitiva e Inteligencia Artificial,2,1º,3,Obligatoria,ES
+8826,Aprendizaje Automático I,2,1º,6,Obligatoria,ES
+8825,Sistemas Basados en el Conocimiento,2,2º,3,Obligatoria,ES
+8827,Antropología y Responsabilidad Social,2,Anual,6,Obligatoria,ES
+8828,Complejidad Computacional,2,2º,6,Formación Básica,ES
+8829,Arquitectura HW para Inteligencia Artificial,2,2º,6,Obligatoria,ES
+8845,Proyecto Integrador de Inteligencia Artificial I,2,2º,3,Obligatoria,ES
+8846,Redes Neuronales,2,2º,6,Obligatoria,ES
+8847,Empresa y Transformación Digital,2,2º,3,Obligatoria,ES
+8848,Bases de Datos Avanzadas,3,1º,6,Obligatoria,EN
+8849,"Redes, Infraestructura y Servicios Cloud",3,1º,6,Obligatoria,EN
+8859,Aprendizaje Automático II,3,1º,6,Obligatoria,EN
+8874,Algoritmos de Búsqueda,3,1º,6,Obligatoria,ES
+8875,Deep Learning,3,1º,6,Obligatoria,EN
+8876,"Análisis, Etiquetado y Preprocesamiento de Datos",3,2º,6,Obligatoria,EN
+8877,Ciberseguridad,3,2º,3,Obligatoria,ES
+8878,Proyecto Integrador de Inteligencia Artificial II,3,2º,3,Obligatoria,EN
+8879,Señales y Datos Temporales,3,2º,6,Obligatoria,ES
+8880,Ingeniería y Gestión de Proyectos de Inteligencia Artificial,3,2º,6,Obligatoria,ES
+8881,"Ética, Gobernanza y Política de Inteligencia Artificial",3,2º,6,Obligatoria,ES
