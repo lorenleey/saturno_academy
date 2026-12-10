@@ -25,6 +25,13 @@ Encadena, en este orden exacto:
      via `ids_por_clave["estudiante_a"]`/`["estudiante_b"]`) y usa las
      asignaturas verificadas insertadas por `seed_catalogo_real`. No
      participa en la verificacion final del catalogo (paso 3).
+   - `seed_escenario_f_elena` (2.9): matricula de Elena (Estudiante E,
+     30 creditos, nota media 7.0), sin experiencias, competencias,
+     objetivos ni contexto (Escenario F, REQ-24: ausencia de datos
+     intencional). Se carga DESPUES de `seed_usuarios_sinteticos`
+     (necesita `ids_por_clave["estudiante_e"]`), igual que
+     `seed_escenario_a`. No participa en la verificacion final del
+     catalogo (paso 3).
 3. Antes de hacer commit, ejecuta la verificacion final de
    `tools.verificar_catalogo.ejecutar_verificacion` (construida en la
    tarea 2.1) contra `seeds/catalogo_real/` y `docs/fuentes/texto/`.
@@ -113,6 +120,10 @@ from app.db.seed_escenario_a import (  # noqa: E402
     ResumenSeedEscenarioA,
     seed_escenario_a,
 )
+from app.db.seed_escenario_f_elena import (  # noqa: E402
+    ResumenSeedEscenarioFElena,
+    seed_escenario_f_elena,
+)
 from app.db.seed_relaciones_documentadas import (  # noqa: E402
     ResumenSeedRelacionesDocumentadas,
     seed_relaciones_documentadas,
@@ -167,6 +178,7 @@ class ResumenSeed:
     taxonomia_prototipo: ResumenSeedTaxonomiaPrototipo
     usuarios_sinteticos: ResumenSeedUsuariosSinteticos
     escenario_a: ResumenSeedEscenarioA
+    escenario_f_elena: ResumenSeedEscenarioFElena
     advertencias_esperadas: tuple[DiscrepanciaClasificada, ...]
 
 
@@ -322,6 +334,10 @@ def ejecutar_seed(
             estudiante_a_id=resumen_usuarios_sinteticos.ids_por_clave["estudiante_a"],
             estudiante_b_id=resumen_usuarios_sinteticos.ids_por_clave["estudiante_b"],
         )
+        resumen_escenario_f_elena = seed_escenario_f_elena(
+            conn,
+            estudiante_e_id=resumen_usuarios_sinteticos.ids_por_clave["estudiante_e"],
+        )
 
         # 3. Verificacion final (lee ficheros, no la conexion SQLite).
         informe = ejecutar_verificacion(docs_dir=docs_texto_dir, seeds_dir=seeds_catalogo_real_dir)
@@ -352,6 +368,7 @@ def ejecutar_seed(
         taxonomia_prototipo=resumen_taxonomia,
         usuarios_sinteticos=resumen_usuarios_sinteticos,
         escenario_a=resumen_escenario_a,
+        escenario_f_elena=resumen_escenario_f_elena,
         advertencias_esperadas=advertencias_esperadas,
     )
 
@@ -392,6 +409,11 @@ def _formatear_resumen(resumen: ResumenSeed) -> str:
         f"nota_media={resumen.escenario_a.nota_media_estudiante_a}; "
         f"Marcos creditos={resumen.escenario_a.total_creditos_estudiante_b} "
         f"nota_media={resumen.escenario_a.nota_media_estudiante_b}"
+    )
+    lineas.append(
+        "- seed_escenario_f_elena: "
+        f"Elena creditos={resumen.escenario_f_elena.total_creditos_estudiante_e} "
+        f"nota_media={resumen.escenario_f_elena.nota_media_estudiante_e}"
     )
     lineas.append(
         f"- advertencias esperadas (gap conocido del extractor, ver "
