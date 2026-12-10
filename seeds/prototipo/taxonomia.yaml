@@ -1,0 +1,136 @@
+# Taxonomía del prototipo y reglas de inferencia (tarea 2.5, Sistema 01,
+# Saturno Academy UFV).
+#
+# IMPORTANTE (REQ-30, RN-25): estas competencias NO son resultados de
+# aprendizaje oficiales de la UFV. Son una taxonomía propia del prototipo
+# (`competencia.ambito = 'prototipo'`), con fines exclusivamente
+# demostrativos del motor de inferencia explicable descrito en
+# `design.md` ("Motor de inferencia determinista y explicable"). Toda
+# relación de esta taxonomía con asignaturas o evidencias del estudiante
+# es siempre `inferida`, nunca `documentada` (RN-25).
+#
+# `backend/app/db/seed_taxonomia_prototipo.py` traduce este fichero a las
+# tablas `competencia`, `competencia_relacion` y `regla_inferencia` de la
+# migración 003.
+
+competencias:
+  - codigo: Desarrollo_Web
+    nombre: Desarrollo_Web
+    descripcion: >-
+      Diseño y construcción de aplicaciones y sitios web (frontend y/o
+      backend). Usada en el Escenario G (Estudiante F "Pablo").
+  - codigo: Gestión_de_proyectos
+    nombre: Gestión_de_proyectos
+    descripcion: >-
+      Planificación, coordinación de equipos y seguimiento de tareas en
+      un proyecto. Usada en el Escenario C (Estudiante D "Daniel").
+  - codigo: Aprendizaje_Automatico
+    nombre: Aprendizaje_Automatico
+    descripcion: Diseño, entrenamiento y evaluación de modelos de aprendizaje automático.
+  - codigo: Procesamiento_Datos
+    nombre: Procesamiento_Datos
+    descripcion: Limpieza, transformación y análisis de conjuntos de datos.
+  - codigo: Vision_por_Computador
+    nombre: Vision_por_Computador
+    descripcion: Procesamiento y análisis de imágenes y vídeo con técnicas de IA.
+  - codigo: Procesamiento_Lenguaje_Natural
+    nombre: Procesamiento_Lenguaje_Natural
+    descripcion: Análisis y generación de texto mediante modelos de lenguaje.
+  - codigo: Analisis_Estadistico
+    nombre: Analisis_Estadistico
+    descripcion: Aplicación de métodos estadísticos para extraer conclusiones de datos.
+  - codigo: Programacion_Algoritmica
+    nombre: Programacion_Algoritmica
+    descripcion: Diseño e implementación de algoritmos y estructuras de datos.
+  - codigo: Arquitectura_de_Sistemas
+    nombre: Arquitectura_de_Sistemas
+    descripcion: Diseño de la estructura técnica de sistemas software e infraestructura.
+  - codigo: Trabajo_en_Equipo
+    nombre: Trabajo_en_Equipo
+    descripcion: Colaboración efectiva dentro de un equipo con objetivos comunes.
+  - codigo: Comunicacion_Tecnica
+    nombre: Comunicacion_Tecnica
+    descripcion: Explicar información técnica de forma clara a distintas audiencias.
+  - codigo: Resolucion_de_Problemas
+    nombre: Resolucion_de_Problemas
+    descripcion: Identificación y resolución estructurada de problemas técnicos.
+  - codigo: Pensamiento_Critico
+    nombre: Pensamiento_Critico
+    descripcion: Análisis razonado de información e hipótesis antes de concluir.
+
+# Competencia -> Competencia (`competencia_relacion`). Opcional; se
+# incluyen solo relaciones con sentido dentro de esta misma taxonomía,
+# sin depender de datos del catálogo real.
+competencia_relaciones:
+  - origen: Programacion_Algoritmica
+    destino: Desarrollo_Web
+    tipo: prerrequisito
+  - origen: Analisis_Estadistico
+    destino: Aprendizaje_Automatico
+    tipo: prerrequisito
+  - origen: Gestión_de_proyectos
+    destino: Trabajo_en_Equipo
+    tipo: relacionada
+
+# Reglas declarativas y versionadas del motor de inferencia
+# (`regla_inferencia`). `id_regla` es solo una etiqueta legible (no existe
+# columna `codigo` en el esquema); el loader la incorpora dentro de
+# `criterio_json` (clave `regla_codigo`) para poder localizarla en
+# consultas y pruebas sin alterar la migración 003.
+reglas_inferencia:
+  - id_regla: R-WEB-01
+    version: 1
+    fuente_tipo: experiencia
+    criterio:
+      tema: desarrollo_web
+    competencia: Desarrollo_Web
+    peso: 1
+    activa: true
+  - id_regla: R-WEB-02
+    version: 1
+    fuente_tipo: evidencia_experiencia
+    criterio:
+      tema: desarrollo_web
+    competencia: Desarrollo_Web
+    peso: 1
+    activa: true
+  - id_regla: R-PROY-01
+    version: 1
+    fuente_tipo: experiencia
+    criterio:
+      tema: gestion_de_proyectos
+    competencia: Gestión_de_proyectos
+    peso: 1
+    activa: true
+  - id_regla: R-PROY-02
+    version: 1
+    fuente_tipo: evidencia_experiencia
+    criterio:
+      tema: gestion_de_proyectos
+    competencia: Gestión_de_proyectos
+    peso: 1
+    activa: true
+  - id_regla: R-ML-01
+    version: 1
+    fuente_tipo: experiencia
+    criterio:
+      tema: aprendizaje_automatico
+    competencia: Aprendizaje_Automatico
+    peso: 1
+    activa: true
+  - id_regla: R-DATOS-01
+    version: 1
+    fuente_tipo: experiencia
+    criterio:
+      tema: procesamiento_datos
+    competencia: Procesamiento_Datos
+    peso: 1
+    activa: true
+  - id_regla: R-EQUIPO-01
+    version: 1
+    fuente_tipo: experiencia
+    criterio:
+      tema: trabajo_en_equipo
+    competencia: Trabajo_en_Equipo
+    peso: 1
+    activa: true
