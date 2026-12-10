@@ -13,6 +13,12 @@ Encadena, en este orden exacto:
    - `seed_asignaturas_solo_f4` (2.4): 20 asignaturas solo-F4.
    - `seed_taxonomia_prototipo` (2.5): competencias del prototipo + reglas
      de inferencia.
+   - `seed_usuarios_sinteticos` (2.7): Mentor 1, Mentor 2 y los
+     Estudiantes A-G, con las asignaciones del Escenario E. Se carga
+     despues de los seeds de catalogo/taxonomia por mantener el orden
+     simple (tasks.md, tarea 2.7), aunque no depende de ellos: solo usa
+     las tablas `usuario`/`asignacion` de la migracion 001. No participa
+     en la verificacion final del catalogo (paso 3).
 3. Antes de hacer commit, ejecuta la verificacion final de
    `tools.verificar_catalogo.ejecutar_verificacion` (construida en la
    tarea 2.1) contra `seeds/catalogo_real/` y `docs/fuentes/texto/`.
@@ -105,6 +111,11 @@ from app.db.seed_taxonomia_prototipo import (  # noqa: E402
     ResumenSeedTaxonomiaPrototipo,
     seed_taxonomia_prototipo,
 )
+from app.db.seed_usuarios_sinteticos import (  # noqa: E402
+    DEFAULT_SEEDS_DIR as DEFAULT_SEEDS_SINTETICO_DIR,
+    ResumenSeedUsuariosSinteticos,
+    seed_usuarios_sinteticos,
+)
 from tools.verificar_catalogo import ejecutar_verificacion  # noqa: E402
 
 DEFAULT_DOCS_TEXTO_DIR = REPO_ROOT / "docs" / "fuentes" / "texto"
@@ -144,6 +155,7 @@ class ResumenSeed:
     relaciones_documentadas: ResumenSeedRelacionesDocumentadas
     asignaturas_solo_f4: ResumenSeedAsignaturasSoloF4
     taxonomia_prototipo: ResumenSeedTaxonomiaPrototipo
+    usuarios_sinteticos: ResumenSeedUsuariosSinteticos
     advertencias_esperadas: tuple[DiscrepanciaClasificada, ...]
 
 
@@ -240,6 +252,7 @@ def ejecutar_seed(
     *,
     seeds_catalogo_real_dir: Path | None = None,
     seeds_prototipo_dir: Path | None = None,
+    seeds_sintetico_dir: Path | None = None,
     docs_texto_dir: Path | None = None,
 ) -> ResumenSeed:
     """Ejecuta el comando unico de seed sobre `db_path`.
@@ -257,6 +270,9 @@ def ejecutar_seed(
             repositorio.
         seeds_prototipo_dir: directorio con `taxonomia.yaml`. Por
             defecto, el que usa `seed_taxonomia_prototipo` (`seeds/prototipo/`).
+        seeds_sintetico_dir: directorio con `usuarios_asignaciones.yaml`.
+            Por defecto, el que usa `seed_usuarios_sinteticos`
+            (`seeds/sintetico/`).
         docs_texto_dir: directorio con el texto ya extraido de F1/F2/F3,
             usado por la verificacion final. Por defecto, el real del
             repositorio (`docs/fuentes/texto/`).
@@ -286,6 +302,10 @@ def ejecutar_seed(
         if seeds_prototipo_dir is not None:
             kwargs_taxonomia["seeds_dir"] = seeds_prototipo_dir
         resumen_taxonomia = seed_taxonomia_prototipo(conn, **kwargs_taxonomia)
+        kwargs_sintetico = {}
+        if seeds_sintetico_dir is not None:
+            kwargs_sintetico["seeds_dir"] = seeds_sintetico_dir
+        resumen_usuarios_sinteticos = seed_usuarios_sinteticos(conn, **kwargs_sintetico)
 
         # 3. Verificacion final (lee ficheros, no la conexion SQLite).
         informe = ejecutar_verificacion(docs_dir=docs_texto_dir, seeds_dir=seeds_catalogo_real_dir)
@@ -314,6 +334,7 @@ def ejecutar_seed(
         relaciones_documentadas=resumen_relaciones,
         asignaturas_solo_f4=resumen_f4,
         taxonomia_prototipo=resumen_taxonomia,
+        usuarios_sinteticos=resumen_usuarios_sinteticos,
         advertencias_esperadas=advertencias_esperadas,
     )
 
@@ -341,6 +362,12 @@ def _formatear_resumen(resumen: ResumenSeed) -> str:
         f"competencias={resumen.taxonomia_prototipo.total_competencias}, "
         f"competencia_relaciones={resumen.taxonomia_prototipo.total_competencia_relaciones}, "
         f"reglas_inferencia={resumen.taxonomia_prototipo.total_reglas_inferencia}"
+    )
+    lineas.append(
+        "- seed_usuarios_sinteticos: "
+        f"mentores={resumen.usuarios_sinteticos.total_mentores}, "
+        f"estudiantes={resumen.usuarios_sinteticos.total_estudiantes}, "
+        f"asignaciones={resumen.usuarios_sinteticos.total_asignaciones}"
     )
     lineas.append(
         f"- advertencias esperadas (gap conocido del extractor, ver "

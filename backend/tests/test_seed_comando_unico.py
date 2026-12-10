@@ -7,12 +7,13 @@ Cubre:
    `app.db.seed`, incluida la excepcion cerrada de "resultados_globales"
    para HAB1/COMP2/COMP4 (gap conocido del extractor en F2, ver
    `seeds/catalogo_real/NOTAS_VERIFICACION.md`).
-2. El camino de exito del comando: migraciones + los 4 seeds (2.2-2.5)
-   con los datos reales de `seeds/catalogo_real/` y `seeds/prototipo/`,
-   simulando (monkeypatch) que la verificacion final no encuentra
-   discrepancias, para probar de forma aislada el mecanismo de
-   carga + commit + resumen, y que ejecutar el comando dos veces
-   consecutivas sobre una BD nueva termina en exito ambas veces.
+2. El camino de exito del comando: migraciones + los 5 seeds (2.2-2.5 y
+   2.7) con los datos reales de `seeds/catalogo_real/`,
+   `seeds/prototipo/` y `seeds/sintetico/`, simulando (monkeypatch) que
+   la verificacion final no encuentra discrepancias, para probar de
+   forma aislada el mecanismo de carga + commit + resumen, y que
+   ejecutar el comando dos veces consecutivas sobre una BD nueva
+   termina en exito ambas veces.
 3. El camino de exito CON los datos y la verificacion REALES (sin
    monkeypatch): la verificacion final encuentra, ademas de las ~33
    advertencias esperadas de "relaciones" (gap del extractor en F3), 3
@@ -235,17 +236,26 @@ class TestComandoUnicoCaminoDeExito:
         assert resumen.relaciones_documentadas.total_relaciones == 52
         assert resumen.asignaturas_solo_f4.total_asignaturas == 20
         assert resumen.taxonomia_prototipo.total_competencias >= 12
+        assert resumen.usuarios_sinteticos.total_mentores == 2
+        assert resumen.usuarios_sinteticos.total_estudiantes == 7
+        assert resumen.usuarios_sinteticos.total_asignaciones == 7
         assert resumen.advertencias_esperadas == ()
 
         conn = get_connection(db_path)
         try:
             total_asignaturas = conn.execute("SELECT COUNT(*) FROM asignatura").fetchone()[0]
             total_competencias = conn.execute("SELECT COUNT(*) FROM competencia").fetchone()[0]
+            total_usuarios = conn.execute("SELECT COUNT(*) FROM usuario").fetchone()[0]
+            total_asignaciones_activas = conn.execute(
+                "SELECT COUNT(*) FROM asignacion WHERE activa = 1"
+            ).fetchone()[0]
         finally:
             conn.close()
 
         assert total_asignaturas == 34 + 20  # 1o-3o curso + solo-F4
         assert total_competencias == resumen.taxonomia_prototipo.total_competencias
+        assert total_usuarios == 9  # 2 mentores + 7 estudiantes (tarea 2.7)
+        assert total_asignaciones_activas == 7  # 6 de Mentor 1 + 1 de Mentor 2
 
     def test_ejecutar_el_comando_dos_veces_sobre_una_bd_nueva_termina_en_exito_ambas(
         self, tmp_path, monkeypatch, informe_sin_discrepancias
@@ -320,6 +330,9 @@ class TestComandoUnicoConDatosYVerificacionReales:
         assert resumen.catalogo_real.total_resultados == 26
         assert resumen.relaciones_documentadas.total_relaciones == 52
         assert resumen.asignaturas_solo_f4.total_asignaturas == 20
+        assert resumen.usuarios_sinteticos.total_mentores == 2
+        assert resumen.usuarios_sinteticos.total_estudiantes == 7
+        assert resumen.usuarios_sinteticos.total_asignaciones == 7
 
         conn = get_connection(db_path)
         try:
@@ -328,12 +341,18 @@ class TestComandoUnicoConDatosYVerificacionReales:
                 "SELECT COUNT(*) FROM resultado_aprendizaje"
             ).fetchone()[0]
             total_competencias = conn.execute("SELECT COUNT(*) FROM competencia").fetchone()[0]
+            total_usuarios = conn.execute("SELECT COUNT(*) FROM usuario").fetchone()[0]
+            total_asignaciones_activas = conn.execute(
+                "SELECT COUNT(*) FROM asignacion WHERE activa = 1"
+            ).fetchone()[0]
         finally:
             conn.close()
 
         assert total_asignaturas == 34 + 20
         assert total_resultados == 26
         assert total_competencias == resumen.taxonomia_prototipo.total_competencias
+        assert total_usuarios == 9
+        assert total_asignaciones_activas == 7
 
     def test_comando_real_dos_veces_consecutivas_sobre_bd_nueva_termina_en_exito_ambas(
         self, tmp_path

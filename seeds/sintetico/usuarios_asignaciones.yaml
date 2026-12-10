@@ -1,0 +1,61 @@
+# Usuarios y asignaciones sinteticas (tarea 2.7, Sistema 01 Saturno Academy UFV).
+#
+# Fuente de verdad versionable de las personas demo descritas en
+# design.md ("Personas sinteticas y escenarios"): Mentor 1, Mentor 2 y
+# los Estudiantes A-G, junto con las asignaciones mentor-estudiante del
+# Escenario E.
+#
+# `clave` es un identificador estable usado solo por el loader (y por
+# los seeds posteriores que referencien a estas personas, tareas
+# 2.8-2.12); no se guarda en la base de datos. El `rol` de cada usuario
+# se deduce de en que lista (`mentores`/`estudiantes`) aparece.
+#
+# Requisitos: REQ-01, REQ-20, REQ-23.
+
+usuarios:
+  mentores:
+    - clave: mentor_1
+      nombre_demo: "Mentor 1"
+    - clave: mentor_2
+      nombre_demo: "Mentor 2"
+  estudiantes:
+    - clave: estudiante_a
+      nombre_demo: "Lucía"
+    - clave: estudiante_b
+      nombre_demo: "Marcos"
+    - clave: estudiante_c
+      nombre_demo: "Sofía"
+    - clave: estudiante_d
+      nombre_demo: "Daniel"
+    - clave: estudiante_e
+      nombre_demo: "Elena"
+    - clave: estudiante_f
+      nombre_demo: "Pablo"
+    - clave: estudiante_g
+      nombre_demo: "Irene"
+
+# Escenario E de design.md: Mentor 1 asignado a A, C, D, E, F, G (6
+# asignaciones); Mentor 2 asignado solo a B (1 asignacion), para probar
+# el acceso denegado de Mentor 2 a A. Todas activas.
+asignaciones:
+  - mentor: mentor_1
+    estudiante: estudiante_a
+    activa: true
+  - mentor: mentor_1
+    estudiante: estudiante_c
+    activa: true
+  - mentor: mentor_1
+    estudiante: estudiante_d
+    activa: true
+  - mentor: mentor_1
+    estudiante: estudiante_e
+    activa: true
+  - mentor: mentor_1
+    estudiante: estudiante_f
+    activa: true
+  - mentor: mentor_1
+    estudiante: estudiante_g
+    activa: true
+  - mentor: mentor_2
+    estudiante: estudiante_b
+    activa: true
