@@ -209,14 +209,29 @@ def test_insertar_competencia_relacion_consigo_misma_falla_por_check(conn):
 def test_insertar_experiencia_tema(conn):
     """`experiencia_tema` acepta un tema de lista cerrada para una experiencia.
 
-    `experiencia_id` todavia no tiene FK a `experiencia` (esa tabla se crea
-    en la migracion 005, tarea 1.9), por lo que aqui se usa un id
-    arbitrario para comprobar que la tabla admite la fila.
+    El runner de migraciones aplica todos los ficheros `.sql` del
+    directorio, no solo los de la migracion bajo prueba, asi que la FK de
+    `experiencia_id` hacia `experiencia(id)` (añadida en la migracion 005,
+    tarea 1.9, pendiente desde esta migracion 003) ya esta activa aqui.
+    Por eso se crea un usuario y una experiencia reales en vez de usar un
+    id arbitrario.
     """
+    estudiante_id = conn.execute(
+        "INSERT INTO usuario (nombre_demo, rol) VALUES ('Estudiante Demo', 'estudiante')"
+    ).lastrowid
+    experiencia_id = conn.execute(
+        "INSERT INTO experiencia (estudiante_id, tipo, titulo) VALUES (?, 'proyecto', 'Proyecto web personal')",
+        (estudiante_id,),
+    ).lastrowid
+
     conn.execute(
-        "INSERT INTO experiencia_tema (experiencia_id, tema) VALUES (1, 'desarrollo_web')"
+        "INSERT INTO experiencia_tema (experiencia_id, tema) VALUES (?, 'desarrollo_web')",
+        (experiencia_id,),
     )
     conn.commit()
 
-    fila = conn.execute("SELECT experiencia_id, tema FROM experiencia_tema").fetchone()
-    assert dict(fila) == {"experiencia_id": 1, "tema": "desarrollo_web"}
+    fila = conn.execute(
+        "SELECT experiencia_id, tema FROM experiencia_tema WHERE experiencia_id = ?",
+        (experiencia_id,),
+    ).fetchone()
+    assert dict(fila) == {"experiencia_id": experiencia_id, "tema": "desarrollo_web"}
