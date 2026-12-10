@@ -32,6 +32,15 @@ Encadena, en este orden exacto:
      (necesita `ids_por_clave["estudiante_e"]`), igual que
      `seed_escenario_a`. No participa en la verificacion final del
      catalogo (paso 3).
+   - `seed_escenario_b_sofia` (2.10): perfil de Sofia (Estudiante C,
+     Escenario B): disponibilidad con historial (10h/manianas_y_tardes/
+     moderada desde 2024-01-15, sustituida el 2024-09-10 por 3h/
+     fines_de_semana/baja), 3 experiencias y 5 competencias acreditadas.
+     Se carga DESPUES de `seed_usuarios_sinteticos` (necesita
+     `ids_por_clave["estudiante_c"]`) y de `seed_taxonomia_prototipo`
+     (necesita las competencias de la taxonomia del prototipo ya
+     insertadas). No participa en la verificacion final del catalogo
+     (paso 3).
 3. Antes de hacer commit, ejecuta la verificacion final de
    `tools.verificar_catalogo.ejecutar_verificacion` (construida en la
    tarea 2.1) contra `seeds/catalogo_real/` y `docs/fuentes/texto/`.
@@ -120,6 +129,10 @@ from app.db.seed_escenario_a import (  # noqa: E402
     ResumenSeedEscenarioA,
     seed_escenario_a,
 )
+from app.db.seed_escenario_b_sofia import (  # noqa: E402
+    ResumenSeedEscenarioBSofia,
+    seed_escenario_b_sofia,
+)
 from app.db.seed_escenario_f_elena import (  # noqa: E402
     ResumenSeedEscenarioFElena,
     seed_escenario_f_elena,
@@ -179,6 +192,7 @@ class ResumenSeed:
     usuarios_sinteticos: ResumenSeedUsuariosSinteticos
     escenario_a: ResumenSeedEscenarioA
     escenario_f_elena: ResumenSeedEscenarioFElena
+    escenario_b_sofia: ResumenSeedEscenarioBSofia
     advertencias_esperadas: tuple[DiscrepanciaClasificada, ...]
 
 
@@ -338,6 +352,10 @@ def ejecutar_seed(
             conn,
             estudiante_e_id=resumen_usuarios_sinteticos.ids_por_clave["estudiante_e"],
         )
+        resumen_escenario_b_sofia = seed_escenario_b_sofia(
+            conn,
+            estudiante_c_id=resumen_usuarios_sinteticos.ids_por_clave["estudiante_c"],
+        )
 
         # 3. Verificacion final (lee ficheros, no la conexion SQLite).
         informe = ejecutar_verificacion(docs_dir=docs_texto_dir, seeds_dir=seeds_catalogo_real_dir)
@@ -369,6 +387,7 @@ def ejecutar_seed(
         usuarios_sinteticos=resumen_usuarios_sinteticos,
         escenario_a=resumen_escenario_a,
         escenario_f_elena=resumen_escenario_f_elena,
+        escenario_b_sofia=resumen_escenario_b_sofia,
         advertencias_esperadas=advertencias_esperadas,
     )
 
@@ -414,6 +433,13 @@ def _formatear_resumen(resumen: ResumenSeed) -> str:
         "- seed_escenario_f_elena: "
         f"Elena creditos={resumen.escenario_f_elena.total_creditos_estudiante_e} "
         f"nota_media={resumen.escenario_f_elena.nota_media_estudiante_e}"
+    )
+    lineas.append(
+        "- seed_escenario_b_sofia: "
+        f"Sofia disponibilidad_anterior={resumen.escenario_b_sofia.horas_semanales_version_anterior}h "
+        f"disponibilidad_actual={resumen.escenario_b_sofia.horas_semanales_actual}h "
+        f"experiencias={resumen.escenario_b_sofia.total_experiencias} "
+        f"competencias_acreditadas={resumen.escenario_b_sofia.total_competencias_acreditadas}"
     )
     lineas.append(
         f"- advertencias esperadas (gap conocido del extractor, ver "
