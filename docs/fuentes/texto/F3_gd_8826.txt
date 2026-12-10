@@ -1,0 +1,115 @@
+Guía Docente
+DATOS DE IDENTIFICACIÓN
+Titulación:
+Grado en Ingeniería de Sistemas de Inteligencia Artificial
+Ámbito
+Ingeniería Informática y de Sistemas.
+Facultad/Escuela:
+Escuela Politécnica Superior
+Asignatura:
+Aprendizaje Automático I
+Tipo:
+Obligatoria
+Créditos ECTS:
+6
+Curso:
+2
+Código:
+8826
+Periodo docente:
+Tercer semestre
+Materia:
+Inteligencia Artificial
+Módulo:
+Tecnologías Específicas de la Inteligencia Artificial
+Tipo de enseñanza:
+Presencial
+Idioma:
+Castellano
+Total de horas dededicación del alumno:
+150
+Equipo Docente
+Correo Electrónico
+Marta Salas García
+marta.salas@ufv.es
+DESCRIPCIÓN DE LA ASIGNATURA
+La asignatura Aprendizaje Automático I ofrece una introducción a los principios y técnicas fundamentales en ladisciplina. Comenzando con una visión general del aprendizaje automático, los estudiantes explorarán elreconocimiento de patrones y avanzarán hacia el aprendizaje no supervisado con un enfoque en técnicas declustering y sus modelos avanzados. También cubrirá el aprendizaje supervisado, abordando métodos deregresión y clasificación. A lo largo del curso, se enfatizará tanto la teoría subyacente como la aplicación prácticade estos métodos, preparando a los estudiantes para desarrollar y evaluar modelos de aprendizaje automático endiversos contextos.
+Página 1
+Esta asignatura corresponde al módulo Tecnologías Específicas de la Inteligencia Artificial y, dentro de éste, ala materia Inteligencia Artificial. Se imparte en el primer semestre del segundo curso de los estudios de Grado enIngeniería de Sistemas de Inteligencia Artificial, y requiere de una dedicación de 150 horas por parte del alumno.
+OBJETIVO
+El objetivo final de la asignatura Aprendizaje Automático I es capacitar a los estudiantes para comprender,desarrollar y aplicar modelos de aprendizaje automático en la resolución de problemas del mundo real.
+Los fines especficos de la asignatura son:
+Los estudiantes adquirirán conocimientos sólidos en las técnicas y teorías fundamentales del aprendizajesupervisado y no supervisado, incluyendo métodos de regresión, clasificación y clustering. 
+Los estudiantes estarán preparados para analizar datos, reconocer patrones, implementar algoritmos avanzados yevaluar el rendimiento de los modelos, contribuyendo de manera efectiva a proyectos en diversas áreas como lainteligencia artificial, ciencia de datos y otras disciplinas tecnológicas.
+CONOCIMIENTOS PREVIOS
+Como conocimientos previos y complementarios de la asignatura Aprendizaje Automático I se encuentran los delas asignaturas Estadística I \(1º\) y Fundamentos de Inteligencia Artificial \(1º\).
+CONTENIDOS
+Introducción al aprendizaje automático
+l
+Reconocimiento de patrones
+l
+Aprendizaje no supervisado. Clustering
+l
+Modelos avanzados de clustering
+l
+Aprendizaje supervisado. Métodos de regresión
+l
+Aprendizaje supervisado. Métodos de clasificación
+l
+ACTIVIDADES FORMATIVAS
+La metodología seguida en esta asignatura está dirigida a conseguir un aprendizaje significativo por parte delalumno de los conceptos y técnicas fundamentales de la materia. Por ese motivo se combinan leccionesexpositivas con clases prácticas, sesiones de laboratorio y presentación de trabajos, de manera que se favorezcala participación del alumno y la interacción alumno-profesor y alumno-alumno como vía para fomentar elaprendizaje colaborativo y la capacidad de auto-aprendizaje, todo ello mediante estrategias de resolución deproblemas y metodologías de intervención.
+Las actividades no presenciales, que pueden ser tanto de tipo individual como colectivo, serán supervisadas por elprofesor en clases y tutorías, tanto individuales como de grupo, estando encaminadas a favorecer el aprendizajeautónomo y colaborativo.
+El trabajo presencial se completará con trabajo autónomo por parte del alumno, en algunos casos desarrollados engrupo, de manera que se fomente el aprendizaje cooperativo. Las actividades de carácter no presencial previstasincluyen el estudio individual, que permitirá trabajar en la fijación de los conceptos teóricos abordados en las clasesexpositivas correspondientes a todas las materias del módulo y adquirir la destreza práctica que se persigue conlas clases prácticas y los laboratorios, que aplicarán el aprendizaje por descubrimiento. Para el desarrollo de las
+Página 2
+competencias y habilidades en esta asignatura son igualmente importantes los trabajos individuales y grupales.
+Todo el estudio y trabajo realizado por el alumno será supervisado y guiado por el profesor mediante tutorías,individuales o en grupo. Finalmente, con el fin de facilitar al alumno el acceso a los materiales y la planificación desu trabajo, así como la comunicación con el profesor y el resto de alumnos, se empleará el Aula Virtual, que es unaplataforma de aprendizaje que ofrece diferentes recursos electrónicos para complementar, de forma muy positiva,el aprendizaje del alumno.
+DISTRIBUCIÓN DE LOS TIEMPOS DE TRABAJO
+ACTIVIDAD PRESENCIAL
+TRABAJO AUTÓNOMO/ACTIVIDAD NOPRESENCIAL
+60   horas
+90   horas
+CLASES EXPOSITIVAS PARTICIPATIVAS.Sesiones donde el profesor de forma expositivapresenta un contenido concreto que puede estarapoyado en la utilización de recursos detecnológicos de presentación. Tras la exposiciónsuele haber un periodo de explicación de dudas odebate sobre lo expuesto que ayuda a la reflexiónsobre el conocimiento trasmitido por el profesor. 25h
+l
+ACTIVIDADES PARTICIPATIVAS GRUPALES.Incluyen trabajo en equipo, resolución de ejerciciosy problemas, presentaciones, seminarios, debates,foros y chats. Pueden desarrollarse en escenariospresenciales o virtuales. 12h
+l
+LABORATORIOS, TALLERES, PRÁCTICAS.Actividades donde predomina el aprender haciendo,orientadas a la adquisición de conocimientos yhabilidades de índole práctica y que normalmenterequieren un conocimiento teórico previo que seaplica durante la actividad. Pueden desarrollarsedentro del aula, en laboratorios o incluso fuera delcampus, como visitas, estancias, exposiciones, etc.Pueden ser realizadas de forma individual ogrupal. 19h
+l
+EVALUACIÓN. Actividad orientada a evaluar elaprendizaje del alumno. Conlleva un feedback demejora y posiblemente una calificación, siendo estaobligada en la evaluación final de la asignatura,donde el profesor da fe de los resultados deaprendizaje alcanzados por el estudiante. 4h
+l
+TRABAJO PERSONAL INDIVIDUAL YESTUDIO AUTÓNOMO. El alumno trabaja loscontenidos de la asignatura o materia. Sedestina a la adquisición por parte del alumno deconocimiento tanto teórico como práctico.Puede incluir lecturas, revisión dedocumentación, resolución de cuestionarios,ejercicios y problemas, realización de memorias,trabajos o proyectos, así como elaboración depresentaciones, realizados de forma autónomapor el alumno. Puede ser realizada enescenarios virtuales o presenciales. 90h
+l
+RESULTADOS DE APRENDIZAJE
+Página 3
+Relacionar los distintos ámbitos de aplicación con modelos y técnicas de Aprendizaje Automático.Aplicar los modelos de Inteligencia Artificial necesarios de acuerdo con el tipo de problema.Utilizar métodos de resolución de problemas propios de la Inteligencia Artificial con autonomía o en equipo.
+RESULTADOS DE APRENDIZAJE ESPECIFICOS
+Conoce los fundamentos del aprendizaje automático.
+Aprende a aplicar correctamente las técnicas de aprendizaje automático para obtener resultados fiables ysignificativos.
+Conoce las técnicas más representativas de aprendizaje no supervisado, y supervisado.
+Aplica la técnica de aprendizaje automático adecuada según sea un problema de clasificación o regresión.
+Implementa algoritmos básicos de aprendizaje automático con Python.
+SISTEMA DE EVALUACIÓN DEL APRENDIZAJE
+CONVOCATORIA ORDINARIA
+60 % exámenes de carácter teórico-práctico. Se requiere una nota mínimo de 5 en esta parte para realizarmedia.
+l
+35% trabajos y entregas realizadas por el alumno de forma individual o grupal. Se requiere una nota mínimade 5 en esta parte para realizar media.
+l
+5% participación activa en clase. Requiere asistencia igual o superior al 80%.
+l
+ALUMNOS CON DISPENSA
+Los alumnos que tengan concedida dispensa académica serán evaluados de la misma manera. Respecto alporcentaje del 5% de participación será necesaria la asistencia del alumno a un mínimo de una tutoríademostrando interés por la asignatura.
+CONVOCATORIA EXTRAORDINARIA
+La evaluación en convocatoria extraordinaria tiene los mismos elementos que en convocatoria ordinaria. Tantopara el examen final como para la práctica se mantendrán las calificaciones de convocatoria ordinaria siempre ycuando hayan sido de 5 o superior.
+La calificación del 5% de participación no es recuperable y se contabilizará la calificación obtenida duranteconvocatoria ordinaria.
+IMPORTANTE:
+Cualquier tipo de fraude o plagio por parte del alumno en una actividad evaluable será sancionado según serecoge en la Normativa de Convivencia de la UFV. A estos efectos, se considera "plagio" cualquier intento dedefraudar el sistema de evaluación, como copia en ejercicios, exámenes, prácticas, trabajos o cualquier otro tipode entrega, bien de otro compañero, bien de materiales o dispositivos no autorizados, con el fin de hacer creer alprofesor que son propios.
+El alumno dispone de 6 convocatorias para superar esta asignatura. La Normativa de Evaluación de la UFV recogetodo lo relativo a los procesos de evaluación y consumo de convocatorias.
+BIBLIOGRAFÍA Y OTROS RECURSOS
+Página 4
+Básica
+Profesor Material de la asignatura 2024
+Pang-Ning Tan, Michael Steinbach & Vipin Kumar Introduction to Data Mining
+Jiawei Han & Micheline Kamber Data Mining: Concepts and Techniques
+Complementaria
+Christopher M. Bishop Pattern Recognition and Machine Learning
+Mohammed J. Zaki & Wagner Meira, Jr. Data Mining and Machine Learning: Fundamental Concepts andAlgorithms
+Página 5

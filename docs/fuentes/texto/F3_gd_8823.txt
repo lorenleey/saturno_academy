@@ -1,0 +1,109 @@
+Guía Docente
+DATOS DE IDENTIFICACIÓN
+Titulación:
+Grado en Ingeniería de Sistemas de Inteligencia Artificial
+Ámbito
+Ingeniería Informática y de Sistemas.
+Facultad/Escuela:
+Escuela Politécnica Superior
+Asignatura:
+Bases de Datos
+Tipo:
+Obligatoria
+Créditos ECTS:
+6
+Curso:
+2
+Código:
+8823
+Periodo docente:
+Tercer semestre
+Materia:
+Sistemas para la Gestión de los Datos
+Módulo:
+Tecnologías Específicas de la Inteligencia Artificial
+Tipo de enseñanza:
+Presencial
+Idioma:
+Castellano
+Total de horas dededicación del alumno:
+150
+Equipo Docente
+Correo Electrónico
+Gonzalo de las Heras de Matías
+gonzalo.delasheras@ufv.es
+DESCRIPCIÓN DE LA ASIGNATURA
+Esta asignatura corresponde al módulo Tecnologías Específicas de la Inteligencia Artificial y, dentro de éste, a lamateria Sistemas para la Gestión de los Datos. Se imparte en el tercer semestre de los estudios de Grado enIngeniería de Sistemas de Inteligencia Artificial \(Plan 2023\), y requiere de una dedicación de 150 horas por partedel alumno.
+La asignatura se centra en definir el concepto de base de datos, aprendiendo a implementarlas e ingestar y extraerinformación. En primer lugar, trata el análisis del problema para poder identificar los datos y las relacionesexistentes entre los mismos, con el fin de diseñar modelos conceptuales de datos. A continuación, se establecenlos componentes básicos de modelos relacionales normalizados. Atendiendo a los lenguajes de definición y
+Página 1
+manipulación de las bases de datos, se procederá a estudiar tanto la implementación en un determinado sistemagestor de bases de datos, como la explotación de la base de datos propiamente dicha mediante el lenguaje SQL.
+OBJETIVO
+El estudio de los Sistemas de Bases de Datos, como parte fundamental de los sistemas orientados a InteligenciaArtificial, pretende que el alumno adquiera los conceptos fundamentales de diseño, lenguajes de consulta yactualización, de implementación y de administración de bases de datos. Así también se busca que el alumno seacapaz de adaptar un modelo de datos a los requerimientos de un sistema gestor de bases de datos, y comprenderlos distintos niveles de visión de la información y su repercusión en la integridad, disponibilidad y confidencialidadde la misma dentro del sistema.
+Los fines especficos de la asignatura son:
+Comprender qué es una base de datos y las diferencias entre las de tipo relacional y no relacional.
+Diseñar modelos en base a problemas de negocio y atendiendo a las ventajas e inconvenientes del propio diseño.
+Manejar el lenguaje SQL sobre base de datos relacionales para insertar, extraer y manejar información.
+CONOCIMIENTOS PREVIOS
+Se recomienda disponer de los conocimientos básicos de Álgebra y Programación, ambas de primer curso de latitulación.
+CONTENIDOS
+Tema 1. Introducción a Bases de Datos.
+Tema 2. Diseño de Bases de Datos Relacionales.
+Tema 3. El lenguaje SQL. Intrucciones básicas.
+Tema 4. El lenguaje SQL. Intrucciones avanzadas.
+ACTIVIDADES FORMATIVAS
+La metodología seguida en esta asignatura está dirigida a conseguir un aprendizaje significativo por parte delalumno de los conceptos y técnicas fundamentales de la materia. Por ese motivo se combinan sesiones "LecciónExpositiva" con "Clases Prácticas" de manera que se favorezca la participación del alumno y la interacción alumno-profesor y alumno-alumno como vía para fomentar el aprendizaje colaborativo y la capacidad de autoaprendizaje,todo ello mediante estrategias de resolución de problemas y metodologías de intervención. Las actividades nopresenciales, que pueden ser tanto de tipo individual como colectivo, serán supervisadas por el profesor en clasesy "Tutorías", tanto individuales como de grupo, estando encaminadas a favorecer el aprendizaje autónomo ycolaborativo.
+El trabajo presencial se completará con trabajo autónomo por parte del alumno, en algunos casos desarrollados engrupo, de manera que se fomente el aprendizaje cooperativo. Las actividades de carácter no presencial previstasincluyen el "Estudio y Trabajo Individual", que permitirá trabajar en la fijación de los conceptos teóricos abordadosen las sesiones de "Lección Expositivas" correspondientes a todas las materias del módulo y adquirir la destrezapráctica que se persigue con las clases prácticas, que aplicarán el aprendizaje por descubrimiento basado enproblemas. Para el desarrollo de las competencias y habilidades en esta asignatura es igualmente importante el"Trabajo en Grupo". Todo el estudio y trabajo realizado por el alumno será supervisado y guiado por el profesormediante "Tutorías", individuales o en grupo.
+Finalmente, con el fin de facilitar al alumno el acceso a los materiales y la planificación de su trabajo, así como lacomunicación con el profesor y el resto de alumnos, se empleará el Aula Virtual, que es una plataforma deaprendizaje que ofrece diferentes recursos electrónicos para complementar, de forma muy positiva, el aprendizajedel alumno.
+Página 2
+DISTRIBUCIÓN DE LOS TIEMPOS DE TRABAJO
+ACTIVIDAD PRESENCIAL
+TRABAJO AUTÓNOMO/ACTIVIDAD NOPRESENCIAL
+60   horas
+90   horas
+Clases expositivas participativas 20h
+l
+Laboratorios, talleres y prácticas 20h
+l
+Actividades participaticas grupales 16h
+l
+Evaluación 4h
+l
+Trabajo personal individual y estudioautónomo 90h
+l
+Competencias transversales
+Configurar infraestructuras de TI para la explotación de sistemas de inteligencia artificial en entornos on-site ycloud  y en un contexto empresarial específico.
+RESULTADOS DE APRENDIZAJE
+Identificar las técnicas de adquisición, almacenamiento y procesamiento de datos en el contexto de la InteligenciaArtificial, así como las principales plataformas y sistemas de bases de datos.
+Configurar infraestructuras de TI para la explotación de sistemas de inteligencia artificial en entornos on-site y cloudy en un contexto empresarial específico.
+RESULTADOS DE APRENDIZAJE ESPECIFICOS
+Modelar los problemas y situaciones reales como elementos de una base de datos.
+Realizar modelos de datos normalizados.
+Adaptar modelos de datos a los requerimientos del Sistema Gestor de Bases de Datos.
+Identificar los factores determinantes para garantizar la integridad y disponibilidad en el diseño de una base de datos.
+Explotar los datos conforme a especificaciones establecidas utilizando entornos de desarrollo de cuarta generación ogeneradores de código.
+Realizar consultas en una base de datos expresándolas mediante el lenguaje elegido
+Página 3
+SISTEMA DE EVALUACIÓN DEL APRENDIZAJE
+La calificación final se compone de los siguiente items:
+[1] 60% - Pruebas escritas u orales, de desarrollo, de respuesta corta o tipo test.
+l
+[2] 35% - Prácticas de laboratorio, ejercicios, trabajos y proyectos individuales y grupales.
+l
+[3] 05% - Asistencia y participación en las actividades presenciales en el aula.
+l
+Atendiendo a las siguientes normas:
+Es necesario obtener un mínimo en [1] y [2] de 5 puntos sobre 10 para poder aprobar la asignatura.
+l
+Para obtar a [3] se debe disponer de un mínimo de 80% de asistencia.
+l
+En caso de suspender la asignatura, se conserva la calificación de los items [1] y/o [2], si estuvieranaprobados.
+l
+Los alumnos que no hayan alcanzado la nota mínima en [1] o [2], habiendo suspendido por tanto en laconvocatoria ordinaria, podrán optar a una recuperación en la convocatoria extraordinaria. En ambasrecuperaciones \(ordinaria y extraordinaria\) el alumno se presentará sólo a las partes que tenga evaluadas pordebajo de 5, con excepción de las Prácticas que siempre se recuperarán en la convocatoria extraordinaria. Elalumno dispone de 6 convocatorias para superar esta asignatura. La Normativa de Evaluación de la UFV recogetodo lo relativo a los procesos de evaluación y consumo de convocatorias. A efecto de cómputo de las mismas enuna asignatura, solamente se contabilizarán como consumidas aquellas en las que el alumno se haya presentadoa todas las pruebas de evaluación, o a una parte de las mismas, siempre que su peso en la nota final supere el50%, aunque no se presente al examen final. Se entenderá que un alumno se ha presentado a una prueba aunquela abandone una vez comenzada la misma. La condición de No Presentado en la convocatoria.
+DISPENSA: Aquellos alumnos que estén exentos de la obligación de asistir a clase, bien por segunda matrícula enla asignatura o sucesivas, bien por contar con autorización expresa de la Dirección del Grado, serán evaluados porel mismo tipo de pruebas. El 5% de la participación [3] en clase podrán obtenerlo asistiendo al menos a trestutorías con el profesor responsable de la asignatura. Los alumnso deben solicitarlas y serán los encargados deorganizarlas, entregando un orden del día aproximado.
+PLAGIO: Cualquier tipo de fraude o plagio por parte del alumno en una actividad evaluable, será sancionado segúnse recoge en la Normativa de Convivencia de la UFV. A estos efectos, se considerará "plagio" cualquier intento dedefraudar el sistema de evaluación, como copia en ejercicios, exámenes, prácticas, trabajos o cualquier otro tipode entrega, bien de otro compañero, bien de materiales o dispositivos no autorizados, con el fin de hacer creer alprofesor que son propios.
+BIBLIOGRAFÍA Y OTROS RECURSOS
+Básica
+Juan A. Buenaga Chapado ...[et al]. Diseño de una base de datos relacional para el tratamiento de las memoriasde planeamiento[recurso electronico] /  Madrid :Asociación de Geógrafos Españoles,2005.
+Luis Hueso Ibáñez. Administración de sistemas gestores de bases de datos / Segunda edición. Paracuellos deJarama, Madrid :Ra-Ma,2015.
+C. J. Date. Introducción a los sistemas de bases de datos / 7ª ed. México :Pearson Educación,2001.
+Página 4

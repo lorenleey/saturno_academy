@@ -1,0 +1,134 @@
+Guía Docente
+DATOS DE IDENTIFICACIÓN
+Titulación:
+Grado en Ingeniería de Sistemas de Inteligencia Artificial
+Ámbito
+Ingeniería Informática y de Sistemas.
+Facultad/Escuela:
+Escuela Politécnica Superior
+Asignatura:
+Álgebra y Cálculo Avanzados
+Tipo:
+Formación Básica
+Créditos ECTS:
+6
+Curso:
+1
+Código:
+8807
+Periodo docente:
+Segundo semestre
+Materia:
+Matemáticas
+Módulo:
+Formación Básica
+Tipo de enseñanza:
+Presencial
+Idioma:
+Castellano
+Total de horas dededicación del alumno:
+150
+Equipo Docente
+Correo Electrónico
+Héctor Reyes Martín
+hector.reyes@ufv.es
+DESCRIPCIÓN DE LA ASIGNATURA
+La asignatura de Álgebra y Cálculo avanzados supone una ampliación de los temas conocidos en Algebra yCálculo, profundizando de mayor forma en la Matemática estructuralista y en las aplicaciones geométricas delálgebra lineal y el cálculo diferencial e integral en una y varias variables. La asignatura parte de los conocimientosadquiridos en la primera parte para profundizar en los aspectos geométricos del álgebra y sus aplicaciones quemás adelante servirán de base para metodologías de representación gráfica. Por otra parte, aborda los conceptosde estructuras algebraicas en relación a la computación.
+Lleva al alumno a profundizar en los importantes fundamentos teoricos y practicos de las Matematicas, siendo
+Página 1
+algunas de sus aplicaciones el estudio de las estructuras de datos, la seguridad informatica, los codigos decomunicacion, el tratamiento masivo de los datos, los algoritmos complejos, la compresion de la informacion y losalgoritmos que subyacen detras de las Redes Neuronales, entre otras. El alumno profundizará a traves del calculoen como interaccionan las matematicas con la actividad humana y como herramienta para la toma de decisionesbuscando relaciones, lenguajes y metodos para ordenar y armonizar, desde niveles mas abstractos, los resultadosy lenguajes y sacar nuevas formas de relacion entre los objetos ya existentes.
+Para ello el alumno debe conocer el lenguaje matematico, debe ser capaz de discernir que informacion esrelevante y pasarla a notacion matematica, sistematizar, modelizar, analizar e interpretar los resultados, paraposteriormente buscar las herramientas necesarias para poder simular la realidad e interpretarla. 
+Esta asignatura contribuye al desarrollo de la capacidad de razonamiento matematico, asi como a la maduracionde las capacidades de abstraccion y concrecion, pilares fundamentales para la formacion del ingeniero y para elejercicio de su profesion. 
+OBJETIVO
+El objetivo fundamental de la asignatura es formar profesionales que desarrollen el pensamiento efectivo, concapacidad analítica y diagnostica para tomar decisiones, argumentar y otras acciones creativas o críticas, siendocoherentes y honestos en sus juicios.
+Los fines específicos de la asignatura son:
+El alumno aplicara el pensamiento efectivo en la resolución de problemas utilizando las técnicas estudiadas.
+El alumno conocerá la relación entre la mente humana y la realidad, contemplando el cálculo matemático desdesus cualidades intrínsecas: el razonamiento lógico, la abstracción y la utilidad.
+El alumno descubrirá el rigor como una característica inherente al método matemático.
+El alumno se habituara a la modelización matemática de problemas reales y comprenderá los límites de lasherramientas en su aplicación.
+CONOCIMIENTOS PREVIOS
+Los conceptos de las asignaturas de Álgebra y Cálculo de primer cuatrimestre.
+CONTENIDOS
+Matemática estructuralista y aplicaciones geométricas de álgebra líneal
+Estructuras algebraicas en relación con la computación
+Funciones de varias variables: continuidad, representación gráfica, diferenciación y operadores fundamentales
+Técnicas de integración de funciones de varias variables y sus aplicaciones más comunes.
+ÁLGEBRA
+Clasificación de endomorfismos.
+Forma de Jordan.
+Espacios afines y euclídeos.
+Descomposición en valores singulares.
+CÁLCULO
+Calculo diferencial en varias variables.
+Estudio local de funciones de varias variables.
+Integración en varias variables.
+Página 2
+ACTIVIDADES FORMATIVAS
+1.- CLASES EXPOSITIVAS PARTICIPATIVAS
+Clases presenciales con exposición de contenidos y actividades por parte del profesor con participación de losestudiantes. Se usará el modelo de exposición activa y participativa por parte de los alumnos. Las clases prácticasse desarrollarán mediante actividades de resolución de forma individual o en grupo, de ejercicios de aplicación delos conocimientos fundamentales.
+2.- ACTIVIDADES PARTICIPATIVAS GRUPALES
+Se dedicarán sesiones a la resolución de ejercicios e implementación del código fuente para resolver ejercicios conlas técnicas matemáticas estudiadas.
+3.- LABORATORIOS, TALLERES, PRÁCTICAS
+Los laboratorios o prácticas de programación se desarrollarán mediante actividades de análisis y discusión desituaciones planteadas en el aula, aplicando los conocimientos adquiridos y enfocándolos a la toma de decisiones.Las metodologías a emplear por el profesor se centran en el concepto de "clase invertida" \(Flipped Learning\),enfatizando el trabajo en equipo y potenciando, entre otros, los aprendizajes cooperativo, basado en problemas ybasado en proyectos.
+4.- TUTORÍA Y SEGUIMIENTO ACADÉMICO
+Tutorías:
+-Individuales: con el objetivo de revisar y debatir los temas presentados en clase y aclarar dudas o dar seguimientoal trabajo del alumno.
+-Grupales: para el seguimiento del aprendizaje colaborativo del alumno se desarrollaran sesiones síncronas. Lascitas serán fijadas por el profesor y comunicadas al grupo de alumnos.
+El alumno contará con un espacio virtual con la plataforma Canvas \(en el Campus e-Learning\), donde podrátrabajar tanto de forma individual, como de forma colaborativa con otros compañeros, mantener tutorías y si serequiere impartir sesiones con videoconferencia en remoto con apoyo en foros y uso de otros recursos online.
+5.- TRABAJO PERSONAL INDIVIDUAL Y ESTUDIO AUTÓNOMO
+Se potencia la autonomía en el estudio y adquisición de conocimientos, a partir de las orientaciones metodológicasdel profesor y la bibliografía y otros recursos recomendados.
+6.- EVALUACIÓN
+Las pruebas de evaluación de demostración de los objetivos marcados mediante los resultados de aprendizaje, serealizarán con pruebas objetivas de evaluación \(exámenes\) en las que el alumno demostrara su capacidad deaprendizaje autónomo.
+DISTRIBUCIÓN DE LOS TIEMPOS DE TRABAJO
+ACTIVIDAD PRESENCIAL
+TRABAJO AUTÓNOMO/ACTIVIDAD NOPRESENCIAL
+60   horas
+90   horas
+Clases expositivas participativas 30h
+l
+Actividades participativas grupales 16h
+l
+Laboratorios, talleres, prácticas 10h
+l
+Evaluación 4h
+l
+RESULTADOS DE APRENDIZAJE
+Aplicar de forma metodológica técnicas matemáticas, estadísticas y de programación en la solución a problemasde Inteligencia Artificial.
+Página 3
+Desarrollar las habilidades adecuadas en la resolución de problemas de cálculo y álgebra empleando recursosinformáticos, como Matlab.
+Conocer los conceptos de espacios afines y euclídeos, los valores singulares de una matriz y sus aplicaciones.Manejar las aplicaciones del álgebra lineal en la resolución de problemas. Conocer los operadores fundamentales deuso común sobre funciones de varias variables, tanto escalares como vectoriales así como su integración yoptimización.
+RESULTADOS DE APRENDIZAJE ESPECIFICOS
+Utilizar los conceptos básicos de optimización para determinar máximos, mínimos y cortes con los ejes.
+Aplicar los conceptos del cálculo diferencial para problemas de razón de cambio en diferentes contextos.
+Calcular integrales indefinidas y sus aplicaciones a los problemas de valores particulares y condiciones iniciales.
+Aplicar las integrales definidas para el cálculo de áreas, volúmenes y longitud de curvas.
+Conocer lo que es una base de un espacio vectorial y los cambios entre bases.
+Interpretar las aplicaciones entre espacios vectoriales.
+Calcular el núcleo y la imagen de una aplicación lineal.
+Calcular los autovalores y autovectores asociados a una aplicación lineal.
+SISTEMA DE EVALUACIÓN DEL APRENDIZAJE
+CONVOCATORIA ORDINARIA \(evaluación continua\)
+El sistema de evaluación que se realizara en la asignatura recoge los siguientes parámetros y ponderación en lacalificación de la nota del cuatrimestre:
+a\) Pruebas teórico-prácticas: 70%. Los exámenes parciales tendrán carácter eliminatorio, siempre que se obtengauna calificación de 4 o superior en cada uno de ellos y una media de 5 o superior. 
+Evaluación continua:
+b\) Presentación, defensa de trabajos o prácticas individuales o de equipo: 20%. Si la práctica entregada quedasuspensa con menos de 4, se tendrá que volver a entregar, no pudiendo alcanzar una nota superior a 7. Elprofesor se guarda el derecho de solicitar una defensa oral por parte del alumno de cualquier trabajo escrito ymodificar consecuentemente la calificación. No se corregirán trabajos entregados fuera del plazo establecido paraello.
+c\) Asistencia, participación activa en las actividades presenciales y realización de ejercicios en el aula: 10%. 
+La evaluación continua \(partados b y c descritos más arriba\) se perderá \(30% de la nota final\) con una asistenciainferior al 80%, por lo que en este caso se deberá realizar completo el examen de la convocatoria ordinaria \(70%\),debiendo alcanzar favorablemente al menos un 40% en cada una de las dos partes para poder realizar la media. 
+Los alumnos que quieran subir nota, bien porque han aprobado la asignatura por parciales o alguna de estaspruebas está aprobada, pueden presentarse al examen de la convocatoria ordinaria. Deben hacerlo completo,debiendo obtener un 4 o más en cada una de las dos partes y una media igual o superior a 5. La realización de laprueba sustituirá las calificaciones obtenidas por los parciales eliminatorios. Si el estudiante estima que la pruebano ha salido de modo satisfactorio a sus intereses, entregará el ejercicio indicando que solicita que no seacorregido.
+Los alumnos sujetos al sistema alternativo de evaluación tendrán que asistir a 3 tutorías durante el periodo docenteordinario para valorar el 5% asignado a la Participación. Los alumnos que matriculen la asignatura por segunda vez
+Página 4
+o sucesivas podrán acogerse al sistema de evaluación continua, en cuyo caso tendrán que cumplir con todos losrequisitos, incluida la asistencia a clase, o acogerse al sistema alternativo de evaluación. En cualquiera de loscasos anteriores para poder ponderar los elementos detallados en la evaluación el alumno debe tener unacalificación de al menos 5 en los exámenes escritos.
+CONVOCATORIA EXTRAORDINARIA Se realizará una única prueba teórico-práctica correspondiente al 90% de lacalificación final. Se debe obtener al menos un 40% de la puntuación en cada parte de los bloques temáticos de laasignatura y un 5 o más en el cómputo total de la prueba para aprobar. La calificación obtenida en las prácticas alo largo del curso corresponderá al 10% restante. La participación en clase y/o trabajos no se recuperarán, salvodispensa expresa de la Dirección del Grado, en cuyo caso, podrán recuperarse presentando ejercicios adeterminar por el profesor, siempre antes de la fecha de examen de la convocatoria extraordinaria. Para superar laasignatura con éxito, se deberá alcanzar un mínimo de 5 puntos sobre 10, una vez sumadas todas las partes.
+Para cualquier examen, sea de la convocatoria extraordinaria, se exige su realización con bolígrafo azul oscuro onegro, nunca a lápiz, pues quedaría invalidada la respuesta realizada con este último material.
+Para cualquier convocatoria, el criterio de calificación de un ejercicio de un examen será siempre el 50% asociadoal planteamiento adecuado y el otro 50% a la resolución matemática del mismo. Se exige así mismo incluir brevesexplicaciones, indicando qué se hace y por qué. Se deben justificar las respuestas.
+Cualquier tipo de fraude o plagio por parte del alumno en una actividad evaluable, será sancionado según serecoge en la Normativa de Convivencia de la UFV. A estos efectos, se considerará "plagio" cualquier intento dedefraudar el sistema de evaluación, como copia en ejercicios, exámenes, prácticas, trabajos o cualquier otro tipode entrega, bien de otro compañero, bien de materiales o dispositivos no autorizados, con el fin de hacer creer alprofesor que son propios.
+BIBLIOGRAFÍA Y OTROS RECURSOS
+Básica
+Rodríguez, E. H., Gallo, M. J. V., & Moro, M. Á. Z. Álgebra lineal y geometría. Pearson \(2012\)
+Marsden, J. E., & Tromba, A. J. Cálculo vectorial ADDISON WESLEY \(2004\)
+Complementaria
+Poole D. Algebra lineal. Una introducción moderna 3ª Cengage \(2011\)
+Larson R, Edwards, B.H.  Cálculo 9ª McGrawHill \(2010\)
+Lay D. Lay, S., McDonald J.  Álgebra lineal y sus aplicaciones 5ª Pearson \(2016\)
+Thomas, J. B. Cálculo en una variable 13ª  Person \(2016\)
+Página 5

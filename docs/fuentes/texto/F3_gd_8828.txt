@@ -1,0 +1,108 @@
+Guía Docente
+DATOS DE IDENTIFICACIÓN
+Titulación:
+Grado en Ingeniería de Sistemas de Inteligencia Artificial
+Ámbito
+Ingeniería Informática y de Sistemas.
+Facultad/Escuela:
+Escuela Politécnica Superior
+Asignatura:
+Complejidad Computacional
+Tipo:
+Formación Básica
+Créditos ECTS:
+6
+Curso:
+2
+Código:
+8828
+Periodo docente:
+Cuarto semestre
+Materia:
+Informática
+Módulo:
+Formación Básica
+Tipo de enseñanza:
+Presencial
+Idioma:
+Castellano
+Total de horas dededicación del alumno:
+150
+Equipo Docente
+Correo Electrónico
+Gonzalo de las Heras de Matías
+gonzalo.delasheras@ufv.es
+DESCRIPCIÓN DE LA ASIGNATURA
+La asignatura de Complejidad Computacional describe los distintos métodos de análisis y diseño de algoritmos ysu aplicación en el desarrollo de soluciones que, en última instancia, deberán poder ser expresadas con unlenguaje de programación. Para ello, la asignatura estudia la complejidad computacional de los distintos métodosalgorítmicos, determinando en el proceso cual es el mejor en cada caso.
+Esta asignatura corresponde al módulo Formación Básica y, dentro de éste, a la materia Informática . Se imparteen el segundo semestre del segundo curso de los estudios de Grado en Ingeniería de Sistemas de InteligenciaArtificial \(Plan 2023\) y requiere de una dedicación de 150 horas por parte del alumno.
+La asignatura abarca la presentación de los principales paradigmas algorítmicos, que serán aplicados a la
+Página 1
+resolución de problemas básicos en computación como pueden ser la ordenación de datos, el recorrido de árbolesy grafos, el problema de la mochila, así como la generación y la resolución automáticas de laberintos, por citar soloalgunos, con un especial interés en el estudio de la complejidad de dichos problemas.
+La mayoría de los contenidos de esta asignatura son metodologías para la resolución óptima de problemas que sedan en la vida real, incluso para aquellos que computacionalmente no tienen solución a día de hoy, como elproblema del viajante de comercio. Estos retos y planteamientos provocarán la curiosidad del alumno y le animarána investigar distintas soluciones a problemas existentes en el plano humano y técnico de una sociedad cambiantesocial y tecnológicamente.
+OBJETIVO
+El principal objetivo de la asignatura de Complejidad Computacional es describir y análizar las bases teóricas de lacomplejidad temporal y espacial de los algoritmos. A partir de este conocimiento teórico, se estudia la forma decalcular la complejidad para un algoritmo concreto. Como conclusión se estudian distintos métodos de análisis ydiseño de algoritmos y su aplicabilidad en el desarrollo de soluciones a problemas genéricos. El objetivo final esque el alumno, a partir de la base teórica recibida y los ejercicios prácticos realizados, pueda estudiar lacomplejidad computacional de sus soluciones algorítmicas perimiéndole elegir e implementar la mejor opción entrelas posibles en base a distintas estrategias de implementación.
+Los fines especficos de la asignatura son:
+Conocer y comprender las bases teóricas y los problemas históricos de la Complejidad Computacional, como es elproblema "¿P=NP?"
+Analizar la complejidad de un problema, diseñar e implentar el algoritmo que lo resuelve con menor costecomputacional posible.
+Aplicar diversas técnicas para la optimización computacional de los algoritmos.
+CONOCIMIENTOS PREVIOS
+Se recomienda disponer de los conocimientos básicos de Estructura de datos, Algoritmia, Cálculo y Programación.
+CONTENIDOS
+Tema 1. Introducción a la Complejidad Computacional.
+Tema 2. Casos de estudio algorítmico.
+Tema 3. Paradigmas computacionales.
+ACTIVIDADES FORMATIVAS
+La metodología seguida en esta asignatura está dirigida a conseguir un aprendizaje significativo por parte delalumno de los conceptos y técnicas fundamentales de la materia. Por ese motivo se combinan sesiones "LecciónExpositiva" con "Clases Prácticas" de manera que se favorezca la participación del alumno y la interacción alumno-profesor y alumno-alumno como vía para fomentar el aprendizaje colaborativo y la capacidad de autoaprendizaje,todo ello mediante estrategias de resolución de problemas y metodologías de intervención. Las actividades nopresenciales, que pueden ser tanto de tipo individual como colectivo, serán supervisadas por el profesor en clasesy "Tutorías", tanto individuales como de grupo, estando encaminadas a favorecer el aprendizaje autónomo ycolaborativo.
+El trabajo presencial se completará con trabajo autónomo por parte del alumno, en algunos casos desarrollados engrupo, de manera que se fomente el aprendizaje cooperativo. Las actividades de carácter no presencial previstasincluyen el "Estudio y Trabajo Individual", que permitirá trabajar en la fijación de los conceptos teóricos abordadosen las sesiones de "Lección Expositivas" correspondientes a todas las materias del módulo y adquirir la destreza
+Página 2
+práctica que se persigue con las clases prácticas, que aplicarán el aprendizaje por descubrimiento basado enproblemas. Para el desarrollo de las competencias y habilidades en esta asignatura es igualmente importante el"Trabajo en Grupo". Todo el estudio y trabajo realizado por el alumno será supervisado y guiado por el profesormediante "Tutorías", individuales o en grupo.
+Finalmente, con el fin de facilitar al alumno el acceso a los materiales y la planificación de su trabajo, así como lacomunicación con el profesor y el resto de alumnos, se empleará el Aula Virtual, que es una plataforma deaprendizaje que ofrece diferentes recursos electrónicos para complementar, de forma muy positiva, el aprendizajedel alumno.
+DISTRIBUCIÓN DE LOS TIEMPOS DE TRABAJO
+ACTIVIDAD PRESENCIAL
+TRABAJO AUTÓNOMO/ACTIVIDAD NOPRESENCIAL
+60   horas
+90   horas
+Clases expositivas participativas 30h
+l
+Laboratorios, talleres y prácticas 20h
+l
+Actividades participaticas grupales 6h
+l
+Evaluación 4h
+l
+Trabajo personal individual y estudioautónomo 90h
+l
+RESULTADOS DE APRENDIZAJE
+Reconocer las técnicas de programación y los fundamentos de algoritmia y complejidad computacionalnecesarios en el ámbito de la Inteligencia Artificial.
+RESULTADOS DE APRENDIZAJE ESPECIFICOS
+Analizar la complejidad de problemas reales que se dan en el ámbito de la ingeniería.
+Analizar la complejidad de los algoritmos, siendo capaz de expresar ésta en los casos mejor, promedio y peor.
+Conocer los conceptos subyacentes a los algoritmos probabilistas analizando en qué situaciones de la vida real espreciso acudir a este tipo de procedimientos.
+Aplicar las técnicas de programación dinámica, vuelta atrás y de ramificación y poda.
+SISTEMA DE EVALUACIÓN DEL APRENDIZAJE
+La calificación final se compone de los siguientes items:
+[1] 60% - Pruebas escritas u orales, de desarrollo, de respuesta corta o tipo test.
+l
+[2] 35% - Prácticas de laboratorio, ejercicios, trabajos y proyectos individuales y grupales.
+l
+[3] 05% - Asistencia y participación en las actividades presenciales en el aula.
+l
+Página 3
+Atendiendo a las siguientes normas:
+Es necesario obtener un mínimo en [1] y [2] de 5 puntos sobre 10 para poder aprobar la asignatura.
+l
+Para optar a [3] se debe disponer de un mínimo de 80% de asistencia.
+l
+En caso de suspender la asignatura, se conserva la calificación de los items [1] y/o [2], si estuvieranaprobados.
+l
+Los alumnos que no hayan alcanzado la nota mínima en [1] o [2], habiendo suspendido, por tanto, en laconvocatoria ordinaria, podrán optar a una recuperación en la convocatoria extraordinaria. En ambasrecuperaciones \(ordinaria y extraordinaria\) el alumno se presentará solo a las partes que tenga evaluadas pordebajo de 5, con excepción de las Prácticas que siempre se recuperarán en la convocatoria extraordinaria. Elalumno dispone de 6 convocatorias para superar esta asignatura. La Normativa de Evaluación de la UFV recogetodo lo relativo a los procesos de evaluación y consumo de convocatorias. A efecto de cómputo de las mismas enuna asignatura, solamente se contabilizarán como consumidas aquellas en las que el alumno se haya presentadoa todas las pruebas de evaluación, o a una parte de las mismas, siempre que su peso en la nota final supere el50%, aunque no se presente al examen final. Se entenderá que un alumno se ha presentado a una prueba,aunque la abandone una vez comenzada la misma. La condición de No Presentado en la convocatoria.
+DISPENSA: Aquellos alumnos que estén exentos de la obligación de asistir a clase, bien por segunda matrícula enla asignatura o sucesivas, bien por contar con autorización expresa de la Dirección del Grado, serán evaluados porel mismo tipo de pruebas. El 5% de la participación [3] en clase podrán obtenerlo asistiendo al menos a trestutorías con el profesor responsable de la asignatura. Los alumnos deben solicitarlas y serán los encargados deorganizarlas, entregando un orden del día aproximado.
+PLAGIO: Cualquier tipo de fraude o plagio por parte del alumno en una actividad evaluable, será sancionado segúnse recoge en la Normativa de Convivencia de la UFV. A estos efectos, se considerará "plagio" cualquier intento dedefraudar el sistema de evaluación, como copia en ejercicios, exámenes, prácticas, trabajos o cualquier otro tipode entrega, bien de otro compañero, bien de materiales o dispositivos no autorizados, con el fin de hacer creer alprofesor que son propios.
+BIBLIOGRAFÍA Y OTROS RECURSOS
+Básica
+Narciso Martí Oliet, Alberto Verdejo y Yolanda Ortega Mallén. Estructuras de datos y métodos algorítmicos: 213ejercicios resueltos / 2ª ed. [S.l.] :Garceta,2013.
+Lourdes Araujo Serna, Raquel Martínez Unanue y Miguel Rodríguez Artacho. Programación y estructuras dedatos avanzadas /  Madrid :Centro de Estudios Ramón Areces,2011.
+G. Brassard y P. Bratley; traducción, Rafael García-Bermejo. Fundamentos de Algoritmia /  Madrid :PrenticeHall,2008.
+Alfred V. Aho, John E. Hopcroft, Jeffrey D. Ullman; versión en español de Américo Vargas Villazón y JorgeLozano Moreno; con la colaboración de Guillermo Levine Gutiérrez. Estructuras de datos y algoritmos /  México:Pearson,1998.
+Thomas H. Cormen ... [et al.]. Introduction to algorithms / 2nd ed. Cambridge \(Massachusetts\) :MIT Press,2001.
+Página 4

@@ -1,0 +1,146 @@
+Guía Docente
+DATOS DE IDENTIFICACIÓN
+Titulación:
+Grado en Ingeniería de Sistemas de Inteligencia Artificial
+Ámbito
+Ingeniería Informática y de Sistemas.
+Facultad/Escuela:
+Escuela Politécnica Superior
+Asignatura:
+Matemática Discreta
+Tipo:
+Formación Básica
+Créditos ECTS:
+6
+Curso:
+1
+Código:
+8806
+Periodo docente:
+Segundo semestre
+Materia:
+Matemáticas
+Módulo:
+Formación Básica
+Tipo de enseñanza:
+Presencial
+Idioma:
+Castellano
+Total de horas dededicación del alumno:
+150
+Equipo Docente
+Correo Electrónico
+José Manuel Sánchez Mañes
+jm.smanes@ufv.es
+DESCRIPCIÓN DE LA ASIGNATURA
+Se introduce la teoría de conjuntos, las relaciones, operaciones y propiedades entre conjuntos. A continuación, seestudia el concepto de función y los diferentes tipos de funciones. Se analizan seguidamente los principalesconceptos de la aritmética finita y modular y su aplicación. Introduce la inducción en números naturales y sealcanza la definición recursiva de sumas y productos. Se utiliza la demostración por recursividad. A continuación,se trata la teoría de grafos y árboles. Se introduce la terminología básica sobre caminos, accesibilidad yconexiones y se pasa a calcular caminos, caminos mínimos, caminos de peso mínimo y árboles de envergadura,para finalmente estudiar una aplicación de esta teoría. Esta asignatura corresponde al módulo Formación Básica y,dentro de éste, a la materia Matemáticas. Se imparte en el segundo semestre del primer curso de los estudios de
+Página 1
+Grado en Ingeniería Matemática, y requiere de una dedicación de 150 horas por parte del alumno. La asignaturatrata diversas áreas de las matemáticas tales como la teoría de conjuntos, las relaciones, la aritmética finita ymodular y los grafos, entre otras, de interés como fundamentos en la formación del futuro ingeniero en lo relativo altratamiento y almacenamiento de la información en los ordenadores, al diseño y desarrollo de algoritmos, a laorganización inherente a las bases de datos basada en relaciones entre conjuntos y a la base de las estructuras dedatos y los sistemas operativos. Completan estas áreas de conocimiento las relativas a recursividad e inducción,que hacen que la base matemática que proporciona esta asignatura desarrolle el rigor en el razonamiento, lacapacidad de abstracción y la capacidad de formalización basada en el uso del lenguaje matemático, capacidadesnecesarias para el futuro ingeniero. Esta asignatura ayuda a desarrollar el pensamiento lógico propio de lamatemática que, tal como indica el Ideario de la carrera, es fundamental para la captación de conexiones y para laobtención del pensamiento verdadero. Este proceso debe realizarse dando especial importancia a la concienciacrítica, única forma de lograr el tipo de certeza que deriva de la sinergia entre matemática y método empírico.
+OBJETIVO
+La asignatura Matemática Discreta tiene como principales objetivos:
+Aplicar la teoría de conjuntos y la teoría de grafos
+l
+Manejar la aritmética finita y modular
+l
+Utilizar métodos lógicos y recursivos para formalizar el razonamiento de modo sistemático
+l
+Demostrar la existencia de propiedades de conjuntos infinitos mediante la inducción matemática
+l
+Sintetizar en un número finito de reglas, de forma recursiva, la generación de un número infinito deelementos.
+l
+CONOCIMIENTOS PREVIOS
+Nivel de las asignaturas de Matemáticas de Bachillerato correspondientes a la modalidad de Ciencias yTecnología.
+CONTENIDOS
+Conjuntos e inducción Conjuntos, elementos y subconjuntosOperaciones de formación deconjuntosPropiedades de las operaciones entre conjuntosLeyes algebraicas de BooleInducción finita
+1.
+Relaciones, funciones y recursividad RelacionesRelaciones binariasRelaciones n-ádicasRelaciones deequivalencia: conjunto cociente, particiónFuncionesOperaciones entre funcionesTipos defuncionesRecursividadDefinición recursiva de conjuntosFunciones recursivas
+2.
+Estructuras de orden Relaciones de ordenÓrdenes y conjuntos ordenadosExtremos yExtremalesRetículosÁlgebras de Boole
+3.
+Aritmética finita y modular Los números enterosDivisibilidad en ZMáximo común divisorSistemas denumeraciónAlgoritmo de EuclidesAritmética modularCongruencias linealesSistemas de congruencias
+4.
+Teoría de grafos DefinicionesGrafos y grafos dirigidosGrafos ponderadosConectividadCaminos ycircuitosGrafos eulerianos y hamiltonianosÁrboles.Árbol recubridorÁrbol recubridor mínimo: algoritmo deKruskal.Caminos de mínimos: algoritmo de Dijkstra
+5.
+Página 2
+ACTIVIDADES FORMATIVAS
+La metodología seguida en esta asignatura está dirigida a conseguir un aprendizaje significativo por parte delalumno de los conceptos y técnicas fundamentales de la materia. Por ese motivo se combinan leccionesexpositivas con clases prácticas, talleres y presentación de trabajos, de manera que se favorezca la participacióndel alumno y la interacción alumno-profesor y alumno-alumno como vía para fomentar el aprendizaje colaborativo yla capacidad de autoaprendizaje, todo ello mediante estrategias de resolución de problemas y metodologías deintervención. Las actividades no presenciales, que pueden ser tanto de tipo individual como colectivo, seránsupervisadas por el profesor en clases y tutorías, tanto individuales como de grupo, estando encaminadas afavorecer el aprendizaje autónomo y colaborativo.
+En el módulo de Formación Básica, al que pertenece esta asignatura, predominan las clases expositivas con el finde fijar los fundamentos que acompañarán al alumno durante sus estudios de Grado en Ingenería de Sistemas deInteligencia Artificial.
+Se completan las actividades presenciales, por una parte, con las clases prácticas y los talleres desarrollados parala asimilación y aplicación de los conocimientos adquiridos, y por otra con la presentación de trabajos que permitandesplegar y ejercitar las iniciativas del alumno en la resolución de problemas y casos de estudio.
+Las actividades presenciales se complementan con el trabajo autónomo de los alumnos, que permitirá trabajar enla fijación de los conceptos teóricos abordados en las clases expositivas y adquirir la destreza práctica relacionadacon las clases prácticas y los talleres.
+Todo el estudio y trabajo realizado por el alumno será supervisado y guiado por el profesor mediante tutorías,individuales o en grupo. En algunos casos, el alumno tendrá que realizar en clase la exposición de las principalesconclusiones de su estudio o trabajo, lo que permitirá el intercambio de conocimientos y experiencias entrealumnos.
+Finalmente, con el fin de facilitar al alumno el acceso a los materiales y la planificación de su trabajo, así como lacomunicación con el profesor y el resto de alumnos, se empleará el Aula Virtual, que es una plataforma deaprendizaje on-line que ofrece diferentes recursos electrónicos para complementar, de forma muy positiva, elaprendizaje del alumno.
+DISTRIBUCIÓN DE LOS TIEMPOS DE TRABAJO
+ACTIVIDAD PRESENCIAL
+TRABAJO AUTÓNOMO/ACTIVIDAD NOPRESENCIAL
+60   horas
+90   horas
+Clase expositiva participativa 30h
+l
+Actividades Participativas Grupales 16h
+l
+Laboratorios, Talleres, Prácticas 10h
+l
+Evaluación 4h
+l
+RESULTADOS DE APRENDIZAJE
+Describir los conceptos estadísticos y matemáticos aplicables a la modelización y resolución de problemas deInteligencia Artificial.Aplicar de forma metodológica técnicas matemáticas, estadísticas y de programación en la solución a problemasde Inteligencia Artificial.
+Página 3
+RESULTADOS DE APRENDIZAJE ESPECIFICOS
+Utilizar correctamente los conceptos de la Teoría de Conjuntos, propiedades, operaciones, relaciones y estructuras.
+Conocer las relaciones de equivalencia y su aplicación, así como las funciones y sus operaciones.
+Saber realizar cálculos en el marco de la aritmética finita utilizando algoritmos y utilizar la aritmética modular en losenteros a través de las congruencias.
+SISTEMA DE EVALUACIÓN DEL APRENDIZAJE
+El sistema de evaluación está formado por 3 elementos:
+Examen escrito teórico-práctico global con un peso total del 60% en la nota final.
+a.
+Exámenes escritos parciales. Una o varias pruebas con un peso del 30% en la nota final.
+b.
+Participación en clase y entrega de trabajos. Con un peso total del 10% de la nota final, se evaluará laentrega de las distintas tareas relacionadas con la asignatura ponderada con el porcentaje total de asistenciaa clase.
+c.
+Convocatoria ordinaria:
+Los alumnos tendrán derecho a ser evaluados mediante un examen teórico-práctico \(elemento a\) en laconvocatoria ordinaria.
+l
+El elemento \(a\) se evaluará de 0 a 10. Para aprobar la asignatura en esta convocatoria, el elemento \(a\) debeser mayor o igual que 5.
+l
+El elemento \(b\) se evaluará de 0 a 10. El elemento \(b\) se calculará con la media \(ponderada a criterio delprofesor\) de todos los exámenes parciales que se realicen durante el curso.
+l
+Los trabajos y prácticas que se realizan durante el curso forman parte de la evaluación continua del alumno.El conjunto total de tareas se evaluará de 0 a 10.
+l
+El elemento c se evaluará de 0 a 10. El elemento \(c\) se calcula multiplicando la calificación del conjunto totalde tareas y el porcentaje de asistencia a clase.
+l
+Para acceder al elemento \(c\) es necesario asistir al menos al 80% de las sesiones presenciales. En casocontrario, el elemento \(c\) se calificará con 0.
+l
+La fórmula de cálculo de la nota final es: \(a\)*0,6 + \(b\)*0,3 + \(c\)*0,1
+l
+La evaluación de aquellos alumnos que estén dispensados de la obligación de asistir a clase será:
+Los elementos \(a\) y \(b\) seguirán las mismas directrices que el resto de alumnos. No se dispensa ni laasistencia ni la realización de los exámenes parciales y global.Respecto al elemento \(c\), la calificación delconjunto total de tareas del curso se evaluará siguiendo las mismas directrices que el resto de alumnos. Elporcentaje de asistencia del 100% se puede conseguir asistiendo al menos a 2 tutorías con el profesorresponsable de la asignatura.
+l
+Convocatoria Extraordinaria
+El elemento \(a\) será una prueba teórica-práctica global. No se guarda la nota de la convocatoria ordinaria.Para aprobar la asignatura, el elemento \(a\) en esta convocatoria debe ser mayor o igual que 5. El peso deeste elemento será del 60%.
+l
+Si en el elemento \(b\) se obtuvo una calificación de 5 o superior, se mantiene esta nota para la convocatoriaextraordinaria.
+l
+En caso contrario, para el elemento \(b\) se realizará un ejercicio práctico. El ejercicio se evaluará de 0 a 10 ytendrá un peso del 30%.
+l
+Página 4
+El elemento \(c\) no se recuperará en convocatoria extraordinaria. Se mantendrá la nota de la convocatoriaordinaria. El peso de este elemento seguirá siendo del 10%.
+l
+La fórmula de cálculo de la nota final sigue siendo: \(a\)*0,6 + \(b\)*0,3 + \(c\)*0,1
+l
+El alumno dispone de 6 convocatorias para superar esta asignatura. La Normativa de Evaluación de la UFV recogetodo lo relativo a los procesos de evaluación y consumo de convocatorias.
+Cualquier tipo de fraude o plagio por parte del alumno en una actividad evaluable, será sancionado según serecoge en la Normativa de Convivencia de la UFV. A estos efectos, se considerará "plagio" cualquier intento dedefraudar el sistema de evaluación, como copia en ejercicios, exámenes, prácticas, trabajos o cualquier otro tipode entrega, bien de otro compañero, bien de materiales o dispositivos no autorizados, con el fin de hacer creer alprofesor que son propios.
+BIBLIOGRAFÍA Y OTROS RECURSOS
+Básica
+Susanna Epp Matemáticas discretas con aplicaciones 4ª Edición
+Cengage Learning. ISBN-13: 978-607481621-1
+Kenneth H. Rosen Matemática discreta y sus aplicaciones 5ª Edición
+McGrawHill, Madrid, 2004. ISBN: 978-84-4814-073-1
+Felix García Merayo Matemática discreta 3ª Edición
+Editorial Paraninfo, Madrid, 2015, ISBN_13:978-8428335683
+Seymour Lipschutz, Marc Lipson 2000 problemas resueltos de Matemática Discreta 1ª Edición
+Schaum, McGrawHill, Madrid, 2004. ISBN: 978-84-481-4278-0
+Félix García Merayo, Gregorio Hernández Peñalver, Antonio Nevot Luna Problemas resueltos de matemáticadiscreta 1ª Edición
+Editorial Thomson, Madrid, 2003
+María Teresa Hortalá González, Javier Leach Albert, Mario Rodríguez Artalejo Matemática discreta y Lógicamatemática 1ª Edición
+Ibergaceta Publicaciones, S.L. ISBN-10: 8417289267, ISBN-13: 978-8417289263
+Página 5

@@ -1,0 +1,152 @@
+Guía Docente
+DATOS DE IDENTIFICACIÓN
+Titulación:
+Grado en Ingeniería de Sistemas de Inteligencia Artificial
+Ámbito
+Ingeniería Informática y de Sistemas.
+Facultad/Escuela:
+Escuela Politécnica Superior
+Asignatura:
+Redes Neuronales
+Tipo:
+Obligatoria
+Créditos ECTS:
+6
+Curso:
+2
+Código:
+8846
+Periodo docente:
+Cuarto semestre
+Materia:
+Inteligencia Artificial
+Módulo:
+Tecnologías Específicas de la Inteligencia Artificial
+Tipo de enseñanza:
+Presencial
+Idioma:
+Castellano
+Total de horas dededicación del alumno:
+150
+Equipo Docente
+Correo Electrónico
+Carlos Vila Vergara
+carlos.vila@ufv.es
+DESCRIPCIÓN DE LA ASIGNATURA
+La asignatura de Redes Neuronales se centra en el estudio y la implementación de modelos neuronales inspiradosen el cerebro humano. Se abordan temas como la estructura y el funcionamiento de las redes neuronalesartificiales \(lo que se conoce como modelos conexionistas\), sus algoritmos de entrenamiento y aplicacionesbásicas. Esta asignatura pone énfasis en los fundamentos y técnicas básicas de las redes neuronales,preparándolos para el uso de modelos más complejos y avanzados en otros cursos.
+Esta asignatura corresponde al módulo Tecnologías Específicas de la Inteligencia Artificial y, dentro de éste, a lamateria Inteligencia Artificial. Se imparte en el segundo semestre del segundo curso de los estudios de Grado en
+Página 1
+Ingeniería de Sistemas de Inteligencia Artificial y requiere de una dedicación de 150 horas por parte del alumno.
+La biocomputación, el aprendizaje automático y las redes neuronales están interrelacionados en la medida en quela biocomputación inspira el desarrollo de algoritmos de aprendizaje automático basados en principios biológicos,entre los cuales las redes neuronales destacan por su capacidad de modelar y resolver problemas complejosimitando el funcionamiento del cerebro humano. Además, los modelos conexionistas tienen una componente deingeniería que se materializa en el desarrollo de aplicaciones de amplio uso y que deben cumplir con los criteriosde calidad y robustez de cualquier otra aplicación SW. Por ello la asignatura se organiza en 5 grandes bloques querecogen estos aspectos y otros propios de los modelos neuronales.
+El primer bloque ofrece una introducción al Procesamiento Subsimbólico, a las técnicas de AprendizajeAutomático y a los fundamentos biológicos de los modelos conexionistas. En este apartado se presentan losfundamentos y la taxonomía de las técnicas de aprendizaje automático, entre las que se encuentran las redesneuronales, así como los distintos tipos de aprendizaje que utilizan estas técnicas.
+El segundo bloque se centra en los modelos neuronales de aprendizaje no supervisado, analizando los modelosde aprendizaje competitivo y los Mapas Autoasociativos.
+El tercer bloque profundiza en lso modelos de aprendizaje supevisado, estudiando modelos como perceptrón,MLP y Redes Recurrentes deteniéndose en sus fundamentos matemáticos para presentar las principalespropiedades y características de las redes tipo feedforward y feedback.
+El cuarto bloque estudia los procesos de ingeniería y flujo de trabajo para el desarrollo de aplicaciones de RedesNeuronales desde la perspectiva de ingeniería, abarcando la metodología de desarrollo de aplicacionesneuronales, sus fases, criterios de calidad y resultados esperables, así como la implementación software/hardwarede estas aplicaciones.
+El quinto bloque recoge los principios de Deep Learning, las arquitecturas neuronales más avanzadas y máscomúnmente usadas hoy en día y que tienen un mayor impacto en la sociedad. 
+OBJETIVO
+El objetivo final de la asignatura Redes Neuronales es proporcionar a los estudiantes una comprensión sólida ypráctica de los modelos neuronales inspirados en el cerebro humano, conocidos como modelos conexionistas. Através de esta asignatura, los estudiantes aprenderán sobre la estructura y el funcionamiento de las redesneuronales artificiales, sus algoritmos de entrenamiento y sus aplicaciones básicas. Además, se hará hincapié enlos fundamentos y técnicas esenciales que prepararán a los estudiantes para abordar modelos más complejos yavanzados en cursos posteriores. Al finalizar la asignatura, los estudiantes estarán capacitados para aplicarprincipios biológicos y técnicas de aprendizaje automático en el desarrollo de aplicaciones neuronales robustas yde alta calidad, alineadas con los estándares de la ingeniería de software y hardware.
+Los fines especficos de la asignatura son:
+Conocer el fundamento matemático de las redes neuronales, de los algoritmos de aprendizaje, de las funciones deactivación y de su efecto sobre el entrenamiento. 
+Conocer las diferentes arquitecturas correspondientes a los modelos de aprendizaje supervisados y nosupervisados, sus propiedades y su uso. 
+Comprender los conceptos de flujo de trabajo en el proceso de desarrollo de una aplicación basada en redesneuronales, aplicando en cada paso las técnicas y metodologías necesarias para garantizar el éxito en el desarrollo. 
+Aplicar la metodología de desarrollo de sistemas conexionistas a la solución de problemas industriales yempresariales reales programando, entrenando y ejecutando distintos modelos de redes neuronales usando Pythony librerías neuronales
+CONOCIMIENTOS PREVIOS
+Es necesario conocer y comprender los conceptos desarrollados en Fundamentos de Inteligencia Artificial y en lasasignaturas de las materias de Matemáticas e Informática cursadas en primero y en el primer cuatrimestre desegundo.
+Página 2
+CONTENIDOS
+Bloque 1. Aspectos básicos de la IA subsimbólica.
+- Introducción al Aprendizaje Automático y al Procesamiento Subsimbólico.  
+Bloque 2. Aprendizaje no supervisado.
+- Aprendizaje Competitivo.
+- Autoencoders.  
+Bloque 3. Aprendizaje supervisado.
+- Modelos lineales.
+- Modelos no lineales.
+- Modelos recurrentes.  
+Bloque 4. Ingeniería de sistemas de Redes Neuronales
+- Metodología de desarrollo de aplicaciones neuronales.
+- Herramientas SW y HW y ámbitos de aplicación.  
+Bloque 5. Introducción al Deep Learning.  
+ACTIVIDADES FORMATIVAS
+La enseñanza-aprendizaje del módulo atiende a una combinación armónica entre el trabajo presencial y autónomodel alumno. Concretamente, la metodología seguida en esta asignatura está dirigida a conseguir un aprendizajesignificativo por parte del alumno de los conceptos y técnicas fundamentales de la materia. Por ese motivo secombinan lecciones expositivas con clases prácticas y sesiones de laboratorio de manera que se favorezca laparticipación del alumno y la interacción alumno-profesor y alumno-alumno como vía para fomentar el aprendizajecolaborativo y la capacidad de autoaprendizaje, todo ello mediante estrategias de resolución de problemas ymetodologías de intervención. Las actividades no presenciales, que pueden ser tanto de tipo individual comocolectivo, serán supervisadas por el profesor en clases y tutorías, tanto individuales como de grupo, estandoencaminadas a favorecer el aprendizaje autónomo y colaborativo.
+Clases expositivas participativas
+Sesiones donde el profesor de forma expositiva presenta un contenido concreto que puede estar apoyado en lautilización de recursos de tecnológicos de presentación. Tras la exposición suele haber un periodo de explicaciónde dudas o debate sobre lo expuesto que ayuda a la reflexión sobre el conocimiento trasmitido por el profesor.
+Actividades participativas grupales
+Incluyen el trabajo en equipo, donde los estudiantes colaboran en proyectos, ensayos, análisis o investigacionespara alcanzar objetivos específicos; la resolución de ejercicios y problemas, que implica aplicar conocimientos yhabilidades adquiridas en la asignatura a problemas concretos; las presentaciones, en las que los estudiantesexponen temas asignados o elegidos utilizando apoyos tecnológicos; los seminarios, que son sesionesmonográficas en profundidad con la guía del profesor; los debates, que abordan temas controvertidos para discutirdiferentes puntos de vista; y los foros y chats, que facilitan la interacción y reflexión grupal sobre el objeto deaprendizaje mediante herramientas de comunicación online.
+Laboratorios, talleres, prácticas
+Actividades donde predomina el aprender haciendo, orientadas a la adquisición de conocimientos y habilidades deíndole práctica y que normalmente requieren un conocimiento teórico previo que se aplica durante la actividad.Pueden desarrollarse dentro del aula, en laboratorios o incluso fuera del campus, como visitas, estancias,exposiciones, etc. Pueden ser realizadas de forma individual o grupal.
+Trabajo personal individual y estudio autónomo
+El alumno trabaja los contenidos de la asignatura o materia. Se destina a la adquisición por parte del alumno deconocimiento tanto teórico como práctico. Puede incluir lecturas, revisión de documentación, resolución decuestionarios, ejercicios y problemas, realización de memorias, trabajos o proyectos, así como elaboración depresentaciones, realizados de forma autónoma por el alumno. Puede ser realizada en escenarios virtuales opresenciales.
+Evaluación
+Actividad orientada a evaluar el aprendizaje del alumno. Conlleva un feedback de mejora y posiblemente unacalificación, siendo esta obligada en la evaluación final de la asignatura, donde el profesor da fe de los resultadosde aprendizaje alcanzados por el estudiante.
+DISTRIBUCIÓN DE LOS TIEMPOS DE TRABAJO
+Página 3
+ACTIVIDAD PRESENCIAL
+TRABAJO AUTÓNOMO/ACTIVIDAD NOPRESENCIAL
+60   horas
+90   horas
+CLASES EXPOSITIVAS PARTICIPATIVAS 25h
+l
+ACTIVIDADES PARTICIPATIVAS GRUPALES 12h
+l
+LABORATORIOS, TALLERES, PRÁCTICAS 19h
+l
+EVALUACIÓN 4h
+l
+TRABAJO PERSONAL INDIVIDUAL YESTUDIO AUTÓNOMO 90h
+l
+RESULTADOS DE APRENDIZAJE
+Explicar los principios y características de los modelos y técnicas simbólicas y subsimbólicas fundamentales delámbito de la Inteligencia Artificial.Aplicar los modelos de Inteligencia Artificial necesarios de acuerdo con el tipo de problema.Aplicar metodologías de desarrollo software en el diseño de soluciones a problemas de Inteligencia Artificial.Utilizar métodos de resolución de problemas propios de la Inteligencia Artificial con autonomía o en equipo.
+RESULTADOS DE APRENDIZAJE ESPECIFICOS
+Explica el funcionamiento de una red neuronal.
+Conoce el fundamento matemático de las redes neuronales, de las funciones de activación y su efecto sobre elentrenamiento.
+Conoce las diferentes arquitecturas supervisados y no supervisados, sus propiedades y su uso.
+Conoce los métodos de validación cruzada y otras técnicas para evitar el sobreentrenamiento
+Programa, entrena y ejecuta distintos modelos de red neuronal usando Python y librerías neuronales
+SISTEMA DE EVALUACIÓN DEL APRENDIZAJE
+CONVOCATORIAS
+El sistema de evaluación se compone de una convocatoria ordinaria y otra extraordinaria. La Normativa deEvaluación de la Universidad Francisco de Vitoria recoge todo lo relativo a los procesos de evaluación y consumode convocatorias.
+Es obligatoria la asistencia a todas las clases salvo aquellos alumnos dispensados de dicha obligación, que seregirán por el sistema alternativo de evaluación.
+CONVOCATORIA ORDINARIA
+Elementos de Evaluación
+La evaluación del alumno se llevará a cabo mediante cuatro elementos de evaluación:
+Página 4
+Examen teórico escrito individual \(50% de la nota final\). Evaluación de conocimientos teóricos y de suaplicación. Para aprobar es necesario obtener una nota >= 5.
+1.
+Prácticas individuales y/o en grupo \(45% de la nota final\). Aplicación práctica de los conocimientosteóricos mediante trabajos sobre casos de uso. Consta de dos partes. Si no se cumplen los criterios mínimosde ambas la calificación de este elemento de evaluación será un 4.   \(60%\) Una memoria escrita por prácticadonde se discuta los códigos desarrollados y los resultados de los modelos empleados. Para aprobar esobligatorio entregar todas las prácticas, que ninguna esté calificada con 0 y obtener una media >=5.\(40%\) Una defensa escrita individual por cada práctica presentada. Para poder presentarse a cada defensaes condición necesaria haber entregado la correspondiente práctica. Para aprobar es necesario realizartodas las defensas y obtener una media >= 5.
+2.
+Asistencia y participación en la asignatura \(5% de la nota final\). Es requisito imprescindible haber asistidocomo mínimo al 80% de las sesiones. En caso contrario este tipo de prueba se calificará con 0 puntos.
+3.
+Todas las entregas se realizarán en formato electrónico mediante CANVAS, en los plazos improrrogablesmarcados por la fecha de entrega. Si los exámenes no se pudieran realizar de forma presencial, se realizarán deforma remota mediante las herramientas que determine la Universidad Francisco de Vitoria, garantizando siemprela evaluación de las competencias y resultados de aprendizaje de la asignatura.
+Calificación.
+El cálculo de la calificación de la convocatoria será:
+Para aprobar la convocatoria es necesario una calificación >= 5 en [1] y [2] y una media ponderadaconjunta \(incluyendo [3]\) >= 5. En ese caso, la nota de la convocatoria se calcula como:Nota = NotaTeoría*0,50 + [2]*0,45 + [3]*0,05
+l
+Si no se alcanzan los valores mínimos o medios, el alumno habrá suspendido la convocatoria y su calificaciónserá:Nota = Mín\(4; NotaTeoría*0,50 + [2]*0,45 + [3]*0,05\)
+l
+Las partes de la asignatura aprobadas en convocatoria ordinaria se guardan automáticamente para la convocatoriaextraordinaria y por lo tanto, se habrá consumido la convocatoria \(no podrá aparecer como NO PRESENTADO\).
+CONVOCATORIA EXTRAORDINARIA
+Elementos de Evaluación Los alumnos que no superen completamente la materia en la convocatoria ordinariapodrán recuperar en convocatoria EXTRAORDINARIA los ítems que estén evaluados por debajo de 5 según elsiguiente criterio:
+Mediante un examen del total de la materia impartida. Para aprobar es necesario obtener nota >= 5.
+1.
+Mediante entrega y defensa INDIVIDUAL de prácticas distintas de las propuestas en convocatoriaordinaria. Para aprobar es necesario Entregar las memorias de todas las prácticas suspendidas/nopresentadas y obtener nota media >= 5 contando con las memorias aprobadas en ordinaria.Realizar unadefensa por cada una de las suspendidas/no presentadas y obtener nota media >= 5 contando con lasdefensas aprobadas en ordinaria.
+2.
+No hay recuperación de la calificación por participación.
+3.
+Calificación
+Mismos criterios que en la convocatoria ordinaria.
+ALUMNOS DISPENSADOS
+Aquellos alumnos que estén exentos de la obligación de asistir a clase, bien por segunda matrícula en laasignatura o sucesivas, bien por contar con autorización expresa de la Dirección del Grado, serán evaluados enambas convocatorias con las pruebas descritas en la convocatoria extraordinaria. El 5% de la participación enclase podrán obtenerlo asistiendo al menos a 2 tutorías \(fijadas con el profesor al comienzo del curso\), en las quese evaluará el seguimiento de la asignatura por parte del alumno y si la está atendiendo con responsabilidad,proactividad y planificación.
+REGLAMENTO ANTIFRAUDE
+Cualquier tipo de fraude o plagio por parte del alumno en una actividad evaluable, será sancionado según serecoge en la Normativa de Convivencia de la UFV. A estos efectos, se considerará "plagio" cualquier intento dedefraudar el sistema de evaluación, como copia en ejercicios, exámenes, prácticas, trabajos o cualquier otro tipode entrega, bien de otro compañero, bien de materiales o dispositivos no autorizados, ya sea de manera total o
+Página 5
+parcial, con el fin de hacer creer al profesor que son propios.
+BIBLIOGRAFÍA Y OTROS RECURSOS
+Básica
+Ian Goodfellow et al. Deep Learning The MIT Press, 2016. ISBN: 9780262035613
+Complementaria
+Geoffrey Hinton  Neural Networks for Machine Learning  youtube:https://www.youtube.com/watch?v=2fRnHVVLf1Y
+Carlos Santana Vega dotCSV
+Canal dotCSV \(Youtube\) https://www.youtube.com/@DotCSV
+Aurélien Géron Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow THIRD EDITION 2023.Editorial O'reilly
+Página 6

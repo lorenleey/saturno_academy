@@ -1,0 +1,104 @@
+Guía Docente
+DATOS DE IDENTIFICACIÓN
+Titulación:
+Grado en Ingeniería de Sistemas de Inteligencia Artificial
+Ámbito
+Ingeniería Informática y de Sistemas.
+Facultad/Escuela:
+Escuela Politécnica Superior
+Asignatura:
+Neurociencia Cognitiva e Inteligencia Artificial
+Tipo:
+Obligatoria
+Créditos ECTS:
+3
+Curso:
+2
+Código:
+8824
+Periodo docente:
+Tercer semestre
+Materia:
+Principios de Inteligencia Artificial
+Módulo:
+Tecnologías Específicas de la Inteligencia Artificial
+Tipo de enseñanza:
+Presencial
+Idioma:
+Castellano
+Total de horas dededicación del alumno:
+75
+Equipo Docente
+Correo Electrónico
+Héctor Reyes Martín
+hector.reyes@ufv.es
+DESCRIPCIÓN DE LA ASIGNATURA
+Se establecerá la inteligencia humana y su soporte anatómico y fisiológico como modelo para realizar unaaproximación a la inteligencia artificial. Para ello, se considerarán las neurociencias como una fuente deconocimiento multidisciplinar, debiéndose incluir conceptos de neuropsicología, así como algunos procesosbioquímicos.  
+OBJETIVO
+Página 1
+En esta asignatura el alumnado acabará conociendo de un modo básico las estructuras anatómicas del sistemanervioso y la fisiología esencial del cerebro.
+Se entenderá el carácter ecléctico y multidisciplinar de la neurociencia, incluyendo así cuestiones de psicología yneuroquímica de los procesos cognitivos y de las funciones ejecutivas del ser humano.
+Estos conocimientos permitirán implementar aplicaciones a la inteligencia artificial cuyo fundamento oprocedimiento se base en el funcionamiento del cerebro del ser humano.
+Se hará también una vinculación de los contenidos con la ética y se plantearán las consecuencias filosóficas yantropológicas que vinculan al ser humano y la inteligencia artificial.
+CONOCIMIENTOS PREVIOS
+No se requieren conocimientos previos.
+CONTENIDOS
+Bases neurológicas de los procesos mentales. El sistema nervioso humano.
+1 Sistema nervioso.
+2 Funciones perceptivas.
+3 Funciones motoras.
+4 Emociones y motivación.
+Modelos neuropsicológicos de las funciones cognitivas.
+5 Atención y memoria.
+6 Lenguaje.
+7 Funciones ejecutivas.
+8 Procesos metacognitivos.
+Consciencia.
+9 Consciencia.
+Modelos computacionales de investigación en neurociencia.
+10. Modelos computacionales de investigación en neurociencia.
+ACTIVIDADES FORMATIVAS
+CLASES EXPOSITIVAS PARTICIPATIVAS
+ACTIVIDADES PARTICIPATIVAS GRUPALES
+LABORATORIOS, TALLERES, PRÁCTICAS
+TRABAJO PERSONAL INDIVIDUAL Y ESTUDIO AUTÓNOMO
+EVALUACIÓN
+DISTRIBUCIÓN DE LOS TIEMPOS DE TRABAJO
+ACTIVIDAD PRESENCIAL
+TRABAJO AUTÓNOMO/ACTIVIDAD NOPRESENCIAL
+30   horas
+45   horas
+Clases expositivas participativas 17h
+l
+Actividades participativas grupales 8h
+l
+Laboratorios, talleres, prácticas 3h
+l
+Evaluación 2h
+l
+Página 2
+RESULTADOS DE APRENDIZAJE
+Utilizar métodos de resolución de problemas propios de la Inteligencia Artificial con autonomía o en equipo.
+RESULTADOS DE APRENDIZAJE ESPECIFICOS
+Conoce los fundamentos de los procesos cognitivos en el cerebro humano y su traslación a los distintos modelos deIA.
+Conoce el uso de técnicas de IA en la investigación en neurociencia.
+SISTEMA DE EVALUACIÓN DEL APRENDIZAJE
+Convocatoria Ordinaria \(evaluación continua\):  
+Pruebas escritas u orales, de desarrollo, de respuesta corta o tipo test 70%. Los exámenes presenciales sonliberatorios para el examen final siempre y cuando la nota media sea igual o mayor de 5 puntos sobre 10 y seobtenga al menos un 40% de la puntuación en cada uno de ellos. Si no se supera esta nota, en el examen final elalumno se examinará de todos los contenidos teóricos y prácticos pendientes de la asignatura. Para superar conéxito la asignatura, se debe obtener al menos una nota de 5 sobre 10 en esta parte.
+Prácticas de laboratorio, ejercicios, trabajos y proyectos individuales y grupales 20%. Si la práctica entregadaqueda suspensa con menos de 4, se tendrá que volver a entregar, no pudiendo alcanzar una nota superior a 7. Elprofesor se guarda el derecho de solicitar una defensa oral por parte del alumno de cualquier trabajo escrito ymodificar consecuentemente la calificación. No se corregirán trabajos entregados fuera del plazo establecido paraello.
+Asistencia y participación en las actividades presenciales en el aula 10%. La participación activa durante las clasesmagistrales y la intervención en los debates de temas concretos que se planteen en clase serán evaluadaspositivamente. En esta parte de la calificación no hay recuperación ni nota mínima. Para superar la asignatura conéxito, se deberá alcanzar un mínimo de 5 puntos sobre 10, una vez sumadas todas las partes. 
+La evaluación continua se perderá con una asistencia inferior al 80%, por lo que en este caso se deberá realizarcompleto el examen de la convocatoria ordinaria \(80%\) y entregar los trabajos y/o prácticas solicitadas a lo largodel curso \(20%\). 
+Convocatoria Extraordinaria:
+Se realizará una única prueba teórico-práctica correspondiente al 90% de la calificación final. Se debe obtener almenos un 40% de la puntuación de dicho examen para poder aprobar y compensar con el 10% restante. Lacalificación obtenida en las prácticas a lo largo del curso corresponderá al 10% restante. La participación en clasey/o trabajos no se recuperarán, salvo dispensa expresa de la Dirección del Grado, en cuyo caso, podránrecuperarse presentando ejercicios a determinar por el profesor, siempre antes de la fecha de examen de laconvocatoria extraordinaria. Para superar la asignatura con éxito, se deberá alcanzar un mínimo de 5 puntos sobre10, una vez sumadas todas las partes.
+Otras consideraciones:
+Alumnos con dispensa académica: podrán acogerse al sistema de evaluación anterior o bien podrán realizar unúnico examen equivalente al 90% de la nota. El 10% restante podrá ser evaluado mediante una serie de problemaspropuestos por el profesor que el alumno entregará durante el curso.
+Cualquier tipo de fraude o plagio por parte del alumno en una actividad evaluable, será sancionado según serecoge en la Normativa de Convivencia de la UFV. A estos efectos, se considerará "plagio" cualquier intento dedefraudar el sistema de evaluación, como copia en ejercicios, exámenes, prácticas, trabajos o cualquier otro tipode entrega, bien de otro compañero, bien de materiales o dispositivos no autorizados, con el fin de hacer creer alprofesor que son propios.
+Página 3
+BIBLIOGRAFÍA Y OTROS RECURSOS
+Básica
+Purves, Dale Neurociencia 5ª edición. Médica Panamericana \(2021\)
+David L. Felten & Michael K. O'Banion & Mary Summo Maida Netter. Atlas de neurociencia 4ª edición. Eselvier\(2022\)
+Ellis, Jeanne Aprendizaje humano 4ª edición. Pearson Prentice Hall \(2005\)
+Complementaria
+Ruiz, Héctor ¿Cómo aprendemos?: Una aproximación científica al aprendizaje y la enseñanza Editorial Grao\(2021\)
+Página 4

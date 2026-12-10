@@ -1,0 +1,158 @@
+Guía Docente
+DATOS DE IDENTIFICACIÓN
+Titulación:
+Grado en Ingeniería de Sistemas de Inteligencia Artificial
+Ámbito
+Ingeniería Informática y de Sistemas.
+Facultad/Escuela:
+Escuela Politécnica Superior
+Asignatura:
+Fundamentos de Inteligencia Artificial
+Tipo:
+Obligatoria
+Créditos ECTS:
+3
+Curso:
+1
+Código:
+8820
+Periodo docente:
+Segundo semestre
+Materia:
+Principios de Inteligencia Artificial
+Módulo:
+Tecnologías Específicas de la Inteligencia Artificial
+Tipo de enseñanza:
+Presencial
+Idioma:
+Castellano
+Total de horas dededicación del alumno:
+75
+Equipo Docente
+Correo Electrónico
+Marta Salas García
+marta.salas@ufv.es
+DESCRIPCIÓN DE LA ASIGNATURA
+"Fundamentos de Inteligencia Artificial" es una asignatura básica en el plan de estudios del Grado en Sistemasde Inteligencia Artificial. En esta asignatura, los estudiantes adquirirán los conocimientos fundamentales de ladisciplina, necesarios para comprender los conceptos, técnicas y aplicaciones que se desarrollarán a lo largo delox cursos superiores.
+Ofrece una visión general e introductoria de la Inteligencia Artificial, abordando tanto los aspectos científico-técnicos como aquellos más relacionados con el impacto que esta rama de ciencia tiene ya sobre la persona y lasociedad. Permite conocer las principales técnicas, tanto los modelos simbólicos basados en lógicas formalescomo los de cálculo sub-simbólico o no algorítmicos, basados en modelos neuronales. También aporta una visión
+Página 1
+del tipo de problemas que requieren soluciones en la IA y sus respectivas soluciones a día de hoy.
+Asimismo ofrece la oportunidad de reflexionar sobre lo que significa la Inteligencia Artificial en términos delpensamiento antropológico y filosófico, relacionándola con el conocimiento sobre los propios procesos cognitivosdel ser humano.
+Esta asignatura corresponde al módulo Tecnologías Específicas de la Inteligencia Artificial, concretamente a lamateria Principios de Inteligencia Artificial. Es de 3 ECTS y se imparte en el segundo semestre del primer cursode los estudios de Grado en Sistemas de Inteligencia Artificial.
+OBJETIVO
+El objetivo de esta asignatura es proporcionar una base sólida en los conceptos y técnicas fundamentales de laInteligencia Artificial, sentando las bases para cursos posteriores más avanzados en el campo. Al finalizar laasignatura, los estudiantes estarán  familiarizados con las áreas de aplicación de la Inteligencia Artificial endiversos sectores y con las técnicas más comunes de esta disciplina.
+Este conocimiento abarcará los principios fundamentales en los que se basa la disciplina de la Inteligencia Artificialtanto en su faceta de ciencia, que explora los procesos cognitivos humanos para replicarlos en sistemas artificiales\(IA fuerte o IA general\), como en su faceta de ingeniería, desarrollando sistemas inteligentes de apoyo ycomplemento a la actividad humana \(IA débil\).
+En definitiva, comprender que la IA es una herramienta para entender los procesos cognitivos pero que a su vezlos propios procesos tecnológicos que la soportan la pueden dotar de atributos humanos: consciencia, capacidadde sentir y pensar de forma autónoma o de dirigir las relaciones sociales mediante una evolución de lo que sedefine ahora como redes sociales y sus resultados repercuten sobre aspectos éticos, jurídicos e incluso religiososde la vida humana que no podemos dejar de lado. La asignatura -tanto en su contenido como en su metodologíadidáctica- aporta elementos de juicio para que el alumno lleve a cabo su propio análisis sobre estas repercusiones.
+Los fines especficos de la asignatura son:
+Reflexionar sobre los aspectos filosóficos y éticos de la IA: Evaluar implicaciones éticas, reflexionar sobreinteligencia y consciencia en relación con las máquinas y analizar las repercusiones que éste área tiene sobre lasociedad.
+Comprender los fundamentos científicos y la dualidad ciencia/ingeniería que presenta la disciplina de la IA. Analizarlos principios teóricos y metodológicos que sustentan la disciplina.
+Conocer las técnicas de desarrollo de sistemas y agentes inteligentes \(simbólicas y subsimbólicas\), así como suaplicación a problemas de ingeniería.
+CONOCIMIENTOS PREVIOS
+Al ser una asignatura de primer curso, no se requieren conocimientos previos más allá de los necesarios para elacceso al grado.
+CONTENIDOS
+Tema 1. Introducción a la IA.
+- El papel de la inteligencia artificial. Inteligencia y consciencia.
+- Implicaciones éticas y sociales de las máquinas que piensan.
+Tema 2. Fundamentos científicos de la IA.
+- Definición de Inteligencia Artificial y su significado como ciencia.
+- Fundamentos científicos.
+Tema 3: La IA como Ingeniería. Procesamiento simbólico.
+- Lógica.
+- Sistemas basados en reglas.
+Página 2
+Tema 4: La IA como Ingeniería. Procesamiento subsimbólico.
+- Redes neuronales.
+- Aprendizaje automático.
+Tema 5: Campos de aplicación.
+- Agentes inteligentes.
+- Aplicaciones.
+ACTIVIDADES FORMATIVAS
+La metodología seguida en esta asignatura está dirigida a conseguir un aprendizaje significativo por parte delalumno de los conceptos y técnicas fundamentales de la materia. Por ese motivo se combinan leccionesexpositivas con talleres prácticos y de discusión en grupo y con la defensa pública de trabajos de investigación, demanera que se favorece la participación del alumno y la interacción alumno-profesor y alumno-alumno como víapara fomentar el aprendizaje colaborativo y la capacidad de autoaprendizaje.
+Las actividades no presenciales, que pueden ser tanto de tipo individual como colectivo, serán supervisadas por elprofesor en clases y tutorías, tanto individuales como de grupo, estando encaminadas a favorecer el aprendizajeautónomo y colaborativo.
+Actividades presenciales
+En las lecciones expositivas se mostrarán, con la ayuda de materiales provenientes de canales de información eninternet y de foros de noticias del sector, los principales conceptos teóricos de la materia. Por su parte, los tallerescontarán con una participación mucho más activa de los alumnos basada en su capacidad crítica para con losconceptos presentados en las lecciones expositivas y la contrastación de los mismos con situaciones en la quepodrán aplicar, como ingenieros, los conocimientos adquiridos. Los aspectos más humanísticos de esta asignatura\(implicaciones éticas y antropológicas del concepto de Inteligencia Artificial\) serán abordados en estos talleres.Todas estas actividades incluirán debates y defensa de trabajos \(toda vez que se requieran trabajos tantoindividuales como en grupo\), buscando así el desarrollo de competencias transversales y asegurando la titularidadde los trabajos. Concretamente se llevará a cabo la exposición en clase de una reflexión de grupo a partir de unanoticia de actualidad sobre el ámbito de la asignatura y que complemente las clases de teoría.
+Actividades No presenciales
+El trabajo autónomo por parte del alumno consistirá en el desarrollo de una investigación bibliográfica sobre untema elegido por cada grupo a partir de una noticia de actualidad del sector sobre tecnología, empresas,implicaciones, etc. relacionada con la asignatura, que provoque el interés de los mismos y ofrezca la posibilidad decontrastar y debatir distintas opiniones y enfoques. La actividad requiere la búsqueda, selección y aprobación de lanoticia y el manejo de fuentes bibliográficas para completar el trabajo.Las reflexiones del grupo seránposteriormente compartidas y defendidas en clase.
+Las actividades de carácter no presencial previstas incluyen también el estudio y trabajo individual, que permitiráfijar los conceptos abordados en las clases expositivas, así como de la aplicación que de los mismos se realiza enlos talleres. El estudio o trabajo en grupo adquirirá especial relevancia en este modulo para fomentar el trabajo enequipo utilizando, entre otros, el método de aprendizaje cooperativo, así como el método colaborativo mediante elcual cohesionar el trabajo de los alumnos y el profesor, y potenciar la responsabilidad compartida en relación a losresultados del equipo, las habilidades de planificación, liderazgo y la investigación.
+Tutorías
+Todo el estudio y trabajo realizado por el alumno será supervisado y guiado por el profesor mediante tutorías,individuales o en grupo. Con el fin de facilitar al alumno el acceso a los materiales y la planificación de su trabajo,así como la comunicación con el profesor y el resto de alumnos, se empleará CANVAS, que es una plataforma deaprendizaje on-line que ofrece diferentes recursos electrónicos para complementar, de forma muy positiva, elaprendizaje del alumno.
+DISTRIBUCIÓN DE LOS TIEMPOS DE TRABAJO
+ACTIVIDAD PRESENCIAL
+TRABAJO AUTÓNOMO/ACTIVIDAD NOPRESENCIAL
+30   horas
+45   horas
+CLASES EXPOSITIVAS PARTICIPATIVAS.
+l
+TRABAJO PERSONAL INDIVIDUAL Y
+l
+Página 3
+Sesiones donde el profesor de forma expositivapresenta un contenido concreto que puede estarapoyado en la utilización de recursos detecnológicos de presentación. Tras la exposiciónsuele haber un periodo de explicación de dudas odebate sobre lo expuesto que ayuda a la reflexiónsobre el conocimiento trasmitido por el profesor. 17h
+ACTIVIDADES PARTICIPATIVAS GRUPALES.Incluyen trabajo en equipo, resolución de ejerciciosy problemas, presentaciones, seminarios, debates,foros y chats. Pueden desarrollarse en escenariospresenciales o virtuales. 8h
+l
+LABORATORIOS, TALLERES, PRÁCTICAS.Actividades donde predomina el aprender haciendo,orientadas a la adquisición de conocimientos yhabilidades de índole práctica y que normalmenterequieren un conocimiento teórico previo que seaplica durante la actividad. Pueden desarrollarsedentro del aula, en laboratorios o incluso fuera delcampus, como visitas, estancias, exposiciones, etc.Pueden ser realizadas de forma individual ogrupal. 3h
+l
+EVALUACIÓN. Actividad orientada a evaluar elaprendizaje del alumno. Conlleva un feedback demejora y posiblemente una calificación, siendo estaobligada en la evaluación final de la asignatura,donde el profesor da fe de los resultados deaprendizaje alcanzados por el estudiante. 2h
+l
+ESTUDIO AUTÓNOMO. El alumno trabaja loscontenidos de la asignatura o materia. Sedestina a la adquisición por parte del alumno deconocimiento tanto teórico como práctico.Puede incluir lecturas, revisión dedocumentación, resolución de cuestionarios,ejercicios y problemas, realización de memorias,trabajos o proyectos, así como elaboración depresentaciones, realizados de forma autónomapor el alumno. Puede ser realizada enescenarios virtuales o presenciales. 45h
+RESULTADOS DE APRENDIZAJE
+Explicar los principios y características de los modelos y técnicas simbólicas y subsimbólicas fundamentales delámbito de la Inteligencia Artificial.Utilizar métodos de resolución de problemas propios de la Inteligencia Artificial con autonomía o en equipo.
+RESULTADOS DE APRENDIZAJE ESPECIFICOS
+Conoce los principios básicos de la Inteligencia Artificial, sus áreas de desarrollo y las técnicas simbólicas ysubsimbólicas más comúnmente utilizadas
+Comprende los fundamentos científicos y filosóficos, así como la dualidad ciencia/ingeniería que presenta ladisciplina de la IA.
+Página 4
+Explica cuáles son los límites y fronteras de la ciencia de datos y la IA, y la base de las nuevas tendencias y suposible aplicación.
+SISTEMA DE EVALUACIÓN DEL APRENDIZAJE
+CONVOCATORIAS 
+El sistema de evaluación se compone de una convocatoria ordinaria y otra extraordinaria. La Normativa deEvaluación de la Universidad Francisco de Vitoria recoge todo lo relativo a los procesos de evaluación y consumode convocatorias.
+Es obligatoria la asistencia a todas las clases salvo aquellos dispensados de dicha obligación, que se regirán porel sistema alternativo de evaluación.
+CONVOCATORIA ORDINARIA
+Elementos de Evaluación
+La evaluación del alumno se llevará a cabo mediante tres elementos de evaluación:
+[1] Examen teórico escrito \(50% de la nota final\). Evaluación de conocimientos teóricos y de su aplicación. 
+l
+[2] Elaboración y defensa de un trabajo de investigación a partir de una noticia relacionada con el temario dela asignatura. \(40% de la nota final\). Consta de dos partes y se requiere una nota mínima de 4 en cadaparte. De no ser así, la calificación de [2] sera un 4
+l
+\(60%\)Documentación aportada \(trabajo formato Word\).
+\(40%\) Defensa oral INDIVIDUAL/GRUPAL mediante preguntas realizadas por los profesores. 
+[3] Asistencia y participación en la asignatura \(10% de la nota final\). Es requisito imprescindible haber asistidocomo mínimo al 80% de las sesiones. En caso contrario este tipo de prueba se calificará con 0 puntos.
+l
+Todas las entregas se realizarán en formato electrónico mediante el Aula Virtual, en los plazos improrrogablesmarcados por la fecha de entrega. Si los exámenes no se pudieran realizar de forma presencial, se realizarán deforma remota mediante las herramientas que determine la Universidad Francisco de Vitoria, garantizando siemprela evaluación de las competencias y resultados de aprendizaje de la asignatura.
+Calificación
+Se aplicará la evaluación continua mediante seguimiento de los resultados de tests de autoevaluaciónde conocimientos NO liberatorios del contenido teórico. Se realizará un test por cada bloque deconocimientos de la materia. Dichos test se valoraraán en la calificación de la convocatoria de la siguienteforma:
+SI Nota [1] >= 5 AND MediaTest > Nota [1]
+NotaTeoría = Nota [1]*0,5 + MediaTest*0,5
+SINO
+NotaTeoria = Nota [1]
+El cálculo de la calificación de la convocatoria será:
+Para aprobar la convocatoria es necesario una calificación >= 5 tanto en [1] como en [2] y una mediaponderada conjunta \(incluyendo [3]\) >= 5. En ese caso, la nota de la convocatoria se calcula como:
+l
+Nota = NotaTeoria*0,50 + [2]*0,40 + [3]*0,1
+Si no se alcanzan los valores mínimos o medios, el alumno habrá suspendido la convocatoria y su calificaciónserá:
+l
+Nota = Mín\(4; NotaTeoria*0,50 + [2]*0,40 + [3]*0,1\)
+Las partes de la asignatura aprobadas en convocatoria ordinaria se guardan automáticamente para la convocatoriaextraordinaria y por lo tanto, se habrá consumido la convocatoria \(no podrá aparecer como NO PRESENTADO\).
+CONVOCATORIA EXTRAORDINARIA
+Elementos de Evaluación
+Los alumnos que no superen completamente la materia en la convocatoria ordinaria podrán recuperar enconvocatoria EXTRAORDINARIA los elementos que estén evaluados por debajo de 5 según el siguiente criterio:
+[1] Mediante un examen del total de la materia impartida. No se tendrán en cuenta los test.
+l
+[2] Mediante entrega y defensa INDIVIDUAL de un trabajo distinto del presentado en convocatoria ordinaria.
+l
+Página 5
+Mismos criterios de calificación que en convocatoria ordianria.
+[3] No hay recuperación de la calificación por participación.
+l
+Calificación
+Mismos criterios que en la convocatoria ordinaria
+ALUMNOS DISPENSADOS
+Aquellos alumnos que estén exentos de la obligación de asistir a clase, bien por segunda matrícula en laasignatura o sucesivas, bien por contar con autorización expresa de la Dirección del Grado, serán evaluados enambas convocatorias con las pruebas descritas en la convocatoria extraordinaria. El 10% de la participación enclase podrán obtenerlo asistiendo al menos a 2 tutorías \(fijadas por el profesor al comienzo del curso\), en las quese evaluará el seguimiento de la asignatura por parte del alumno y si la está atendiendo con responsabilidad,proactividad y planificación.
+REGLAMENTO ANTIFRAUDE
+Cualquier tipo de fraude o plagio por parte del alumno en una actividad evaluable, será sancionado según serecoge en la Normativa de Convivencia de la UFV. A estos efectos, se considerará "plagio" cualquier intento dedefraudar el sistema de evaluación, como copia en ejercicios, exámenes, prácticas, trabajos o cualquier otro tipode entrega, bien de otro compañero, bien de materiales o dispositivos no autorizados, ya sea de manera total oparcial, con el fin de hacer creer al profesor que son propios.
+BIBLIOGRAFÍA Y OTROS RECURSOS
+Básica
+Profesor Material de la asignatura 2024
+Russell, S. J., & Norvig, P. Artificial Intelligence: A Modern Approach 2016
+Luger, G. F Artificial Intelligence: Structures and Strategies for Complex Problem Solving 2019
+Complementaria
+PENROSE, Roger. La nueva mente del emperador /  Barcelona :Grijalbo Mondadori,D.L.1995.
+Página 6

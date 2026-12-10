@@ -1,0 +1,169 @@
+Guía Docente
+DATOS DE IDENTIFICACIÓN
+Titulación:
+Grado en Ingeniería de Sistemas de Inteligencia Artificial
+Ámbito
+Ingeniería Informática y de Sistemas.
+Facultad/Escuela:
+Escuela Politécnica Superior
+Asignatura:
+Gestión del Conocimiento y Habilidades de la Persona
+Tipo:
+Obligatoria
+Créditos ECTS:
+6
+Curso:
+1
+Código:
+8805
+Periodo docente:
+Primer-Segundo semestre
+Materia:
+Desarrollo Personal y Formación Humanística
+Módulo:
+Formación Integral del Ingeniero de Inteligencia Artificial
+Tipo de enseñanza:
+Presencial
+Idioma:
+Castellano
+Total de horas dededicación del alumno:
+150
+Equipo Docente
+Correo Electrónico
+Leire Nuere SalgadoPaula María Rein Retana
+leire.nuere@ufv.espaula.rein@ufv.es
+DESCRIPCIÓN DE LA ASIGNATURA
+La asignatura Gestión del Conocimiento y Habilidades de la Persona es una oportunidad para que el alumno deprimero comience a hacer de su etapa universitaria algo verdaderamente extraordinario. Busca principalmentehacer consciente al alumno de que él es el protagonista de estos años que tiene por delante y depende de él engran parte que cada curso sea un "escalón" en su formación integral como universitario y como futuro profesional.Esta asignatura también pretende que el alumno descubra y despliegue una serie que habilidades, conocimientos yactitudes que le permitan aprovechar de forma transversal el resto de los ámbitos universitarios, tanto académicos
+Página 1
+como extra-académicos, para así llegar a su etapa profesional preparado para afrontar los retos que se le planteenejerciendo un liderazgo creativo altamente transformador que genere un impacto positivo en su entorno Medianteesta asignatura el alumno desarrollará la capacidad de conocerse a sí mismo y trabajar en los diferentes ámbitosde la persona, como son la inteligencia, voluntad, afectividad y las relaciones sociales, tanto de forma personalcomo en equipo. La asignatura proporciona al alumno la toma de conciencia del significado de liderazgo y lepermite desarrollar habilidades para ejercer un liderazgo creativo Partiendo de la experiencia vital concreta de losalumnos de 1º de Grado, la asignatura ofrece al alumno los conocimientos teóricos que le permitirán discernir yprofundizar en su vocación universitaria y profesional, y le invitará a mirar su propia experiencia universitaria comoun entorno de aprendizaje crítico natural, en el que conocerá y practicará las herramientas de trabajo universitarioque le permitirán desenvolverse diligentemente durante su carrera y en su futuro personal y profesional.
+Es la primera de una serie de asignaturas denominadas "humanísticas", que el alumno habrá de cursar durante suetapa universitaria. Parte del currículum académico de los alumnos de la Universidad Francisco de Vitoria,independientemente de la carrera que estudien, lo configuran este tipo de asignaturas que buscan profundizar enuna serie de conocimientos que, al menos de manera indirecta, comparten todas las disciplinas. Así, haycuestiones epistemológicas, antropológicas, éticas y trascendentes que toda ciencia particular, y todo alumnoindividualmente, han de abordar.
+OBJETIVO
+La asignatura está diseñada para equipar a los estudiantes con una comprensión profunda de la culturauniversitaria, incentivándoles a adoptar una perspectiva global e interdisciplinar. Se les motiva a integrar su cienciay profesión con fundamentos epistemológicos, éticos, antropológicos y de sentido, lo que contribuye a unentendimiento más amplio de cualquier área de conocimiento. Asimismo, la asignatura busca profundizar en elconocimiento que de sí mismo tiene el alumno, instándole a desarrollar hábitos que fomenten su madurezpersonal. A través de este enfoque, se enfatiza el valor de la cultura universitaria como un entorno de búsquedacomunitaria del saber y despliegue de acción creativa, todo lo cual es fundamental para la formación integral y elliderazgo efectivo del futuro profesional de la inteligencia artificial. 
+Los fines especficos de la asignatura son:
+Valorar la formación universitaria como fundamento para el ejercicio profesional.
+Descubrir la misión y el origen de la institución universitaria.
+Formar la mirada profunda y posibilitadora sobre la realidad.
+Ampliar el conocimiento de sí mismo, como persona y como universitario.
+Descubrir la importancia de trabajar de forma colaborativa.
+Desarrollar hábitos de pensamiento creativo.
+Iniciar la adquisición de la competencia de comunicación.
+Conocer los fundamentos del liderazgo creativo.
+Practicar la metodología universitaria: lectura, investigación, escritura, debate y defensa de ideas y proyectos. 
+CONOCIMIENTOS PREVIOS
+Siendo una materia de primer semestre de primer año, no son requeridos unos conocimientos previos. En todocaso, se considerará el bagaje formativo del alumnado indicando, si fuese necesario, algún material extra queacompañe los primeros pasos de la asignatura.
+CONTENIDOS
+INTRODUCCIÓN.
+Presentación de la asignatura: Aula, Mentoría y Proyecto Transversal. Presentación de la Guía Docente.
+¿Debe el profesional de la inteligencia artificial acudir a la Universidad?
+BLOQUE I. IDENTIDAD Y CULTURA UNIVERSITARIA.
+- Origen de la universidad: raíces culturales.
+Página 2
+- La Universidad hoy: crisis y modernidad.
+- Pilares de la universidad: búsqueda comunitaria de la verdad, síntesis de saberes, formación integral, servicio a lasociedad.  
+BLOQUE II. LA PREGUNTA POR LA VERDAD.
+- Pensamiento creativo.
+- Pensamiento riguroso.  
+¿Cómo se distingue al buen profesional de la inteligencia artificial?
+BLOQUE III. HABILIDADES Y COMPETENCIAS DEL INGENIERO DE SISTEMAS DE IA.
+- Fundamento de las HCP: el conocimiento personal. 
+- Aprender a aprender: inteligencias múltiples, hábitos creativos y productivos.
+BLOQUE IV. EL TRABAJO COLABORATIVO Y EL LIDERAZGO CREATIVO DE SERVICIO.
+- Constitución y organización de equipos.
+- Getting Things Done: herramientas de gestión.
+- El liderazgo y dinamismo de la persona integrada. El don al servicio de los demás.
+BLOQUE TRANSVERSAL. EL TRABAJO INTELECTUAL.
+- Vocación intelectual.
+- Metodología del trabajo universitario: lectura, escritura y oratoria.
+- Comunicación para el encuentro: escucha, empatía, negociación y resolución de conflictos.
+ACTIVIDADES FORMATIVAS
+La metodología seguida en esta asignatura está dirigida a conseguir un aprendizaje significativo por parte delalumno de los conceptos y técnicas fundamentales de la materia. Por ese motivo se combinan leccionesexpositivas con seminarios, talleres y presentación de trabajos, de manera que se favorezca la participación delalumno y la interacción alumno-profesor y alumno-alumno como vía para fomentar el aprendizaje colaborativo y lacapacidad de autoaprendizaje, todo ello mediante estrategias de resolución de problemas y metodologías deintervención. Las actividades no presenciales, que pueden ser tanto de tipo individual como colectivo, seránsupervisadas por el profesor en clases y tutorías, tanto individuales como de grupo, estando encaminadas afavorecer el aprendizaje autónomo y colaborativo.
+Actividades presenciales:
+Lección expositiva: el profesor presentará cada uno de los temas, lo que se va a tratar, las lecturas y actividadesobligatorias, la bibliografía complementaria y los ejercicios de evaluación y auto-evaluación; el alumno debeplanificar su aprendizaje de cada tema. Mediante lecciones magistrales el profesor dará las claves para interpretary abordar la reflexión sobre cada uno de los temas de la asignatura. Después de cada lección magistral habrácoloquios, grupos de discusión o incluso debates reglados sobre las cuestiones planteadas.
+Seminarios: trabajo por pequeños grupos para poner en prácticas aspectos trabajados en las leccionesmagistrales. Discusiones individuales y colectivas, con o sin roles asignados que, partiendo de una preparaciónprevia, buscan fomentar el diálogo constructivo.
+Taller: el alumno realizará un proyecto en equipo \(Proyecto Transversal\), que presentará de forma oral y escrita,relacionado con la formación universitaria y profesional que responde a lo trabajado en clase y en las tutorías.
+Presentación de trabajos: exposición de trabajos sobre diferentes referentes, entre otros.
+Tutorías: individuales y en grupo para llevar a la vida personal y de forma práctica los contenidos teóricos. Facilitael desarrollo del proyecto final del alumno.
+Evaluación: el alumno será informado de los criterios de evaluación de cada actividad, de su calificación en cadauna de ellas y recibirá orientaciones de cómo mejorar su aprendizaje y rendimiento.
+Trabajo autónomo:
+Estudio y Trabajo individual: el profesor fomentará el trabajo individual del alumno orientado al conocimiento de símismo para identificar las fortalezas y debilidades personales y actuar sobre ellas. A través de las tutorías elalumno recibirá las pautas para orientar el trabajo individual práctico de los contenidos teóricos que se verán en lasclases. Estudio de los contenidos de la asignatura. La primera fuente, orientadora, serán sus apuntes sobre laslecciones magistrales. A partir de ellas, deberá trabajar la documentación de cada tema como complemento a lalección magistral. Por último, deberá trabajar los libros o textos propuestos en cada bloque temático elaborandouna ficha-trabajo de los mismos.
+Trabajo en grupo: el profesor organizará grupos de trabajo entre los alumnos para profundizar en alguno de lostemas de la asignatura. El trabajo en grupo implica el estudio comunitario de diversos documentos, su discusión yclarificación y la elaboración de una memoria de conclusiones, así como la participación en debates reglados enclase. también realizará un trabajo en grupo virtual en red: el alumno deberá seguir las actividades propuestas enel Aula Virtual, consultar apuntes, descargar los documentos de cada tema, trabajar en los foros de reflexiónabiertos para su trabajo de grupo y publicar las conclusiones de los seminarios y de las actividadescomplementarias.
+Página 3
+DISTRIBUCIÓN DE LOS TIEMPOS DE TRABAJO
+ACTIVIDAD PRESENCIAL
+TRABAJO AUTÓNOMO/ACTIVIDAD NOPRESENCIAL
+57   horas
+93   horas
+Clase expositiva participativa. 26h
+l
+Actividades participativas grupales. 27h
+l
+Evaluación. 4h
+l
+Estudio teórico y práctico. 60h
+l
+Trabajo personal. 20h
+l
+Actividad virtual en red. 8h
+l
+Actividades complementarias \(conferencias,actividades culturales\). 5h
+l
+RESULTADOS DE APRENDIZAJE
+Poner en práctica una actitud de apertura y diálogo ante la realidad y con otras personas, en búsqueda de lavedad y el sentido de aquello que le rodea.Razonar acerca de las implicaciones éticas, económicas, sociales y medioambientales que aparecen en el diseñode soluciones de Inteligencia Artificial.
+Desarrollar destrezas de trabajo intelectual, mediante la adquisición de un razonamiento analítico y sintético, teóricoy práctico, de reflexión y crítica.
+Potenciar la comunicación interpersonal desde una actitud de diálogo, respeto y compromiso personal y social haciauno mismo y hacia los demás.
+RESULTADOS DE APRENDIZAJE ESPECIFICOS
+Conocer de forma general cuál ha sido el proceso histórico y las distintas corrientes filosóficas que han influido a lolargo de los años para llegar a este momento.
+Analizar las diferentes corrientes de pensamiento, con un espíritu crítico capaz de destilar la verdad de cadacorriente e identificar los errores que han generado en parte los problemas de hoy.
+Analizar la realidad social que le rodea de manera que pueda llegar a ser un profesional en contacto profundo con suentorno, integrando el concepto la de persona al centro.
+Conocer la naturaleza intrínseca y esencial del ser humano y su dignidad.
+Ejercitar el debate constructivo, defendiendo las propias posiciones y respetando las ajenas.
+Utilizar técnicas de análisis y de exposición, con riqueza de vocabulario y expresión.
+Realizar presentaciones, comunicar ideas, debatir, argumentar y redactar informes. 
+Página 4
+Desarrollar la capacidad de autoaprendizaje y gestión del tiempo.
+Saber lo que es y significa trabajar en equipo, habiendo hecho experiencia real de ello.
+Iniciar el desarrollo de las habilidades y competencias de creatividad y liderazgo, y entender éste como servicio,sacando lo mejor de sí mismo para sacar lo mejor de los demás.
+SISTEMA DE EVALUACIÓN DEL APRENDIZAJE
+CONVOCATORIA ORDINARIA
+Para superar esta asignatura, la evaluación ordinaria ponderará los siguientes conceptos:
+Pruebas teórico-prácticas orales o escritas \(55 %\)
+-Examen parcial y/o final, tipo test o de desarrollo \(30%\).
+-Pruebas vinculadas a las mentorías individuales \(25%\).
+Evaluación de trabajos \(40%\)
+-Presentación y defensa de trabajos individuales o de equipo \(20%\).
+-Proyecto transversal \(20 %\).
+Participación activa \(5%\)
+-Tareas, ejercicios y prácticas de clase.
+Para superar la asignatura en la convocatoria ordinaria el alumno debe tener una media global ponderada superiora 5. El proceso de mentorías es esencial para aprobar la asignatura. Si el proceso no se ha realizado connormalidad durante el curso, y el alumno no obtiene una nota final igual o superior a 5 en esta parte, la asignaturase considerará suspensa y deberá cursarse nuevamente. De igual modo, si no se alcanza una nota media de 5 osuperior en el proyecto transversal, el alumno deberá presentar de nuevo el proyecto transversal con las mejorasindicadas por el profesor en la convocatoria extraordinaria. Los alumnos que, por razonas justificadas y aceptadaspor la dirección de ordenación académica del grado, no puedan asistir a clase de forma habitual, sí deberán estarpresentes al menos en las mentorías \(horario personalizable\) y las presentaciones periódicas del proyectotransversal y otros trabajos que deban ser presentados. Las conductas de plagio, así como el uso de mediosilegítimos en las pruebas de evaluación, serán sancionados conforme a los establecido en la Normativa deEvaluación y la Normativa de Convivencia de la universidad. A estos efectos, se considerará "plagio" cualquierintento de defraudar el sistema de evaluación, como: copia en ejercicios, exámenes, prácticas, trabajos o cualquierotro tipo de entrega, bien de otro compañero, bien de materiales o dispositivos no autorizados, con el fin de hacercreer al profesor que son propios.
+CONVOCATORIA EXTRAORDINARIA
+En el caso de suspender la asignatura en convocatoria ordinaria, para la convocatoria extraordinaria el alumnodeberá someterse a las pruebas necesarias marcadas por el profesor para superar cada una de las partessuspensas, guardándose la nota de las partes aprobadas.
+SISTEMA DE EVALUACIÓN ALTERNATIVO \(alumnos de 2º o más matrículas, alumnos de intercambio y aquelloscon Dispensa académica\):
+Pruebas práctico-teóricas \(55%\): examen escrito \(30 %\); presentación y defensa del portafolio de mentorías\(25%\).
+Trabajos \(40 %\): trabajo individual \(20 %\); proyecto transversal \(20%\).
+Tutoría individual \(5%\).
+CONSIDERACIONES GENERALES:
+-Para alumnos de 1º matrícula. Se acogerán al sistema de evaluación ordinario. Será necesario obtener unacalificación de 5 en todos los apartados descritos anteriormente para poder aprobar la asignatura. En el caso desuspender la asignatura en convocatoria ordinaria, para la convocatoria extraordinaria el alumno deberá sometersea las pruebas necesarias marcadas por el profesor para superar cada una de las partes suspensas, guardándosela nota de las partes aprobadas.
+-Para alumnos de 2º o más matrículas. Se podrán acoger al sistema de evaluación ordinario o al sistema deevaluación alternativo, previo acuerdo con el profesor al inicio de la asignatura, y siempre que se haya cursado laasignatura de forma presencial previamente.
+-Para alumnos de Estancias de Intercambio que no tienen la asignatura convalidada: se acogerán al sistemaalternativo de evaluación, siendo su obligación el conocimiento del mismo.
+-Para alumnos con Dispensa Académica: Según normativa de la UFV, la dispensa académica supone laautorización del director de la titulación para que un alumno en 1ª matrícula se someta al sistema alternativo deevaluación. Será concedida con carácter extraordinario en aquellos casos debidamente justificados, previa solicituddel alumno a la Dirección de la titulación.
+NORMATIVA DE EVALUACIÓN. Se recuerda al alumno que, de cara al cómputo de convocatorias, se tendrá en
+Página 5
+cuenta el Artículo 6 de la Normativa de Evaluación de la UFV:
+1. A los efectos del cómputo de convocatorias en una asignatura, únicamente se contabilizarán como consumidasaquellas en las que el alumno se haya presentado a todas las pruebas de evaluación, o a una parte de las mismas,siempre que en la calificación final representen más del 50% de la nota, computándose en todo caso cuando elalumno se presente a la prueba final de evaluación, \(se entenderá que un alumno se ha presentado a una pruebaaunque la abandone una vez comenzada la misma\).
+2. El profesor, si así lo considera, podrá guardar notas parciales de la convocatoria ordinaria hasta laextraordinaria, siempre que sea en beneficio del alumno. En este caso, se contabilizará la convocatoria comoconsumida.
+BIBLIOGRAFÍA Y OTROS RECURSOS
+Básica
+José Ortega y Gasset, edición de Santiago Fortuño Llorens. Misión de la Universidad. Madrid: Cátedra, 2015.
+VV.AA. Ser universitario. Manual inédito. Disponible en Canvas.
+Alfonso López Quintás. Liderazgo creativo. Hacia el logro de la excelencia personal. Ediciones Nobel. Oviedo.2004.
+Alfonso López Quintás. Descubrir la grandeza de la vida: una vía de ascenso a la madurez personal. 2ª ed.Bilbao: Desclée De Brouwer, 2011.
+Alejandro Llano. Gnoseología. 6ª ed., 1ª reimp. Pamplona: Universidad de Navarra, 2007.
+Jean Guitton. El trabajo intelectual: consejos a los que estudian y a los que escriben. 2ª ed. Madrid: Rialp, 2000.
+Complementaria
+Javier Aranguren. ¿Puedo estar seguro de algo?: un café acerca de la verdad. 2ª ed. Bilbao: Desclée de Brouwer,2002.
+Karl Jaspers. La filosofía: desde el punto de vista de la existencia. 1ª ed., 10ª reimp. Madrid: Fondo de CulturaEconómica,1993.
+Alfonso López Quintás. Inteligencia creativa: el descubrimiento personal de los valores. 1ª ed., 2ª imp. Madrid:Biblioteca de autores cristianos, 2003.
+Nuccio Ordine; con un ensayo de Abraham Flexner; traducción del italiano y el inglés de Jordi Bayod. La utilidadde lo inútil: manifiesto. 3ª ed. Barcelona: Acantilado, 2013.
+Roger Verneaux. Epistemología general o crítica del conocimiento 9ª ed. Barcelona: Herder, reimp.,1997.
+Anthony Weston; edición española a cargo de Jorge F. Malem.  Las claves de la argumentación 1ª ed., 6ª reimp.Barcelona: Ariel, 2001.
+Página 6

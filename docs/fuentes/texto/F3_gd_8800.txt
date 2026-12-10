@@ -1,0 +1,115 @@
+Guía Docente
+DATOS DE IDENTIFICACIÓN
+Titulación:
+Grado en Ingeniería de Sistemas de Inteligencia Artificial
+Ámbito
+Ingeniería Informática y de Sistemas.
+Facultad/Escuela:
+Escuela Politécnica Superior
+Asignatura:
+Álgebra
+Tipo:
+Formación Básica
+Créditos ECTS:
+6
+Curso:
+1
+Código:
+8800
+Periodo docente:
+Primer semestre
+Materia:
+Matemáticas
+Módulo:
+Formación Básica
+Tipo de enseñanza:
+Presencial
+Idioma:
+Castellano
+Total de horas dededicación del alumno:
+150
+Equipo Docente
+Correo Electrónico
+Ricardo Visiers Bañón
+ricardo.visiers@ufv.es
+DESCRIPCIÓN DE LA ASIGNATURA
+La asignatura introduce al alumno en el estudio de las estructuras matemáticas desde una concepción abstracta,pero con numerosos ejemplos que le ayuden a interiorizar la materia. A partir de los conceptos básicosintroductorios y de los referidos al álgebra matricial, la asignatura se centra en la resolución de problemas quecomportan el estudio de sistemas de ecuaciones lineales y la interpretación vectorial de éstos. De maneraadicional, el concepto de estructura de espacio vectorial y las transformaciones lineales entre ellos, permiten que elalumno se familiarice con aspectos conceptuales de las matemáticas de índole abstracta, y que a la vez adquieralas competencias instrumentales que comportan su aplicación. Esta asignatura, mediante su procedimiento deabstracción y concreción, permite al alumno madurar sus capacidades de comprensión y de razonamiento lógico, a
+Página 1
+través de las cuales aprenderá a desarrollar y profundizar la visión crítica del mundo que le rodea, siendo elobjetivo último alcanzar el pensamiento verdadero.
+OBJETIVO
+La asignatura de Álgebra I tiene como objetivo principal introducir a los alumnos en el mundo de las matemáticasabstractas, a través de la comprensión y aplicación de técnicas avanzadas en problemas de la vida real.Los alumnos desarrollarán capacidades de razonamiento y deducción lógica a través del uso del álgebra como laherramienta apropiada para la resolución de problemas.
+CONOCIMIENTOS PREVIOS
+Nivel de las asignaturas de Matemáticas de Bachillerato correspondientes a la modalidad de Ciencias yTecnología.
+CONTENIDOS
+Sistemas de ecuaciones lineales
+l
+Algebra matricial
+l
+Espacios vectoriales
+l
+Transformaciones lineales
+l
+Autovalores y diagonalización
+l
+ACTIVIDADES FORMATIVAS
+La metodología a seguir consistirá en la exposición de contenidos, ejercicios y problemas por parte del profesorcon participación de los estudiantes. Se usará el modelo de exposición activa y participativa por parte de losalumnos.
+Las prácticas  se desarrollan mediante las siguientes actividades:
+- Resolución por parte del alumno de problemas con cierto grado de complejidad, pudiendo requerir del usode Matlab.
+- Exposición en el aula por parte del alumno de problemas/ejercicios que implique la aplicación de losconocimientos fundamentales de la asignatura así como la asimilación por parte del alumno de dichosconceptos.
+En las pruebas de evaluación de la adquisición de contenidos \(exámenes\), se podrá evaluar la capacidad deaprendizaje autónomo y los resultados de aprendizaje.
+Se realizarán tutorías con atención individual al alumno con el objetivo de revisar y debatir los temas presentadosen clase y aclarar dudas. 
+Finalmente, con el fin de facilitar al alumno el acceso a los materiales y la planificación de su trabajo, así como lacomunicación con el profesor y el resto de alumnos, se empleará el aula virtual Canvas. Allí se dispondrá de losmateriales de la asignatura, se plantearán las tareas que deben entregar los alumnos, se añadirán enlaces deinterés sobre la asignatura y se podrá habilitar un foro de comunicación entre el profesor y los alumnos.
+Página 2
+DISTRIBUCIÓN DE LOS TIEMPOS DE TRABAJO
+ACTIVIDAD PRESENCIAL
+TRABAJO AUTÓNOMO/ACTIVIDAD NOPRESENCIAL
+60   horas
+90   horas
+Clase expositiva participativa 30h
+l
+Actividades participativas grupales 16h
+l
+Laboratorios, talleres y prácticas 10h
+l
+Evaluación 4h
+l
+Trabajo individual 90h
+l
+RESULTADOS DE APRENDIZAJE
+Describir los conceptos estadísticos y matemáticos aplicables a la modelización y resolución de problemas deInteligencia Artificial.
+Aplicar de forma metodologica tecnicas matematicas, estadisticas y de programacion en la solucion a problemas deInteligencia Artificial
+RESULTADOS DE APRENDIZAJE ESPECIFICOS
+ Calcular el determinante de una matriz cuadrada y su matriz inversa.
+Resolver sistemas de ecuaciones lineales y su discusion
+Reconocer y calcular una combinacion lineal en un espacio vectorial
+Conocer lo que es una base de un espacio vectorial y los cambios entre bases.
+Interpretar las aplicaciones entre espacios vectoriales.
+Calcular el núcleo y la imagen de una aplicación lineal.
+Calcular los autovalores y autovectores asociados a una aplicacion lineal.
+SISTEMA DE EVALUACIÓN DEL APRENDIZAJE
+El sistema de evaluacion contempla tres conceptos:
+a. Parte teorica. Una o varias pruebas con un peso del 50% en la nota final.
+Página 3
+b. Practicas y otros trabajos relacionados con la asignatura con un peso del 40% en la notafinal.
+c. Participacion en clase e interes por la asignatura con un peso del 10% en la nota final.
+En las partes a y b, es necesario obtener un minimo de 5 puntos sobre 10 para poder aprobarla asignatura
+Aquellos alumnos que esten exentos de la obligacion de asistir a clase, bien por segundamatricula en la asignatura o sucesivas, bien por contar con autorizacion expresa de laDireccion del Grado, seran evaluados por el mismo tipo de pruebas. El 10% de la participacionen clase podran obtenerlo asistiendo al menos a 3 tutorias con el profesor responsable de laasignatura.
+Para puntuar en el apartado de participacion en clase, es necesario asistir al menos a un 80%de las clases
+Recuperacion en convocatoria extraordinaria:
+Los alumnos que no hayan alcanzado la nota minima en las pruebas de la convocatoriaordinaria, podran optar a una recuperacion en la convocatoria extraordinaria.Existira un nuevo juego de practicas para recuperar la parte b en esta convocatoria.
+En ambas convocatorias \(ordinaria y extraordinaria\) el alumno se presentara solo a las partesque tenga evaluadas por debajo de la nota minima.
+A efecto de computo de convocatorias en una asignatura, solamente se contabilizaran comoconsumidas aquellas en las que el alumno se haya presentado a todas las pruebas deevaluacion, o a una parte de las mismas, siempre que su peso en la nota final supere el 50%,aunque no se presente al examen final. Se entendera que un alumno se ha presentado a unaprueba aunque la abandone una vez comenzada la misma. La condicion de No Presentado enla convocatoria extraordinaria estara ligada a la no asistencia o entrega de ninguna prueba,practica o trabajo que este pendiente.
+La nota final sera el resultado de ponderacion de las notas citadas anteriormente, es decir,Nota Final = 0,5 · a + 0,4 · b + 0,1 · d
+En ningun caso la asistencia y participacion en clase se podra recuperar en las dosconvocatorias.
+La descripcion del contenido de las pruebas es la siguiente:
+o Parte teorica: pruebas, practicas o trabajos individuales para evaluar la capacidad delalumno en relacion con los planteamientos teoricos expuestos, , y que sean fruto de su trabajoautonomo basado en el estudio y el trabajo individual. Las actividades realizadasrepresentaran, en su conjunto, un 50% de la calificacion final. Los examenes se realizaran demanera presencial.
+o Prácticas: Pruebas, practicas o trabajos individuales o en grupo para evaluar la capacidaddel alumno para resolver problemas derivados de los contenidos teoricos. Seran problemasderivados directamente de los contenidos teoricos con un grado de dificultad que vendrarepresentado por el valor de los puntos que se asigne a cada uno de ellos. Las prácticasrepresentaran un 40% de la calificacion final y se realizaran de manera presencial.
+o Asistencia y participacion: Se evaluara el interes mostrado por el alumno mediante diversosindicadores, como son la asistencia, la puntualidad, la respuesta a preguntas individualesformuladas por el profesor, tutorias voluntarias o determinadas por el profesor. La asistencia,participacion e implicacion en la asignatura representara un 10% de la calificacion final. Estaparticipacion se puntua de 0 a 10 y no sera objeto de recuperacion, siendo requisito haberasistido como minimo al 80% de las sesiones. En caso contrario este tipo de prueba secalificara con 0 puntos
+ Las conductas de plagio, así como el uso de medios ilegítimos en las pruebas de evaluación, serán sancionados
+Página 4
+conforme a lo establecido en la Normativa de Evaluación y la Normativa de Convivencia de la universidad
+BIBLIOGRAFÍA Y OTROS RECURSOS
+Básica
+Lay, David C. Álgebra Lineal y sus aplicaciones / 5ªed. México :Pearson Educación,2016.
+Merino González, Luis M. Álgebra lineal:con métodos elementales /  Madrid :Paraninfo,2019.
+Página 5

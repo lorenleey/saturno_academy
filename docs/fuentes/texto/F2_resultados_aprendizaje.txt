@@ -1,0 +1,110 @@
+  LA REVOLUCI\323N
+HUMANA 
+   GRADO EN
+ INGENIER\315A DE SISTEMAS 
+DE INTELIGENCIA ARTIFICIAL
+ RESULTADOS DE APRENDIZAJE
+  Marzo 2023
+ufv.es
+C\323DIGO
+DENOMINACI\323N
+CONT
+1
+Describir los conceptos estad\355sticos y matem\341ticos aplicables a la modeliza-
+ci\363n y resoluci\363n de problemas de Inteligencia Artificial
+CONT
+2
+Reconocer las t\351cnicas de programaci\363n y los fundamentos de algoritmia y 
+complejidad computacional necesarios en el \341mbito de la Inteligencia Artifi-
+cial
+CONT
+3
+Identificar las t\351cnicas de adquisici\363n, almacenamiento y procesamiento de 
+datos en el contexto de la Inteligencia Artificial, as\355 como las principales pla-
+taformas y sistemas de bases de datos
+CONT
+4
+Identificar los elementos de arquitectura, las metodolog\355as y herramientas de 
+despliegue de soluciones de Inteligencia Artificial
+CONT
+5
+Explicar los principios y caracter\355sticas de los modelos y t\351cnicas simb\363licas 
+y subsimb\363licas fundamentales del \341mbito de la Inteligencia Artificial
+CONT
+6
+Describir los fundamentos \351ticos y antropol\363gicos inherentes a la Inteligencia 
+Artificial.
+CONT
+7
+Enunciar los modelos de negocio y emprendimiento en el marco de las em-
+presas basadas en la Inteligencia Artificial
+CONT
+8
+Describir las fases de un proyecto de ingenier\355a y las metodolog\355as y regula-
+ciones que haya que considerar.
+CONT
+9
+Relacionar los distintos \341mbitos de aplicaci\363n con modelos y t\351cnicas de 
+Aprendizaje Autom\341tico
+HAB1
+Aplicar de forma metodol\363gica t\351c
+nicas matem\341ticas, estad\355sticas y de pro-
+gramaci\363n en la soluci\363n a problemas de Inteligencia Artificial
+HAB2
+Implementar soluciones de gesti\363n de datos para su adquisici\363n, almacena-
+miento y posterior preprocesamiento en funci\363n de los requerimientos para 
+su uso
+HAB3
+Dise\361ar arquitecturas HW/SW necesarias para el despliegue de sistemas de 
+Inteligencia Artificial
+HAB4
+Aplicar los modelos de Inteligencia Artificial necesarios de acuerdo con el tipo 
+de problema.
+HAB5
+Aplicar metodolog\355as de desarrollo software en el dise\361o de soluciones a 
+problemas de Inteligencia Artificial.
+HAB6
+Razonar acerca de las implicaciones \351ticas, econ\363micas, sociales y me-
+dioambientales que aparecen en el dise\361o de soluciones de Inteligencia Arti-
+ficial
+HAB7
+Elaborar un proyecto empresarial ligado a la aplicaci\363n de la inteligencia 
+artificial.
+HAB8
+Utilizar m\351todos de resoluci\363n de problemas propios de la Inteligencia Artifi-
+cial con autonom\355a o en equipo
+HAB9
+Determinar la idoneidad, rendimiento y complejidad computacional de los 
+algoritmos propuestos para la resoluci\363n de un problema que requiera el uso 
+de Inteligencia Artificial
+COMP2
+Realizar proyectos de ingenier\355a end-
+to
+-
+end desde el \341mbito de la Inteligen-
+cia Artificial, para cubrir necesidades espec\355ficas, desde la identificaci\363n del 
+problema hasta la puesta en servicio de la soluci\363n en un entorno de explo-
+taci\363n.
+COMP3
+Evaluar los desaf\355os \351ticos y el posible impacto negativo que un sistema de 
+Inteligencia Artificial puede tener en relaci\363n con la exclusi\363n social o el mal 
+uso de la informaci\363n.
+COMP4
+Configurar infraestructuras de TI para la explotaci\363n de sistemas de inteli-
+gencia artificial en entornos on-
+site y cloud  en un contexto empresarial es-
+pec\355fico.
+COMP5
+Detectar la oportunidad para el emprendimiento y la innovaci\363n orientada al 
+mercado aprovechando el uso de la Inteligencia Artificial
+COMP6
+Desarrollar las diferentes actividades que como cient\355fico de datos o ingenie-
+ro de IA tiene lugar dentro de una empresa u organizaci\363n.
+COMP7
+Poner en pr\341ctica una actitud de apertura y di\341logo ante la realidad y con 
+otras personas, en b\372squeda de la vedad y el sentido de aquello que le ro-
+dea.
+COMP8
+Realizar un proyecto donde integre todos los resultados de aprendizaje al-
+canzados a lo largo del Grado, as\355 como su defensa oral y escrita.
+   ufv.es

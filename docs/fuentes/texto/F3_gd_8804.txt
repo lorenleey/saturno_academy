@@ -1,0 +1,162 @@
+Guía Docente
+DATOS DE IDENTIFICACIÓN
+Titulación:
+Grado en Ingeniería de Sistemas de Inteligencia Artificial
+Ámbito
+Ingeniería Informática y de Sistemas.
+Facultad/Escuela:
+Escuela Politécnica Superior
+Asignatura:
+Lógica y Pensamiento Crítico
+Tipo:
+Obligatoria
+Créditos ECTS:
+3
+Curso:
+1
+Código:
+8804
+Periodo docente:
+Primer semestre
+Materia:
+Desarrollo Personal y Formación Humanística
+Módulo:
+Formación Integral del Ingeniero de Inteligencia Artificial
+Tipo de enseñanza:
+Presencial
+Idioma:
+Castellano
+Total de horas dededicación del alumno:
+75
+Equipo Docente
+Correo Electrónico
+Jorge Corral Busto
+jorge.corral@ufv.es
+DESCRIPCIÓN DE LA ASIGNATURA
+Arte de razonar y pensar con rigor y sistematicidad, que ayude al alumno a maximizar el aprovechamiento de lasdemás asignaturas del grado, le permita identificarse como buscador de la verdad, afiance su capacitación técnicapara afrontar los actuales y futuros retos personales y profesionales y fundamente la posibilidad de ejercer unliderazgo transformador del mundo. Más allá del necesario conocimiento de las tecnologías y metodologíasrelacionadas con Big Data, en el futuro la mayor demanda de profesionales estará vinculada con talentos capacesde traducir entre el ámbito de los datos y el ámbito de la toma de decisiones estratégicas y de negocio, en laactualidad separados tanto en el ámbito formal como académico y de la praxis profesional.
+Página 1
+La asignatura de  Lógica y Pensamiento Crítico  es la primera de una serie de asignaturas denominadashumanísticas, que el alumno habrá de cursar durante su etapa universitaria. Parte del currículum académico delos alumnos de la Universidad Francisco de Vitoria, independientemente del Grado que estudien, lo configuran unconjunto de asignaturas que buscan profundizar en una serie de conocimientos que, de manera implícita oexplícita, comparten todas las disciplinas. Es decir, hay cuestiones epistemológicas, antropológicas, éticas ytrascendentes que toda ciencia particular, y todo alumno individualmente, han de abordar. En esta asignatura seprofundizará sobre el sentido de ser universitario, conociendo qué es la institución universitaria y qué relaciónguarda con cuatro aspectos básicos: el conocimiento y la pregunta por la verdad, la síntesis o relación entre lasciencias, la formación integral del alumnado universitario y el servicio a la sociedad que debe procurar laUniversidad como agente de cambio social. Dado que son la formación integral y la contribución al bien común através de la ciencia el objetivo de la formación universitaria será de especial relevancia las habilidades ycompetencias básicas del pensamiento riguroso, que es sistemático, lógico y comunitario.
+OBJETIVO
+Formar alumnos que comprendan en qué consiste la cultura universitaria y, en consecuencia, adquieran unamirada global e interdisciplinar y pongan su ciencia y su profesión en diálogo con los fundamentos epistemológicos,éticos, antropológicos y de sentido sobre los que se sustentan todo área de conocimiento.
+CONOCIMIENTOS PREVIOS
+Siendo una materia de primer semestre de primer año, no son requeridos unos conocimientos previos. En todocaso, se considerará el bagaje formativo del alumnado indicando, si fuese necesario, algún material extra queacompañe los primeros pasos de la asignatura.
+CONTENIDOS
+Introducción. ¿Debe el profesional de Inteligencia Artificial matricularse en la Universidad? Los nuevos retos de laInteligencia Artificial
+Bloque I. ¿Dónde estoy? Habilidades clave para ejercer un liderazgo transformador del mundo 
+Mundo
+l
+Europa
+l
+Universidad
+l
+Bloque II. ¿Por qué conocer la verdad en la época de las fake news y los bots?
+Arte de razonar y pensar con rigor y sistematicidad
+l
+Fundamentos necesarios para el desarrollo de la capacidad de acción
+l
+¿A quién le interesa la verdad? El triunfo de la mentira
+l
+Manipulación y lenguaje
+l
+Inteligencia o inteligencia
+l
+Pensamiento y pensamientos
+l
+Pensamiento riguroso y vida creativa
+l
+Conclusiones
+ACTIVIDADES FORMATIVAS
+Página 2
+ACTIVIDAD PRESENCIAL
+1.- Clases expositivas participativas
+2.- Actividades Participativas Grupales. Análisis \(lecturas y discusiones\)
+2.1.- Análisis de videos
+2.2.- Análisis de textos académicos y divulgativos
+3.- Actividades Formativas Complementarias
+3.1.- Trabajo y Exposiciones de los alumnos individuales \(guiado y acompañado\)
+3.2.- Trabajo y Exposiciones de los alumnos grupalmente \(guiado y acompañado\)
+3.3.- Debate y discusión
+4.- Sistema de Acción Tutorial
+4.1.- Tutorías individuales, a petición del alumno.
+4.2.- Tutorías de grupo. Evaluación  
+TRABAJO AUTÓNOMO/ACTIVIDAD NO PRESENCIAL
+-Investigación y estudio de los contenidos del programa
+-Realización de los ejercicios de reflexión, esquemas de ideas y trabajos propuestos en clase y/o en el Aula Virtual
+-Lectura y análisis de textos
+DISTRIBUCIÓN DE LOS TIEMPOS DE TRABAJO
+ACTIVIDAD PRESENCIAL
+TRABAJO AUTÓNOMO/ACTIVIDAD NOPRESENCIAL
+32   horas
+43   horas
+Clases Expositivas Participativas 16h
+l
+Actividades Participativas Grupales 14h
+l
+Actividades Formativas Complementarias 0h
+l
+Sistema de Acción Tutorial 0h
+l
+Evaluación 2h
+l
+Estudio, análisis, critica de textos y trabajoindividual 16h
+l
+Realización de esquemas de ideas yreflexiones 4h
+l
+Estudio y trabajo en equipo 23h
+l
+RESULTADOS DE APRENDIZAJE
+Evaluar los desafíos éticos y el posible impacto negativo que un sistema de Inteligencia Artificial puede tener enrelación con la exclusión social o el mal uso de la información.Poner en práctica una actitud de apertura y diálogo ante la realidad y con otras personas, en búsqueda de lavedad y el sentido de aquello que le rodea.Describir los fundamentos éticos y antropológicos inherentes a la Inteligencia Artificial.Razonar acerca de las implicaciones éticas, económicas, sociales y medioambientales que aparecen en el diseñode soluciones de Inteligencia Artificial.Utilizar métodos de resolución de problemas propios de la Inteligencia Artificial con autonomía o en equipo.
+RESULTADOS DE APRENDIZAJE ESPECIFICOS
+Página 3
+Utilizar técnicas de análisis y exposición, con riqueza de vocabulario y expresión
+Analizar las diferentes corrientes de pensamiento, con un espíritu crítico capaz de destilar la verdad de cadacorriente e identificar los errores que han generado en parte los problemas de hoy
+Conocer la naturaleza intrínseca y esencial del ser humano y su dignidad
+Analizar la realidad social que le rodea de manera que pueda llegar a ser un profesional en contacto profundo con suentorno, integrando el concepto de la persona al centro
+Realizar presentaciones, comunicar ideas, debatir, argumentar y redactar informes
+Comprender la situación histórica actual y la responsabilidad de la computación en el desarrollo de la economía y lasociedad
+SISTEMA DE EVALUACIÓN DEL APRENDIZAJE
+SISTEMA ORDINARIO DE EVALUACIÓN
+Se aplicará la modalidad de EVALUACIÓN CONTINUA que se hará efectiva a través del seguimiento de losresultados de cada alumno en las distintas actividades propuestas durante el desarrollo de la asignatura.
+El sistema de evaluación contempla los siguientes apartados:
+CONVOCATORIA ORDINARIA
+Pruebas escritas u orales, de desarrollo, de respuesta corta o tipo test: 45%
+l
+Pruebas prácticas, ejercicios, trabajos y proyectos individuales y grupales: 45%
+l
+Asistencia y participación en las actividades presenciales en el aula: 10%
+l
+IMPORTANTE: la participación en clase propia de la Evaluación Continua, así como el 10% correspondiente a lasactividades presenciales en el aula, sólo serán tenidos en cuenta cuando la asistencia registrada del alumno seade al menos el 80%. En caso contrario, este apartado se calificará con 0 puntos y no podrá recuperarse
+CONVOCATORIA EXTRAORDINARIA Y SIGUIENTES
+Los estudiantes que acudan a convocatorias extraordinarias deberán presentar los trabajos/prácticas que al efectosean propuestos por el profesor. El examen será por escrito sobre la materia teórica y práctica impartida, siendorequisito obligatorio obtener una calificación superior a 4.5 en cada uno de los apartados a evaluar.
+NOTA:
+a\) Todas las pruebas susceptibles de evaluación estarán supeditadas a lo establecidos en la Normativa deEvaluación de UFV. En especial se destaca que todos los alumnos del Grado estarán sometidos a la normativa deconvivencia de la universidad, con especial atención a las infracciones por plagio y/o copia en examen que seránconsideradas como grave de acuerdo con el artículo 7 de dicha normativa.
+b\) Para la aplicación de la totalidad de los porcentajes con los que se clasifica globalmente la asignatura, esrequisito obligatorio que el alumno obtenga una calificación igual o superior a 4,5 puntos en cada uno de losapartados a evaluar.
+c\) Para asegurar el aprendizaje significativo por parte del alumno, se respetarán escrupulosamente las fechas deentrega de las actividades propuestas, trabajos individuales y grupales.
+d\) Sobre el PLAGIO: Los alumnos están obligados a observar las reglas elementales y básicas sobre autenticidady originalidad en toda actividad formativa o prueba de evaluación. Cuando un alumno disponga o se valga demedios ilegítimos en la celebración de una prueba de evaluación, incurra en plagio, o se atribuya indebidamente laautoría de trabajos académicos requeridos para la evaluación será sancionado conforme a lo establecido en laNormativa de Evaluación y Normativa de convivencia de la Universidad.
+e\) Las FALTAS se justificarán del modo oficial: el encargado de curso firmará el justificante del alumno y ésteentregará fotocopias a los profesores. Los justificantes deberán entregarse en un plazo no mayor de dos semanasdesde la falta, nunca en bloque ante la llegada de la prueba final. En caso de que un alumno tenga un PROBLEMAGRAVE que le impida asistir regularmente al aula, deberá ponerlo en conocimiento de la Coordinación de laCarrera, y comunicarlo inmediatamente al profesor para que éste proponga una solución al alumno.Evidentemente, esto sólo será posible si el alumno lo comunica en un tiempo prudente, no ante la cercanía delexamen final.  
+BIBLIOGRAFÍA Y OTROS RECURSOS
+Página 4
+Básica
+A. Abellán-García; R. Fayos; J.J. Álvarez Ser universitario.
+Manual de referencia disponible en el Aula Virtual
+La revolución oculta : manipulación del lenguaje y subversión de valores  Alfonso López Quintás., Madrid : PPC,D.L. 1998.
+José Ortega y Gasset ; edición de Jacobo Muñoz. Misión de la universidad /  Madrid :Biblioteca Nueva,2007.
+Stuart J. Russell y Peter Norvig. Inteligencia artificial: un enfoque moderno / 2ª ed. Madrid :Pearson,2004.
+Complementaria
+Byung-Chul Han. No-cosas: quiebras del mundo de hoy /  Barcelona :Taurus,2021.
+CARR, Nicholas G. Superficiales: ¿qué está haciendo Internet con nuestras mentes superficiales?  /  Madrid:Taurus,2011.
+Mark Coeckelberh Ética de la Inteligencia Artificial.
+Madrid, Cátedra, 2021
+Jeff Hawkins Mil cerebros.
+Barcelona, Tusquets, 2023
+Yuval Noah Harari. Homo DeusBreve historia del mañana /  DEBATE,2016.
+Daniel Kahneman. Pensar rápido, pensar despacio [Recurso electrónico] /  DEBATE,2012.
+H. A. Kissinger; E. Schmidt y D. Huttenlocher La era de la Inteligencia Artificial y el futuro de la humanidad.
+Madrid, ANAYA, 2023
+Erik J. Larson; traducción de Milo J. Krmpotic. El mito de la inteligencia artificial: por qué las máquinas no puedenpensar como nosotros lo hacemos. /  [S.l.] :Shackelton Books,2022.
+John Henry Newman Auge y progreso de las Universidades.
+Madrid, Ediciones Encuentro, 2024.
+Juan Meseguer. Pensamiento crítico: una actitud /  Logroño :UNIR Editorial,2016.
+Nuccio Ordine ; con un ensayo de Abraham Flexner ; traducción del italiano y el inglés de Jordi Bayod. La utilidadde lo inútil: manifiesto / 3ª ed. Barcelona :Acantilado,2013.
+Juan Ignacio Rouyet. Estupidez artificial: cómo usar la inteligencia artificial sin que ella te utilice a ti /  [S.l.]b:libros.com,2023.
+Página 5

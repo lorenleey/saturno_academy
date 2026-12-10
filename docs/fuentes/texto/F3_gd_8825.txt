@@ -1,0 +1,103 @@
+Guía Docente
+DATOS DE IDENTIFICACIÓN
+Titulación:
+Grado en Ingeniería de Sistemas de Inteligencia Artificial
+Ámbito
+Ingeniería Informática y de Sistemas.
+Facultad/Escuela:
+Escuela Politécnica Superior
+Asignatura:
+Sistemas Basados en el Conocimiento
+Tipo:
+Obligatoria
+Créditos ECTS:
+3
+Curso:
+2
+Código:
+8825
+Periodo docente:
+Cuarto semestre
+Materia:
+Inteligencia Artificial
+Módulo:
+Tecnologías Específicas de la Inteligencia Artificial
+Tipo de enseñanza:
+Presencial
+Idioma:
+Castellano
+Total de horas dededicación del alumno:
+75
+Equipo Docente
+Correo Electrónico
+Javier Sánchez SorianoCarlos Vila Vergara
+javier.sanchez@ufv.escarlos.vila@ufv.es
+DESCRIPCIÓN DE LA ASIGNATURA
+La asignatura "Sistemas basados en el conocimiento" ofrece una comprensión integral de los principios y técnicasfundamentales utilizados en la ingeniería del conocimiento. 
+Comenzaremos con una introducción a la ingeniería del conocimiento, explorando sus conceptos básicos y surelevancia en la inteligencia artificial y la informática. A continuación, se abordarán las técnicas de elicitación y losmétodos de representación del conocimiento, esenciales para capturar y formalizar el saber experto. Se analizará
+Página 1
+la estructura de un sistema basado en el conocimiento \(SBC\), detallando sus componentes principales y sufuncionamiento. Finalmente, se profundizará en los motores de inferencia, que son el núcleo del procesamiento y latoma de decisiones en estos sistemas. Esta asignatura proporciona una base sólida para el diseño y desarrollo deSBC, preparando a los estudiantes para enfrentar retos complejos en diversos dominios aplicativos.
+Esta asignatura corresponde al módulo Tecnologías Específicas de la Inteligencia Artificial y, dentro de éste, a lamateria Inteligencia Artificial. Se imparte en el segundo semestre del segundo curso de los estudios de Grado enIngeniería de Sistemas de Inteligencia Artificial, y requiere de una dedicación de 75 horas por parte del alumno.
+OBJETIVO
+Capacitar a los estudiantes para diseñar, desarrollar y evaluar sistemas basados en el conocimiento, mediante lacomprensión profunda de los principios de la ingeniería del conocimiento, las técnicas de elicitación yrepresentación del conocimiento, la estructura y componentes de un SBC, y el funcionamiento de los motores deinferencia. Al finalizar el curso, los estudiantes estarán preparados para aplicar estos conceptos y técnicas en lasolución de problemas complejos en diversos campos, contribuyendo al avance de la inteligencia artificial y lainformática.
+CONOCIMIENTOS PREVIOS
+Como conocimientos previos y complementarios de la asignatura Sistemas Basados en el Conocimiento seencuentran los de las asignaturas Fundamentos de Inteligencia Artificial \(1º\) y Aprendizaje automático I \(2º\).
+CONTENIDOS
+Introducción a la ingeniería del conocimiento
+l
+Elicitación y métodos de representación del conocimiento
+l
+Estructura de un Sistema Basado en el Conocimiento \(SBC\)
+l
+Motores de inferencia
+l
+ACTIVIDADES FORMATIVAS
+La metodología seguida en esta asignatura está dirigida a conseguir un aprendizaje significativo por parte delalumno de los conceptos y técnicas fundamentales de la materia. Por ese motivo se combinan leccionesexpositivas con clases prácticas, sesiones de laboratorio y presentación de trabajos, de manera que se favorezcala participación del alumno y la interacción alumno-profesor y alumno-alumno como vía para fomentar elaprendizaje colaborativo y la capacidad de auto-aprendizaje, todo ello mediante estrategias de resolución deproblemas y metodologías de intervención.
+Las actividades no presenciales, que pueden ser tanto de tipo individual como colectivo, serán supervisadas por elprofesor en clases y tutorías, tanto individuales como de grupo, estando encaminadas a favorecer el aprendizajeautónomo y colaborativo.
+El trabajo presencial se completará con trabajo autónomo por parte del alumno, en algunos casos desarrollados engrupo, de manera que se fomente el aprendizaje cooperativo.
+Las actividades de carácter no presencial previstas incluyen el estudio individual, que permitirá trabajar en lafijación de los conceptos teóricos abordados en las clases expositivas correspondientes a todas las materias delmódulo y adquirir la destreza práctica que se persigue con las clases prácticas y los laboratorios, que aplicarán elaprendizaje por descubrimiento. Para el desarrollo de las competencias y habilidades en esta asignatura sonigualmente importantes los trabajos individuales y grupales.
+Todo el estudio y trabajo realizado por el alumno será supervisado y guiado por el profesor mediante tutorías,individuales o en grupo. Finalmente, con el fin de facilitar al alumno el acceso a los materiales y la planificación de
+Página 2
+su trabajo, así como la comunicación con el profesor y el resto de alumnos, se empleará el Aula Virtual, que es unaplataforma de aprendizaje que ofrece diferentes recursos electrónicos para complementar, de forma muy positiva,el aprendizaje del alumno.   |  
+DISTRIBUCIÓN DE LOS TIEMPOS DE TRABAJO
+ACTIVIDAD PRESENCIAL
+TRABAJO AUTÓNOMO/ACTIVIDAD NOPRESENCIAL
+30   horas
+45   horas
+CLASES EXPOSITIVAS PARTICIPATIVAS.Sesiones donde el profesor de forma expositivapresenta un contenido concreto que puede estarapoyado en la utilización de recursos detecnológicos de presentación. Tras la exposiciónsuele haber un periodo de explicación de dudas odebate sobre lo expuesto que ayuda a la reflexiónsobre el conocimiento trasmitido por el profesor. 15h
+l
+ACTIVIDADES PARTICIPATIVAS GRUPALES.Incluyen trabajo en equipo, resolución de ejerciciosy problemas, presentaciones, seminarios, debates,foros y chats. Pueden desarrollarse en escenariospresenciales o virtuales. 10h
+l
+LABORATORIOS, TALLERES, PRÁCTICAS.Actividades donde predomina el aprender haciendo,orientadas a la adquisición de conocimientos yhabilidades de índole práctica y que normalmenterequieren un conocimiento teórico previo que seaplica durante la actividad. Pueden desarrollarsedentro del aula, en laboratorios o incluso fuera delcampus, como visitas, estancias, exposiciones, etc.Pueden ser realizadas de forma individual ogrupal. 3h
+l
+EVALUACIÓN. Actividad orientada a evaluar elaprendizaje del alumno. Conlleva un feedback demejora y posiblemente una calificación, siendo estaobligada en la evaluación final de la asignatura,donde el profesor da fe de los resultados deaprendizaje alcanzados por el estudiante. 2h
+l
+TRABAJO PERSONAL INDIVIDUAL YESTUDIO AUTÓNOMO. El alumno trabaja loscontenidos de la asignatura o materia. Sedestina a la adquisición por parte del alumno deconocimiento tanto teórico como práctico.Puede incluir lecturas, revisión dedocumentación, resolución de cuestionarios,ejercicios y problemas, realización de memorias,trabajos o proyectos, así como elaboración depresentaciones, realizados de forma autónomapor el alumno. Puede ser realizada enescenarios virtuales o presenciales. 45h
+l
+RESULTADOS DE APRENDIZAJE
+Explicar los principios y características de los modelos y técnicas simbólicas y subsimbólicas fundamentales del
+Página 3
+ámbito de la Inteligencia Artificial.Aplicar los modelos de Inteligencia Artificial necesarios de acuerdo con el tipo de problema.
+RESULTADOS DE APRENDIZAJE ESPECIFICOS
+Analiza un problema y determina qué técnicas de representación y razonamiento son las más adecuadas.
+Extrae y representa el conocimiento necesario para construir una aplicación en el ámbito de los sistemas basados enconocimientos.
+Diseña, desarrolla y aplica sistemas basados en el conocimiento humano, así como el tratamiento de suincertidumbre.
+SISTEMA DE EVALUACIÓN DEL APRENDIZAJE
+CONVOCATORIA ORDINARIA
+60 % exámenes de carácter teórico-práctico. Se requiere una nota mínimo de 5 en esta parte para realizarmedia.
+l
+35% trabajos y entregas realizadas por el alumno de forma individual o grupal. Se requiere una nota mínimade 5 en esta parte para realizar media.
+l
+5% participación activa en clase. Requiere asistencia igual o superior al 80%.
+l
+ALUMNOS CON DISPENSA
+Los alumnos que tengan concedida dispensa académica serán evaluados de la misma manera. Respecto alporcentaje del 5% de participación será necesaria la asistencia del alumno a un mínimo de una tutoríademostrando interés por la asignatura.
+CONVOCATORIA EXTRAORDINARIA
+La evaluación en convocatoria extraordinaria tiene los mismos elementos que en convocatoria ordinaria. Tantopara el examen final como para la práctica se mantendrán las calificaciones de convocatoria ordinaria siempre ycuando hayan sido de 5 o superior. La calificación del 5% de participación no es recuperable y se contabilizará lacalificación obtenida durante convocatoria ordinaria.
+IMPORTANTE
+Cualquier tipo de fraude o plagio por parte del alumno en una actividad evaluable será sancionado según serecoge en la Normativa de Convivencia de la UFV. A estos efectos, se considera "plagio" cualquier intento dedefraudar el sistema de evaluación, como copia en ejercicios, exámenes, prácticas, trabajos o cualquier otro tipode entrega, bien de otro compañero, bien de materiales o dispositivos no autorizados, con el fin de hacer creer alprofesor que son propios.
+El alumno dispone de 6 convocatorias para superar esta asignatura. La Normativa de Evaluación de la UFV recogetodo lo relativo a los procesos de evaluación y consumo de convocatorias.
+BIBLIOGRAFÍA Y OTROS RECURSOS
+Básica
+Profesor Material de la asignatura 2024
+Página 4

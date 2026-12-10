@@ -1,0 +1,149 @@
+Guía Docente
+DATOS DE IDENTIFICACIÓN
+Titulación:
+Grado en Ingeniería de Sistemas de Inteligencia Artificial
+Ámbito
+Ingeniería Informática y de Sistemas.
+Facultad/Escuela:
+Escuela Politécnica Superior
+Asignatura:
+Lógica para la Inteligencia Artificial
+Tipo:
+Obligatoria
+Créditos ECTS:
+6
+Curso:
+1
+Código:
+8809
+Periodo docente:
+Segundo semestre
+Materia:
+Principios de Inteligencia Artificial
+Módulo:
+Tecnologías Específicas de la Inteligencia Artificial
+Tipo de enseñanza:
+Presencial
+Idioma:
+Castellano
+Total de horas dededicación del alumno:
+150
+Equipo Docente
+Correo Electrónico
+Pablo Fernández Blanco
+p.fblanco.prof@ufv.es
+DESCRIPCIÓN DE LA ASIGNATURA
+Esta asignatura pretende ser la base para adquirir los conceptos fundamentales de la Lógica Matemática, que asu vez es el origen del diseño de los Sistemas Inteligentes computacionales. Se abordan los tres componentesque tiene un sistema lógico: el sintáctico, que permite crear los enunciados; el interpretativo, que establece laverdad de estos enunciados; y el axiomático, con el que se pueden crear nuevos enunciados a partir de los
+Página 1
+existentes y con el que se puede demostrar o no la validez de un razonamiento.
+OBJETIVO
+Su objeto de estudio es comprender y analizar el razonamiento válido y correcto. La lógica se ocupa de lasreglas y principios que gobiernan el pensamiento y el razonamiento, proporcionando herramientas paraevaluar la validez de los argumentos y la coherencia del pensamiento.
+Al estudiar la lógica, además, de sentar las bases de los sistemas de demostración matemática y defuncionamiento de las computadoras, se busca mejorar las habilidades de pensamiento crítico y analítico, lacapacidad de identificar falacias y argumentos no válidos, el desarrollo de habilidades para la argumentaciónefectiva y para la presentación de ideas de manera clara y coherente. Su estudio es fundamental endisciplinas como las matemáticas, la filosofía, la informática la física y la química, ya que proporciona unmarco conceptual sólido para el razonamiento y la demostración de teoremas.
+La Lógica, además, nos ayuda a crearnos una visión antropológica. Se incorporan continuamentereferencias históricas para transmitir que el proceso de la búsqueda de la ciencia es un camino que seapoya en el trabajo de todos los que nos precedieron. Entender sus motivaciones puede ayudarnos aentender al Hombre. Es una de las áreas de conocimiento con una visión más universal y que englobaprácticamente a todas las demás. Con la Lógica se estudia cómo y cuánto podemos acercarnos a la verdad.Es uno de los métodos principales de los que disponemos para poder afirmar si razonamientos, teoremas,argumentos, son válidos o no lo son. Como es aplicable a todos los ámbitos, no sólo el matemático, permiteutilizar muchos ejemplos muy variados de ámbitos muy diferentes.
+Uno de los aspectos fundamentales de estudio de la Lógica Matemática es definir los límites del saber: quése puede llegar a demostrar y qué sabemos que es imposible llegar a hacerlo. La propia Lógica matemáticademostró a mediados del siglo XX la imposibilidad de llegar a demostrar todo. El camino para intentarentender el universo pasa por la humildad del científico: Hoy sabemos que hay cosas que jamás podrándemostrase.
+En Lógica son esenciales los conceptos de verdad y falsedad, de causalidad y no causalidad. Surge demanera natural que el rigor es esencial para la búsqueda de la Verdad y para la aplicación de los saberes enlas asignaturas y en la vida profesional del alumno posterior a la universidad.
+El propio contenido de la asignatura lleva a discutir en clase la existencia o no de la verdad como conceptoobjetivo absoluto y no a partir de un consenso o como un sentimiento relativo o voluble. El universo nosenseña que hay conceptos universales, que hay procesos deterministas y otros que no pueden serlo. Losconceptos de la Ciencia no surgen ideológicamente ni como fin ni como herramienta para justificar leyes ocomportamientos, responden a leyes universales.
+Como el objetivo del estudio de la lógica es mejorar el pensamiento racional, la capacidad de argumentacióny el análisis crítico, esto contribuye a un razonamiento más sólido y una toma de decisiones informada endiversas áreas de la vida.
+CONOCIMIENTOS PREVIOS
+No es imprescindible, pero es conveniente conocer los contenidos de la asignatura de Álgebra.
+CONTENIDOS
+Tema 1.- Introducción: Lógica, Matemática y Ciencia
+1.1: Sintaxis y símbolos matemáticos.
+l
+1.2: Silogismos de Aristóteles.
+l
+Página 2
+1.3:Relaciones, funciones, conjuntos, estructuras, álgebra booleana.
+l
+1.4: Los teoremas de Gödel. Bloque I: Sintaxis y semántica.
+l
+Tema 2.- La sintaxis de la Lógica.
+2.1: La Lógica y los problemas de razonamiento.
+l
+2.2: El Lenguaje de la Lógica de Proposiciones.
+l
+2.3: El Lenguaje de la Lógica de Predicados.
+l
+2.4: Formas Normales.
+l
+Tema 3.- La semántica de la Lógica: enunciados compuestos y cuantificados.
+Bloque II: Sistemas de deducción:
+Tema 4.- El método axiomático. Método de deducción natural.
+Tema 5.- El método interpretativo. Reducción al absurdo. Formas normales conjuntiva y disyuntiva.
+Tema 6.- La demostración automática de teoremas. El principio de resolución en lógica proposicional y el lógica depredicados. Teorema de Turing. Bloque III Lógica computacional.
+Tema 7.- Agentes inteligentes y Lógica. Algoritmos de aritmética computacional: de multiplicación \(algoritmo deBooth\), de división ...
+Tema 8.- Lógica borrosa. Bloque IV Teoría de juegos.
+Tema 9.- Teoría de juegos de Von Neumann. Equilibrios de Nash. Dilema del prisionero. Teorema de laimposibilidad de Arrow.
+ACTIVIDADES FORMATIVAS
+En esta asignatura, por su carácter básico, predominarán las clases expositivas participativas y las clasesprácticas. En las primeras, se expondrán y discutirán, de forma interactiva entre alumnos y profesor, losconceptos y teorías clave de la asignatura, fomentando la forma de pensar, razonar y argumentar propia de laasignatura. En las segundas, se buscará la aplicación de los principios, teorías y conceptos a distintos problemasy casos, cómo método para comprender mejor dichos conceptos y para fomentar en el estudiante el enfoque deaplicación propio del ingeniero.Se completará el trabajo presencial del estudiante con su trabajo autónomo, que será de dos tipos: estudio tantoteórico como práctico, que permita consolidar e integrar el conocimiento, desarrollo de prácticas y trabajos, quebuscan la profundización, de forma autónoma, en ciertos aspectos, tanto teóricos como prácticos, de laasignatura. Este trabajo autónomo será supervisado por el profesor en tutorías.
+Página 3
+DISTRIBUCIÓN DE LOS TIEMPOS DE TRABAJO
+ACTIVIDAD PRESENCIAL
+TRABAJO AUTÓNOMO/ACTIVIDAD NOPRESENCIAL
+60   horas
+90   horas
+Clases expositivas participativas 32h
+l
+Actividades participativas grupales 16h
+l
+Laboratorios, talleres, prácticas 8h
+l
+Evaluacíón 4h
+l
+Trabajos individuales o en grupo 27h
+Estudio teórico y práctico 57h
+Trabajo virtual en red 6h
+RESULTADOS DE APRENDIZAJE
+Explicar los principios y características de los modelos y técnicas simbólicas y subsimbólicas fundamentales delámbito de la Inteligencia Artificial.Aplicar de forma metodológica técnicas matemáticas, estadísticas y de programación en la solución a problemasde Inteligencia Artificial.Utilizar métodos de resolución de problemas propios de la Inteligencia Artificial con autonomía o en equipo.
+RESULTADOS DE APRENDIZAJE ESPECIFICOS
+Conoce los principios de la lógica \(sintaxis y semántica\)
+Entiende, escribe y manipula fórmulas en varias lógicas \(proposicional, de primer orden, difusa\), con especial énfasisen las aplicaciones a la IA.
+Es capaz de utilizar algoritmos y esgrategias para la demostración automática.
+Maneja la incompletitud y la incertidumbre en el razonamiento.
+Conoce y aplica modelos de razonamiento basados en la lógica matemática.
+SISTEMA DE EVALUACIÓN DEL APRENDIZAJE
+El sistema de evaluación contempla cuatro tipos de pruebas:
+Pruebas escritas teóricas. Una o varias pruebas con un peso del 30% en la nota final.
+1.
+Pruebas escritas prácticas. Una o varias pruebas con un peso del 40% en la nota final.
+2.
+Prácticas y otros trabajos relacionados con la asignatura con un peso del 25% en la nota final.
+3.
+Participación activa en actividades presenciales en el aula con un peso del 5% en la nota final.
+4.
+Las cuatro pruebas anteriores se agrupan en varios exámenes y prácticas con Matlab u otras
+l
+Página 4
+herramientas.
+Los exámenes \(ponderados\): 70% de la nota de la asignatura. El peso de cada examen es elsiguiente: Los parciales realizados a lo largo del cuatrimestre, representan el 20% de la nota de losexámenes. No liberan materia y no son recuperables.El examen final de la convocatoria ordinariaincluye todo el temario de la asignatura y supondrá el 80% de la nota de los exámenes.Es necesarioobtener un mínimo de 5 puntos sobre 10 para poder aprobar la asignatura.
+l
+Prácticas con Matlab:  25% de la nota de la asignatura. Es obligatorio obtener un mínimo de 5 puntossobre 10
+l
+Aquellos alumnos que estén exentos de la obligación de asistir a clase, bien por segunda matrícula enla asignatura o sucesivas, bien por contar con autorización expresa de la Dirección del Grado, seránevaluados por el mismo tipo de pruebas. 
+l
+El 5% de la participación lo podrán alcanzar realizando algún trabajo o práctica adicional que indiqueel profesor. La participación en clase sólo será evaluada cuando la asistencia registrada del alumnosea de al menos el 80%.
+l
+Recuperación en convocatoria extraordinaria: Los alumnos que no hayan alcanzado la nota mínimaen los exámenes o en la práctica en la convocatoria ordinaria, podrán optar a una recuperación en laconvocatoria extraordinaria de ambas partes. Los alumnos con dispensa académica deberán realizarel examen final extraordinario y las prácticas. En todos los casos el alumno debe obtener una notamínima de 5.0 tanto en la parte de los exámenes como en la parte práctica.
+l
+En la convocatoria extraordinaria el alumno se presentará sólo a las partes que tenga evaluadas pordebajo de la nota mínima \(5.0\).
+l
+Notas de carácter general: El alumno dispone de 6 convocatorias para superar esta asignatura. LaNormativa de Evaluación de la UFV recoge todo lo relativo a los procesos de evaluación y consumode convocatorias.Cualquier tipo de fraude o plagio por parte del alumno en una actividad evaluable,será sancionado según se recoge en la Normativa de Convivencia de la UFV. A estos efectos, seconsiderará "plagio" cualquier intento de defraudar el sistema de evaluación, como copia enejercicios, exámenes, prácticas, trabajos o cualquier otro tipo de entrega, bien de otro compañero,bien de materiales o dispositivos no autorizados, con el fin de hacer creer al profesor que son propios.
+l
+BIBLIOGRAFÍA Y OTROS RECURSOS
+Básica
+Paniagua Arís, Enrique. Lógica computacional /  Madrid :Paraninfo,2003.
+Smullyan, Raymond, M. A Beginner's Guide to Mathematical Logic Julio 2014
+Dover Books. ISBN: 978-0486492377 
+Dragalin A.G. Kolmogórov A.N.  Lógica matemática: introducción a la lógica matemática Enero 2013
+Editorial URSS. ISBN-13  :    978-5396000711 
+Página 5
+Complementaria
+Rosen, Kenneth H. Matemática discreta y sus aplicaciones / 5ª ed. Madrid :McGraw-Hill,2010.
+Quine, Willard Van Orman. Filosofía de la lógica /  Madrid :Alianza,1973.
+Santiago Acha Alegre ... [et al.]. Electrónica digital : introducción a la lógica: teoría, problemas y simulación /Madrid :Ra-Ma,2002.
+GRASSMANN, W. K. Matemática discreta y lógica /  Madrid :Prentice Hall,2000.
+HORTALÁ, María Teresa. Matemática discreta y lógica matemática / 2ª ed. Madrid :Editorial Complutense,2001.
+Lipschutz, Seymour. 2000 problemas resueltos de matemática discreta /  Madrid :McGraw-Hill,2010.
+Rafael Caballero Roldán... [et al.]. Matemática discreta para Informáticos: ejercicios resueltos /  Madrid :PearsonPrentice Hall,2013.
+GARCÍA MERAYO, Félix. Problemas resueltos de matemática discreta /  Madrid :Thomson,2003.
+Página 6

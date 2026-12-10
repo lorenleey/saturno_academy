@@ -1,0 +1,188 @@
+Guía Docente
+DATOS DE IDENTIFICACIÓN
+Titulación:
+Grado en Ingeniería de Sistemas de Inteligencia Artificial
+Ámbito
+Ingeniería Informática y de Sistemas.
+Facultad/Escuela:
+Escuela Politécnica Superior
+Asignatura:
+Arquitectura HW para Inteligencia Artificial
+Tipo:
+Obligatoria
+Créditos ECTS:
+6
+Curso:
+2
+Código:
+8829
+Periodo docente:
+Cuarto semestre
+Materia:
+Infraestructura para la Inteligencia Artificial
+Módulo:
+Tecnologías Específicas de la Inteligencia Artificial
+Tipo de enseñanza:
+Presencial
+Idioma:
+Castellano
+Total de horas dededicación del alumno:
+150
+Equipo Docente
+Correo Electrónico
+José Manuel Sánchez Mañes
+jm.smanes@ufv.es
+DESCRIPCIÓN DE LA ASIGNATURA
+La asignatura Arquitecturas HW para Inteligencia Artificial proporciona una visión global de la estructura y elfuncionamiento de un computador y de los distintos componentes que lo forman: procesador, sistema de memoriay dispositivos periféricos, con especial foco en los procesadores vectoriales.
+Además, introduce al alumno en el desarrollo de aplicaciones de bajo nivel para un determinado procesadorvectorial y permite adquirir la capacidad de aprender nuevos lenguajes y entornos de desarrollo para otrosprocesadores o microcontroladores diferentes.
+Esta asignatura corresponde al módulo Común de Ingeniería de Sistemas para la Inteligencia Artificial y, dentro de
+Página 1
+éste, a la materia Tecnologías específicas para IA.
+Se imparte en el segundo semestre del segundo curso de los estudios de Grado en Ingeniería de Sistemas para laInteligencia Artificial, y requiere de una dedicación mínima de 150 horas por parte del alumno.
+La asignatura proporciona una visión global del funcionamiento de un computador, centrándose, principalmente, enel procesador vectorial y el modelo de programación de bajo nivel. Comienza repasando los diferentes conveniosutilizados para la representación de información en el computador, especialmente información numérica \(númerosenteros y reales\), así como los distintos tipos de sistemas informáticos \(o computadores\) de la actualidad:sobremesas, portátiles, servidores, mainframes, consolas, móviles, etc.
+A continuación aborda el estudio del procesador vectorial, tanto desde el punto de vista del software \(es decir, suarquitectura\), indicando los aspectos que definen los diferentes repertorios de instrucciones, como de suorganización interna \(es decir, su microarquitectura\), exponiendo qué tipos de componentes lo forman y como serelacionan entre sí para permitir la ejecución de instrucciones, y qué parámetros afectan a su rendimiento.
+Posteriormente aborda las principales técnicas de optimización que se han usando a nivel de procesamiento:segmentación, técnicas superescales y VLIW, sistemas multihilo, multicore y multiprocesador.
+Finalmente recorre algunos de los sistemas y aceleradores HW existentes para la integración del IA en sistemascomplejos y su uso en sistemas distribuidos.
+La asignatura cuenta con una importante carga práctica en laboratorio, destinada al aprendizaje de laprogramación en ensamblador para procesadores vectoriales, usando un emulador diseñado específicamente parala educación.
+OBJETIVO
+El principal objetivo de esta asignatura es comprender, por un lado, cómo funciona un computador desde el puntode vista del hardware, \(qué componentes principales forman su estructura y cómo se relacionan entre sí\) y quécriterios se utilizan para determinar la calidad y el rendimiento de un sistema; y por otro lado, los principios básicosdel desarrollo de aplicaciones a bajo nivel para un determinado procesador vectorial y su aplicación en la IA.
+Esto sentará las bases para poder analizar y evaluar el rendimiento de los sistemas y desarrollar la capacidad deseleccionar los sistemas más adecuados a cada situación y, en particular, en el diseño y desarrollo de sistemas deIA.
+Los fines especficos de la asignatura son:
+Desarrollo de programas en un lenguaje de bajo nivel
+Análisis básico de un computador Von Neumman
+Cálculo de optimizaciones por paralelismo y segmentación
+Uso de procesadores vectoriales
+CONOCIMIENTOS PREVIOS
+Principales convenios de representación de información en binario y cambio de base numérica entre decimal,binario y hexadecimal. También la representación en complemento a 2.
+l
+Características básicas de los circuitos lógicos combinacionales y secuenciales.
+l
+Algorítmica y diseño de programas.
+l
+Manejo de matrices y estructuras n-dimensionales básicas.
+l
+CONTENIDOS
+Página 2
+Tema 1. Introducción.
+Conceptos básicos
+l
+Tipos de sistemas informáticos
+l
+Repaso de conocimientos previos: representación de información.
+l
+Tema 2. Aspectos básicos de la organización de un computador
+Características de las instrucciones máquina. Modos de direccionamiento. Instrucciones RISC y CISC.Formato máquina. Lenguaje ensamblador.
+l
+Arquitectura Von Neumann y Harvard.
+l
+Fases en la ejecución de una instrucción.
+l
+Estructura interna del procesador: unidad aritmético-lógica, registros, unidad de control
+l
+Parámetros para evaluar el rendimiento. Tiempo de ejecución de un programa
+l
+Tema 3. Aspectos avanzados en la organización del computador
+Aspectos avanzados en el procesador: paralelismo a nivel de instrucción, paralelismo a nivel de hebra,paralelismo a nivel de proceso. Paradigmas de programación MP.
+l
+Aceleradores: GPUs y TPUs. Arquitectura de las GPUs. Programación de aceleradores.
+l
+Tema 4. Sistemas Distribuidos
+Modelos arquitectónicosCliente-ServidorPeer to Peer
+l
+Modelos de interacción
+l
+Modelos de fallos
+l
+Tema 5. HW para IA
+Pequeñas plataformas de desarrollo para IA
+l
+Sistemas de almacenamiento de altas prestaciones para IA
+l
+Sesiones de laboratorio: PROGRAMACIÓN EN UN LENGUAJE DE BAJO NIVEL
+Entorno de simulación y computador utilizado.
+l
+Entorno de desarrollo y depuración de programas.
+l
+Programación con instrucciones aritméticas.
+l
+Programación de sentencias de selección condicional y bucles. Flags.
+l
+Acceso Indirecto, recorrido de tablas y tablas de salto.
+l
+Gestión de la pila \(stack\)
+l
+Uso de subrutinas
+l
+ACTIVIDADES FORMATIVAS
+Para el desarrollo de la asignatura se han combinado actividades donde se desarrollan aspectos teóricos con otrasorientadas a la aplicación práctica. Las actividades síncronas previstas en esta asignatura son, fundamentalmente,las lecciones expositivas, las clases prácticas y las sesiones de laboratorio.
+Lecciones expositivas: en ellas se expondrán, con la ayuda de materiales audiovisuales, los conceptos clavedel ámbito de la arquitectura y estructura de computadores. Estas clases se desarrollarán en un ambientedinámico, centrado en la interacción profesor-alumno y alumno-alumno.
+l
+Clases prácticas: pretenden el refuerzo, manipulación y dominio de los conceptos teóricos. Predominará lametodología del aprendizaje basado en problemas y se favorecerá un entorno colaborativo y constructivo deaprendizaje mediante la interacción alumno - alumno como eje de la resolución de los problemas propuestos.
+l
+Laboratorios: las sesiones en laboratorio están encaminadas al desarrollo de habilidades prácticas deprogramación a bajo nivel. Predominará la metodología de aprendizaje basado en proyectos, y se llevarán a
+l
+Página 3
+cabo en grupos.
+El trabajo presencial se completará con una importante carga de trabajo autónomo por parte del alumno, destinadafundamentalmente a:
+Estudio individual: orientado a la fijación de los conceptos abordados en las clases expositivas, así como enlos métodos de aplicación que de los mismos se realiza en las clases prácticas y laboratorios.
+l
+Visualización de contenido audiovisual y lectura de documentación on-line.
+l
+Trabajo individual: trabajo de preparación de prácticas y ejercicios de laboratorio.
+l
+Trabajo en grupo: destinado a la realización del proyecto de laboratorio.
+l
+Todo el estudio y trabajo realizado por el alumno será supervisado y guiado por el profesor tanto en las clases yactividades síncronas, como en tutorías individuales y en grupo.
+Finalmente, con el fin de facilitar al alumno el acceso a los materiales y la planificación de su trabajo, así como lacomunicación con el profesor y el resto de alumnos, se empleará el Aula Virtual, que es una plataforma deaprendizaje on-line que ofrece diferentes recursos electrónicos para complementar el aprendizaje del alumno.
+DISTRIBUCIÓN DE LOS TIEMPOS DE TRABAJO
+ACTIVIDAD PRESENCIAL
+TRABAJO AUTÓNOMO/ACTIVIDAD NOPRESENCIAL
+60   horas
+90   horas
+Clases expositivas participativas 20h
+l
+Actividades participativas grupales 16h
+l
+Laboratorio, Talleres, Práctica 20h
+l
+Evaluación 4h
+l
+Competencias transversales
+Configurar infraestructuras de TI para la explotación de sistemas de inteligencia artificial en entornos on-site ycloud  y en un contexto empresarial específico.
+RESULTADOS DE APRENDIZAJE
+Diseñar arquitecturas HW/SW necesarias para el despliegue de sistemas de Inteligencia Artificial.
+RESULTADOS DE APRENDIZAJE ESPECIFICOS
+Conoce y sabe utilizar las técnicas fundamentales de computación de altas prestaciones.
+Conoce el procesamiento de tensores mediante plataformas HW.
+Es capaz de programar aceleradores y sistemas de almacenamiento de altas prestaciones.
+Página 4
+Conoce los principios del procesamiento paralelo y distribuido
+Emplea plataformas HW específicas para el despliegue de aplicaciones de IA o de ciencia de datos.
+SISTEMA DE EVALUACIÓN DEL APRENDIZAJE
+La evaluación del rendimiento académico del estudiante, en convocatoria ordinaria, se realizará utilizando lassiguientes pruebas:
+60%: 1 o más exámenes de carácter teórico-práctico.
+l
+35%: Práctica final por equipos. Tiene asociada una prueba/examen para asegurar los conocimientosprácticos adquiridos.
+l
+5%: Participación en actividades, ejercicios e iniciativas de clase y Asistencia a las sesiones presenciales.Para acceder a este elemento el porcentaje de asistencia a clase debe ser mayor o igual al 75%. Si nesmenor, este elemento se evaluará con 0 puntos.
+l
+Para superar la asignatura en convocatoria ordinaria deben de cumplirse TODOS los siguientes aspectos:
+La calificación en cada una de las dos primeras pruebas debe ser de 4 o superior
+l
+La media de las calificaciones de las dos primeras pruebas debe ser de 5 o superior
+l
+La media ponderada final de todos los aspectos evaluables de la asignatura debe ser de 5 o superior
+l
+Los estudiantes que tengan concedida dispensa académica deberán asistir a tres tutorías durante el curso, en lasque se evaluará el seguimiento de la asignatura por parte del alumno y si la está atendiendo con responsabilidad,proactividad y planificación. Estas tutorías contabilizarán, a efectos de calificación, como el apartado del 5% departicipación y asistencia.
+La evaluación en convocatoria extraordinaria tiene los mismos elementos que en convocatoria ordinaria. Tantopara el examen final, como para la práctica y/o su prueba de nivel práctico asociada, se mantendrán lascalificaciones de convocatoria ordinaria siempre y cuando hayan sido de 5 o superior. La calificación departicipación, asistencia y entrega de ejercicios no es recuperable y, en este aspecto, se contabilizará lacalificación obtenida durante convocatoria ordinaria.
+El alumno dispone de 6 convocatorias para superar esta asignatura. La Normativa de Evaluación de la UFV recogetodo lo relativo a los procesos de evaluación y consumo de convocatorias.
+Cualquier tipo de fraude o plagio por parte del alumno en una actividad evaluable, será sancionado según serecoge en la Normativa de Convivencia de la UFV. A estos efectos, se considerará "plagio" cualquier intento dedefraudar el sistema de evaluación, como copia en ejercicios, exámenes, prácticas, trabajos o cualquier otro tipode entrega, bien de otro compañero, bien de materiales o dispositivos no autorizados, con el fin de hacer creer alprofesor que son propios.
+BIBLIOGRAFÍA Y OTROS RECURSOS
+Básica
+William Stallings Arquitectura y Organización de Computadores 7ª Edición
+2006 Publisher: McGraw Hill. ISBM: 978-84-89660-82-3
+David Patterson, John L. Hennessy Arquitectura de Computadores: un enfoque cualitativo 1ª Edición
+1993 - McGraw Hill. ISBN: 84-7615-912-9
+Alberto Prieto, Mancia Anguita, Julio Ortega Arquitectura de Computadores 2ª Edición
+2006 Ediciones Paraninfo. ISBN: 978-849-7322-746
+Página 5

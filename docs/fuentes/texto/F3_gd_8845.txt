@@ -1,0 +1,110 @@
+Guía Docente
+DATOS DE IDENTIFICACIÓN
+Titulación:
+Grado en Ingeniería de Sistemas de Inteligencia Artificial
+Ámbito
+Ingeniería Informática y de Sistemas.
+Facultad/Escuela:
+Escuela Politécnica Superior
+Asignatura:
+Proyecto Integrador de Inteligencia Artificial I
+Tipo:
+Obligatoria
+Créditos ECTS:
+3
+Curso:
+2
+Código:
+8845
+Periodo docente:
+Cuarto semestre
+Materia:
+Principios de Inteligencia Artificial
+Módulo:
+Tecnologías Específicas de la Inteligencia Artificial
+Tipo de enseñanza:
+Presencial
+Idioma:
+Castellano
+Total de horas dededicación del alumno:
+75
+Equipo Docente
+Correo Electrónico
+Marta Salas García
+marta.salas@ufv.es
+DESCRIPCIÓN DE LA ASIGNATURA
+La asignatura Proyecto Integrador de Inteligencia Artificial I está orientada al desarrollo de dos competenciasfundamentales para el ingeniero de Sistemas de Inteligencia Artificial: la capacidad de trabajo y aprendizajeautónomo y la capacidad de síntesis e integración de los conocimientos y habilidades que va adquiriendo en otrasasignaturas. Se centrará en la realización de proyectos del ámbito de la programación y el desarrollo de software,llevados a cabo en equipo, por lo que también se contribuye al desarrollo de esa importante competencia. Estaasignatura tiene por finalidad ofrecer al estudiante un espacio para realizar proyectos que integren conocimientos ycompetencias adquiridas en las asignaturas previamente cursadas, de forma que el saber no esté fragmentado.
+Página 1
+Esta asignatura corresponde al módulo Tecnologías Específicas de la Inteligencia Artificial y, dentro de éste, ala materia Principios de Inteligencia Artificial. Se imparte en el segundo semestre del segundo curso de losestudios de Grado en Ingeniería de Sistemas de Inteligencia Artificial, y requiere de una dedicación de 75 horas porparte del alumno.
+OBJETIVO
+Con esta asignatura el alumno adquirirá las competencias necesarias para resolver en equipo problemascomplejos que impliquen una investigación previa para buscar la solución más idónea, una resolución del mismo yuna presentación profesional de los resultados. Por tanto, no se trata sólo de resolver un problema, sino tambiénde hacer visible la solución a un auditorio crítico y con conocimientos en la materia que se está defendiendo.
+Los fines especficos de la asignatura son:
+Identificar problemas y contextos donde se puede aportar valor con una solución aplicando técnicas de IA einvestigar y profundizar en dichos problemas y contextos.
+Definir proyectos que permitan abordar la solución al problema identificado.
+Diseñar y construir una solución que responda a lo requerido
+Documentar y presentar los resultados del proyecto
+Hacer experiencia de trabajo en equipo en proyectos de ingeniería
+Reflexionar acerca de las implicaciones y el impacto en la sociedad de nuestro proyecto
+CONOCIMIENTOS PREVIOS
+Como conocimientos previos y complementarios son aquellos de todas las asignatuas previas de la carrera.
+CONTENIDOS
+Proyectos del ámbito de la programación y el desarrollo de software
+l
+Gestión de proyectos: diseño, planificación, implementación y dirección
+l
+ACTIVIDADES FORMATIVAS
+La metodología básica de trabajo en esta asignatura es la de aprendizaje por proyectos. Las sesiones presencialesse destinarán fundamentalmente a la supervisión del trabajo que van realizando los alumnos, así como lapresentación y defensa parcial y final de los resultados.
+El trabajo autónomo estará dedicado a la investigación y desarrollo del proyecto, lo que requerirá una parte detrabajo individual y un parte grupal, para dar respuesta como equipo al reto planteado. También se contemplantutorías individuales con el profesor, para un seguimiento más personalizado del trabajo y del aprendizaje.
+DISTRIBUCIÓN DE LOS TIEMPOS DE TRABAJO
+ACTIVIDAD PRESENCIAL
+TRABAJO AUTÓNOMO/ACTIVIDAD NOPRESENCIAL
+30   horas
+45   horas
+Página 2
+CLASES EXPOSITIVAS PARTICIPATIVAS.Sesiones donde el profesor de forma expositivapresenta un contenido concreto que puede estarapoyado en la utilización de recursos detecnológicos de presentación. Tras la exposiciónsuele haber un periodo de explicación de dudas odebate sobre lo expuesto que ayuda a la reflexiónsobre el conocimiento trasmitido por el profesor. 9h
+l
+ACTIVIDADES PARTICIPATIVAS GRUPALES.Incluyen trabajo en equipo, resolución de ejerciciosy problemas, presentaciones, seminarios, debates,foros y chats. Pueden desarrollarse en escenariospresenciales o virtuales. 8h
+l
+LABORATORIOS, TALLERES, PRÁCTICAS.Actividades donde predomina el aprender haciendo,orientadas a la adquisición de conocimientos yhabilidades de índole práctica y que normalmenterequieren un conocimiento teórico previo que seaplica durante la actividad. Pueden desarrollarsedentro del aula, en laboratorios o incluso fuera delcampus, como visitas, estancias, exposiciones, etc.Pueden ser realizadas de forma individual ogrupal. 11h
+l
+EVALUACIÓN. Actividad orientada a evaluar elaprendizaje del alumno. Conlleva un feedback demejora y posiblemente una calificación, siendo estaobligada en la evaluación final de la asignatura,donde el profesor da fe de los resultados deaprendizaje alcanzados por el estudiante. 2h
+l
+Trabajo en grupo autónomo. 22,50hEstudio ytrabajo individual autónomo 22,50h 45h
+l
+RESULTADOS DE APRENDIZAJE
+Describir las fases de un proyecto de ingeniería y las metodologías y regulaciones que haya que considerar.Utilizar métodos de resolución de problemas propios de la Inteligencia Artificial con autonomía o en equipo.
+RESULTADOS DE APRENDIZAJE ESPECIFICOS
+Está familiarizado con el uso de software que facilite la aplicación práctica de los fundamentos de la IA.
+Puede proponer sistemas capaces de resolver problemas para los que no se conoce solución.
+Página 3
+SISTEMA DE EVALUACIÓN DEL APRENDIZAJE
+La evaluación de los resultados de aprendizaje se realizará a través de:
+Calidad del proyecto realizado en equipo \(70%\), que se irá desarrollando y entregando de forma continua a lolargo del curso,
+l
+Implicación en el equipo y calidad del trabajo individual de cada alumno \(20%\) y
+l
+Participación en los talleres y tutorías de seguimiento \(10%\), siempre que el alumno haya asistido al 100% detalleres y tutorías \(salvo causa justificada\).
+l
+En concreto, del proyecto realizado \(70%\) en equipo se valorarán los siguientes aspectos:
+Calidad de la investigación previa, la identificación del problema a resolver y el valor añadido a aportar con lasolución propuesta
+l
+Calidad del plan de trabajo definido y su seguimiento por parte del equipo: plan de trabajo y actas dereuniones
+l
+Calidad de la documentación entrega en las distintas fases del proyecto: documentos de requisitos y dediseño de la solución
+l
+Calidad de la solución técnica: software funcionando, adecuación del modelo elegido al problema, discuisónsobre los resultados
+l
+Calidad de la presentación oral
+l
+Mejora continua del trabajo 
+l
+Las rúbricas y herramientas de evaluación utilizadas con cada uno de estos aspectos estarán disponibles para losalumnos en el Aula Virtual. Para aprobar la asignatura es necesario obtener un 5 sobre 10 como mínimo en lacalificación del trabajo en equipo y un 5 sobre 10 como mínimo en la implicación individual en el trabajo. Si una deestas partes queda calificada por debajo de 5, tendrá que recuperarse en convocatoria extraordinaria.
+RECUPERACIÓN EN CONVOCATORIA EXTRAORDINARIA
+IMPORTANTE: Solo es posible la recuperación de aquellas partes que no hayan alcanzado la nota mínimarequerida. No es posible para un alumno que no haya realizado el trabajo durante el curso, realizar un trabajodesde cero de cara a esta convocatoria. Un alumno que deje el proyecto durante el curso \(por abandono delequipo o por otra causa similar\) no podrá presentarse a la convocatoria extraordinaria apareciendo en las actascomo NO PRESENTADO. Esta asignatura evalúa el trabajo de un alumno durante el curso, en especial, suparticipación en el equipo asignado para la realización del proyecto definido. La participación en los talleres ytutorías no será objeto de recuperación en convocatoria extraordinaria. 
+NOTAS SOBRE EL FRAUDE
+Cualquier tipo de fraude o plagio por parte del alumno en una actividad evaluable será sancionado según serecoge en la Normativa de Convivencia de la UFV. A estos efectos, se considera "plagio" cualquier intento dedefraudar el sistema de evaluación, como copia en ejercicios, exámenes, prácticas, trabajos o cualquier otro tipode entrega, bien de otro compañero, bien de materiales o dispositivos no autorizados, con el fin de hacer creer alprofesor que son propios.
+El alumno dispone de 6 convocatorias para superar esta asignatura. La Normativa de Evaluación de la UFV recogetodo lo relativo a los procesos de evaluación y consumo de convocatorias.
+BIBLIOGRAFÍA Y OTROS RECURSOS
+Básica
+Profesor Material de la asignatura 2024
+Página 4

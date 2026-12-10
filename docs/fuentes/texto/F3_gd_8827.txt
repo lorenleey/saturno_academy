@@ -1,0 +1,126 @@
+Guía Docente
+DATOS DE IDENTIFICACIÓN
+Titulación:
+Grado en Ingeniería de Sistemas de Inteligencia Artificial
+Ámbito
+Ingeniería Informática y de Sistemas.
+Facultad/Escuela:
+Escuela Politécnica Superior
+Asignatura:
+Antropología y Responsabilidad Social
+Tipo:
+Obligatoria
+Créditos ECTS:
+6
+Curso:
+2
+Código:
+8827
+Periodo docente:
+Tercer-Cuarto semestre
+Materia:
+Desarrollo Personal y Formación Humanística
+Módulo:
+Formación Integral del Ingeniero de Inteligencia Artificial
+Tipo de enseñanza:
+Presencial
+Idioma:
+Castellano
+Total de horas dededicación del alumno:
+150
+Equipo Docente
+Correo Electrónico
+Higinio Marín CánovasFelipe Aniceto Roca Wick
+higinio.marin@ufv.esfelipe.roca@ufv.es
+DESCRIPCIÓN DE LA ASIGNATURA
+La Antropología fundamental es la rama de la filosofía que estudia al ser humano en cuanto humano, es decir,mediante una perspectiva que ofrezca un representación lo más completa y ordenada posible de aquello en queconsiste ser humano.   Para ello cuenta, en primer lugar, con una metodología y contenidos propios. En segundolugar, con la ayuda de los resultados de otras ramas de las ciencias del espíritu como la historia y etnología -antropología social y cultural- la ética y la metafísica y de las ciencias de la naturaleza como la física y la biología.Y por último, con una tradición de pensamiento que durante siglos -tanto en Oriente como en Occidente- han
+Página 1
+reflexionado sobre el el ser humano.   Mediante la síntesis, necesariamente articuladora y crítica, de estas tresfuentes de análisis, la Antropología fundamental ofrece al estudiante un conjunto de conocimientos sobre el serhumano utilísimos para su profesión y, en general, para su vida.  Durante la asignatura el alumno tendrá laoportunidad de reflexionar a raíz de la lectura de textos fundamentales de filósofos y antropólogos -Aristóteles,Agustín de Hipona, Kant o Nietzsche, son algunos de ellos- y de las clases magistrales del profesor, acerca decuáles son aquellos rasgos esenciales del ser humano.   A diferencia de las antropologías de corte cultural o social,la antropología filosófica o fundamental no se detiene en las particularidades de las culturas, épocas ycivilizaciones sino que busca aquello permanente en todas ellas. Aquellos elementos fundamentales que definen alser humano son: racionalidad, libertad, moralidad, mortalidad y trascendencia. Cada uno de ellos recibirá un tratoespecífico en esta asignatura.
+OBJETIVO
+Se pretende que al finalizar la asignatura el alumno sea capaz de formular e interiorizar la pregunta acerca de lanaturaleza, el propósito de la existencia humana y descubrir su sentido. Y presentarlo en un leguaje propio denuestro tiempo. Más concretamente, nos proponemos los siguientes objetivos: Abordar la cuestión del ser humanoanalizando sus facultades: intelectivas, volitivas y afectivas. Profundizando en la relación entre realidad y verdad yen la esencia del deseo de libertad del sujeto. Presentar y explicar las diferentes dimensiones y planos de lapersona: corporeidad, historicidad, intersubjetividad, religiosidad; así como la esencia del hombre: inteligencia ylibertad. Fomentar la consciencia de la centralidad e inviolabilidad de la dignidad de la persona, más allá decuestiones accidentales. Descubrir que la experiencia del sufrimiento y del amor es común a los seres humanos.Cómo desde mi vocación puedo dar respuesta a estas experiencias comunes.
+CONOCIMIENTOS PREVIOS
+Se requieren los conocimientos \(saber-que\) y habilidades \(saber-como\) que son propios de toda persona que hayacursado y superado el proceso formativo legalmente requerido para el acceso a la universidad. 
+Además, la reflexión acerca del interrogante sobre la propia existencia resulta fundamental para el universitario ypara el alumno que estudie Ingenieria de Sistemas de Inteligencia Artificial \(IA\), pues esta reflexión permitirá unmejor desarrollo del propio trabajo debido a que un ingeniero de IA se enfrenta en su quehacer diario a situaciones,dónde de una forma u otra, está presente el ser humano.
+La Antropología es una asignatura propedéutica que proporciona perspectivas que acompañan al alumno en suformación y en situaciones ante las cuales tiene que situarse o definirse y que, posteriormente, puede utilizar. Espor lo tanto una asignatura que se relaciona con todas las demás del grado y no sólo con las disciplinasprocedentes de las humanidades. No se precisan conocimientos previos en sentido estricto antes de cursarla, sibien parte de los contenidos de las asignaturas de primero pueden ayudar a ir estructurando el pensamiento críticode los alumnos. La asignaturas de cobnteniudo humanistico como Lógica y Pensamiento Crítico o HRC seránahora retomadas para tratar determinadas cuestiones: los procesos de vértigo y éxtasis a la hora de explicar laintersubjetividad de la persona son clave y anclaje necesario para comprender los procesos adictivos endeterminados sujetos; el tema de la verdad y cómo conoce el ser humano es fundamental para entender elconocimiento de las personas y sus diferencias con otros seres vivos.
+CONTENIDOS
+o Sentido y estructura de las diversas ciencias o saberes humanos.
+o Cuestiones básicas de epistemología, lógica y teoría de la argumentación.
+o Estructura esencial del ser humano.
+o Análisis de los presupuestos antropológicos, intelectuales y morales de la dignidad humana.
+o Panorámica de la desigualdad. Responsabilidad social corporativa.
+ACTIVIDADES FORMATIVAS
+Página 2
+ACTIVIDAD PRESENCIAL
+Elaboración de los apuntes de la asignatura que representan el contenido explicado en clase
+l
+Lectura y análisis de textos, casos, documentales, películas
+l
+Clases expositivas, debate y comentarios grupales, seminarios
+l
+Disertaciones y exposición de temas en grupo o individuales
+l
+Tutorías individuales y grupales
+l
+l
+TRABAJO AUTÓNOMO y EN GRUPO
+Investigación y estudio de los contenidos del programa Elaboración grupal del Dosier
+l
+Realización de las actividades propuestas
+l
+Relización de las mentorías y prácticas sociales
+l
+DISTRIBUCIÓN DE LOS TIEMPOS DE TRABAJO
+ACTIVIDAD PRESENCIAL
+TRABAJO AUTÓNOMO/ACTIVIDAD NOPRESENCIAL
+57   horas
+93   horas
+CLASES EXPOSITIVAS PARTICIPATIVAS 26h
+l
+ EVALUACIÓN 4h
+l
+ACTIVIDADES PARTICIPATIVAS GRUPALES 27h
+l
+TRABAJO PERSONAL INDIVIDUAL YESTUDIO AUTÓNOMO 48h
+l
+ACTIVIDADES FORMATIVASCOMPLEMENTARIAS 45h
+l
+RESULTADOS DE APRENDIZAJE
+Evaluar los desafíos éticos y el posible impacto negativo que un sistema de Inteligencia Artificial puede tener enrelación con la exclusión social o el mal uso de la información.Poner en práctica una actitud de apertura y diálogo ante la realidad y con otras personas, en búsqueda de lavedad y el sentido de aquello que le rodea.Describir los fundamentos éticos y antropológicos inherentes a la Inteligencia Artificial.Razonar acerca de las implicaciones éticas, económicas, sociales y medioambientales que aparecen en el diseñode soluciones de Inteligencia Artificial.
+RESULTADOS DE APRENDIZAJE ESPECIFICOS
+Conocer de forma profunda la naturaleza  y dignidad del ser humano a partir de la estructura metafísica de lapersona; finitud y libertad. Estudiar a la persona como realidad esnecialmente relacional, para cuyo conocimiento sehace imprescindible analizar la matriz social y la realidad natural en que se desenvuelve su existencia. 
+Página 3
+Ejercitar el debate constructivo, defendiendo las propias posiciones y respetando las ajenas. Utilizar técnicas deanálisis y de exposición, con riqueza de vocabulario y expresión, que permita  Realizar presentaciones, comunicarideas, debatir, argumentar y redactar informes. Desarrollar la capacidad de autoaprendizaje y gestión del tiempo.  Saber lo que es y significa trabajar en equipo, habiendo hecho experiencia real de ello.  Iniciar el desarrollo de lashabilidades y competencias de creatividad y liderazgo, y entender éste como servicio, sacando lo mejor de sí mismopara sacar lo mejor de los demás.  
+Describir los fundamentos éticos y antropológicos inherentes a la Inteligencia Artificial.
+Evaluar los desafíos éticos y el posible impacto negativo que un sistema de Inteligencia Artificial puede tener enrelación con la exclusión social o el mal uso de la información.
+Poner en práctica una actitud de apertura y diálogo ante la realidad y con otras personas, en búsqueda de la vedad yel sentido de aquello que le rodea.
+Razonar acerca de las implicaciones éticas, económicas, sociales y medioambientales que aparecen en el diseño desoluciones de Inteligencia Artificial.
+SISTEMA DE EVALUACIÓN DEL APRENDIZAJE
+I. CONVOCATORIA ORDINARIA
+I.A. SISTEMA DE EVALUACIÓN PRINCIPAL
+Es el sistema de evaluación principal, aplicable a todos los alumnos que se matriculan por primera vez en laasignatura, salvo que tengan dispensa académica. Consta de la integración, sumatorio, entre el sistema deevaluación continua y el sistema de evaluación final.
+I.A.1. SISTEMA DE EVALUACIÓN CONTINUA: 40% Participación activa y continuada en clase y en lasactividades propuestas: 10%Elaboración grupal del "Dosier" de la asignatura: 30%
+l
+El Dosier de la asignatura ha de contener los esquemas/apuntes de los contenidosdados en clase, así como las tareas asignadas durante el curso, las memoras de lasactividades propuestas y las actas de las reuniones en grupo, debates y tutorias con elprofesor. Para que sea corregido, el Dosier ha de estar completo, siendo motivo de nocalificación de este apartado los dosieres presentados incompletos o aquellos en losque exista contenido plagiado.
+I.A.2. SISTEMA DE EVALUACIÓN FINAL: Examen Final de la asignatura: 60%
+l
+Examen escrito que podrá incluir cuestiones sobre la totalidad de la materia, así como comentariosde texto sobre los textos vistos durante el curso. Para aprobar la asignatura es necesaria una notamínima en el examen final igual a 5. Si un alumno no alcanzará esta nota mínima, su calificación finalserá igual a la del examen, no entrando en ponderandose la nota media alcanzada en el sistema deevaluación continua.
+I.B. SISTEMA DE EVALUACIÓN ALTERNATIVO Es el sistema de evaluación para los alumnos que tienendispensa académica.
+I.B.1. SISTEMA DE EVALUACIÓN CONTINUA: Elaboración personal del "Dosier" de la asignatura: 40%
+El Dosier de la asignatura ha de contener las tareas asignadas durante el curso, las memoras de lasactividades propuestas y las actas de las tutorias con el profesor. Para que sea corregido, el Dosierha de estar completo, siendo motivo de no calificación de este apartado los dosieres presentadosincompletos o aquellos en los que exista contenido plagiado.
+I.B.2. SISTEMA DE EVALUACIÓN FINAL: Examen Final de la asignatura: 60%
+Examen escrito que podrá incluir cuestiones sobre la totalidad de la materia, así como comentariosde texto sobre los textos vistos durante el curso. Para aprobar la asignatura es necesaria una notamínima en el examen final igual a 5. Si un alumno no alcanzará esta nota mínima, su calificación finalserá igual a la del examen, no entrando en ponderándose la nota media alcanzada en el sistema deevaluación continua.
+II. CONVOCATORIA EXTRAORDINARIA:
+En caso de no superar la asignatura en la convocatoria ordinaria, el alumno deberá realizar un
+Página 4
+examen escrito que constará de una pregunta de desarrollo \(60%\) y un comentario de texto dealguno de los textos vistos durante el curso \(40%\).
+Para, superar el examen escrito de la convocatoria ordinaria será necesario alcanzar al menos 3puntos sobre la pregunta de desarrollo \(3 sobre los 6 posibles\).
+NOTA IMPORTANTE 1:Para aprobar la signatura es imprescindible haber realizado las prácticas sociales o elproyecto asignado por el departamento de Acción Social y obtener una calificación mínima de APTO \(las prácticasserán evaluadas por el Departamento de Acción Social que es quien las gestiona y organiza\) y haber asistido a lassesiones de acompañamiento grupal o individual correspondientes \(las mentorías\). No se puede aprobar laasignatura sin haber realizado todas las sesiones de acompañamiento. 
+NOTA IMPORTANTE 2: Todas las pruebas susceptibles de evaluación estarán supeditadas a lo establecido en lanormativa de evaluación de la Universidad Francisco de Vitoria. Las conductas de plagio, así como el uso demedios ilegítimos en las pruebas de evaluación, serán sancionados conforme a lo establecido en la Normativa deEvaluación y la Normativa de Convivencia de la universidad.
+BIBLIOGRAFÍA Y OTROS RECURSOS
+Básica
+Jacinto Choza y Pilar Choza. Ulises, un arquetipo de la existencia humana / 1ª ed. Barcelona :Ariel,1996.
+J. Vicente Arregui, J. Choza. Filosofía del hombre: una antropología de la intimidad / 5ª ed. Madrid :EdicionesRialp,2002.
+Higinio Marín. Mundus: una arqueología filosófica de la existencia /  Granada :Nuevo Inicio,2019.
+Homero ; edición y traducción de José Luis Calvo. Odisea / 7ª ed. Madrid :Cátedra,D.L. 1994.
+Leonardo Polo. Quién es el hombre: un espíritu en el mundo / 4ª ed. Madrid :Rialp,2001.
+Página 5

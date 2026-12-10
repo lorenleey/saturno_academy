@@ -1,0 +1,107 @@
+Guía Docente
+DATOS DE IDENTIFICACIÓN
+Titulación:
+Grado en Ingeniería de Sistemas de Inteligencia Artificial
+Ámbito
+Ingeniería Informática y de Sistemas.
+Facultad/Escuela:
+Escuela Politécnica Superior
+Asignatura:
+Estructura de Datos
+Tipo:
+Formación Básica
+Créditos ECTS:
+6
+Curso:
+1
+Código:
+8808
+Periodo docente:
+Segundo semestre
+Materia:
+Informática
+Módulo:
+Formación Básica
+Tipo de enseñanza:
+Presencial
+Idioma:
+Castellano
+Total de horas dededicación del alumno:
+150
+Equipo Docente
+Correo Electrónico
+Javier Sánchez Soriano
+javier.sanchez@ufv.es
+DESCRIPCIÓN DE LA ASIGNATURA
+Esta asignatura se centrará en el estudio de las principales estructuras de datos \(pilas, colas, listas, árboles ygrafos\) y sus algoritmos de manipulación.
+A partir de las estructuras estudiadas durante el curso, los estudiantes adquirirán las habilidades para diseñar ydesarrollar las estructuras de datos más apropiadas para resolver problemas y desarrollar software.
+También aprenderán a analizar los algoritmos desde el punto de vista de la complejidad temporal y espacial, paraser capaces de proponer los algoritmos más eficientes.
+Esta asignatura corresponde al módulo Formación Básica y, dentro de éste, a la materia Informática. Se imparte en
+Página 1
+el segundo semestre del primer curso de los estudios de Grado en Ingeniería de Sistemas de Inteligencia Artificial,y requiere de una dedicación de 150 horas por parte del alumno.
+OBJETIVO
+El objetivo de la asignatura es estudiar las distintas formas de almacenar y organizar datos de forma que puedanser usados eficientemente. Para medir la eficiencia se introducen las técnicas básicas de análisis de eficiencia dealgoritmos, y el estudio se organiza en base al concepto de tipo abstracto de datos de manera que sea posibleclasificar las distintas alternativas separando la interfaz de su implementación.
+CONOCIMIENTOS PREVIOS
+Como conocimientos previos y complementarios de la asignatura Estructuras de Datos se encuentran los de lasasignaturas Programación \(1º\) y Álgebra \(1º\).
+CONTENIDOS
+Estructuras de datos más comunes como son:
+Conjuntos
+l
+Pilas
+l
+Colas
+l
+Listas
+l
+Árboles \(Generales, Binarios, Binarios de búsqueda, AVL\)
+l
+Otro tipo de estructuras más avanzadas
+ACTIVIDADES FORMATIVAS
+La metodología seguida en esta asignatura está dirigida a conseguir un aprendizaje significativo por parte delalumno de los conceptos y técnicas fundamentales de la materia. Por ese motivo se combinan leccionesexpositivas con clases prácticas, sesiones de laboratorio y presentación de trabajos, de manera que se favorezcala participación del alumno y la interacción alumno-profesor y alumno-alumno como vía para fomentar elaprendizaje colaborativo y la capacidad de auto-aprendizaje, todo ello mediante estrategias de resolución deproblemas y metodologías de intervención.
+Las actividades no presenciales, que pueden ser tanto de tipo individual como colectivo, serán supervisadas por elprofesor en clases y tutorías, tanto individuales como de grupo, estando encaminadas a favorecer el aprendizajeautónomo y colaborativo.
+El trabajo presencial se completará con trabajo autónomo por parte del alumno, en algunos casos desarrollados engrupo, de manera que se fomente el aprendizaje cooperativo.
+Las actividades de carácter no presencial previstas incluyen el estudio individual, que permitirá trabajar en lafijación de los conceptos teóricos abordados en las clases expositivas correspondientes a todas las materias delmódulo y adquirir la destreza práctica que se persigue con las clases prácticas y los laboratorios, que aplicarán elaprendizaje por descubrimiento. Para el desarrollo de las competencias y habilidades en esta asignatura sonigualmente importantes los trabajos individuales y grupales.
+Todo el estudio y trabajo realizado por el alumno será supervisado y guiado por el profesor mediante tutorías,individuales o en grupo. Finalmente, con el fin de facilitar al alumno el acceso a los materiales y la planificación desu trabajo, así como la comunicación con el profesor y el resto de alumnos, se empleará el Aula Virtual, que es unaplataforma de aprendizaje que ofrece diferentes recursos electrónicos para complementar, de forma muy positiva,el aprendizaje del alumno.
+Página 2
+DISTRIBUCIÓN DE LOS TIEMPOS DE TRABAJO
+ACTIVIDAD PRESENCIAL
+TRABAJO AUTÓNOMO/ACTIVIDAD NOPRESENCIAL
+60   horas
+90   horas
+CLASES EXPOSITIVAS PARTICIPATIVAS.Sesiones donde el profesor de forma expositivapresenta un contenido concreto que puede estarapoyado en la utilización de recursos detecnológicos de presentación. Tras la exposiciónsuele haber un periodo de explicación de dudas odebate sobre lo expuesto que ayuda a la reflexiónsobre el conocimiento trasmitido por el profesor. 30h
+l
+ACTIVIDADES PARTICIPATIVAS GRUPALES.Incluyen trabajo en equipo, resolución de ejerciciosy problemas, presentaciones, seminarios, debates,foros y chats. Pueden desarrollarse en escenariospresenciales o virtuales. 6h
+l
+LABORATORIOS, TALLERES, PRÁCTICAS.Actividades donde predomina el aprender haciendo,orientadas a la adquisición de conocimientos yhabilidades de índole práctica y que normalmenterequieren un conocimiento teórico previo que seaplica durante la actividad. Pueden desarrollarsedentro del aula, en laboratorios o incluso fuera delcampus, como visitas, estancias, exposiciones, etc.Pueden ser realizadas de forma individual ogrupal. 20h
+l
+EVALUACIÓN. Actividad orientada a evaluar elaprendizaje del alumno. Conlleva un feedback demejora y posiblemente una calificación, siendo estaobligada en la evaluación final de la asignatura,donde el profesor da fe de los resultados deaprendizaje alcanzados por el estudiante. 4h
+l
+TRABAJO PERSONAL INDIVIDUAL YESTUDIO AUTÓNOMO. El alumno trabaja loscontenidos de la asignatura o materia. Sedestina a la adquisición por parte del alumno deconocimiento tanto teórico como práctico.Puede incluir lecturas, revisión dedocumentación, resolución de cuestionarios,ejercicios y problemas, realización de memorias,trabajos o proyectos, así como elaboración depresentaciones, realizados de forma autónomapor el alumno. Puede ser realizada enescenarios virtuales o presenciales. 90h
+l
+RESULTADOS DE APRENDIZAJE
+Reconocer las técnicas de programación y los fundamentos de algoritmia y complejidad computacionalnecesarios en el ámbito de la Inteligencia Artificial.Aplicar de forma metodológica técnicas matemáticas, estadísticas y de programación en la solución a problemasde Inteligencia Artificial.
+Página 3
+RESULTADOS DE APRENDIZAJE ESPECIFICOS
+Analizar e interpretar el problema a resolver y elabora algoritmos utilizando las estructuras adecuadas de control y dedatos.
+Analizar y seleccionar la iteración adecuada para cada caso.
+Implementar un pseudocódigo detallado, estructurado y conciso sobre un ejemplo dado.
+Detectar el uso de funciones recursivas en los casos que proceda.
+Conocer las estructuras en árbol y grafos para la representación de problemas y los algoritmos propios para labúsqueda y optimización.
+SISTEMA DE EVALUACIÓN DEL APRENDIZAJE
+El sistema de evaluación contempla cuatro tipos de pruebas:
+[1] Examen Escrito. Prueba individual para evaluar la capacidad del alumno en relación con losplanteamientos teórico-prácticos expuestos, y fruto de su posterior trabajo autónomo basado en el estudio ytrabajo individual. Pueden existir varias pruebas de este tipo a lo largo del curso. En su totalidad el ítem [1]representa un peso del 20% en la nota final.
+[2] Examen Práctico. Prueba individual para evaluar la capacidad del alumno para resolver problemas,casos y prácticas algorítmicas. Pueden existir varios exámenes de este tipo a lo largo del curso. En sutotalidad el ítem [2] representa un peso del 40% en la nota final.
+[3] Prácticas de laboratorio, ejercicios, trabajos y proyectos individuales y grupales. En su totalidad el ítem[3] representa un peso del 35% en la nota final.
+[4] Asistencia y Participación. Representa un peso del 5% en la nota final. Es requisito imprescindible haberasistido como mínimo al 80% de las sesiones. En caso contrario este concepto se calificará con 0 puntos.
+En las tres primeras pruebas \(1,2 y 3\) es necesario obtener un mínimo de 5 puntos sobre 10 para poder aprobar laasignatura. Aquellos alumnos que estén exentos de la obligación de asistir a clase, bien por segunda matrícula enla asignatura o sucesivas, bien por contar con autorización expresa de la Dirección del Grado, serán evaluados porel mismo tipo de pruebas. El 5% de la participación en clase podrán obtenerlo asistiendo al menos a tres tutoríascon el profesor responsable de la asignatura.
+Recuperación en convocatoria extraordinaria: Los alumnos que no hayan alcanzado la nota mínima en el examenescrito, el examen práctico y/o prácticas, habiendo suspendido por tanto en la convocatoria ordinaria, podrán optara una recuperación en la convocatoria extraordinaria. El alumno se presentará solo a las partes que tengaevaluadas por debajo de 5.
+La nota ponderada de la evaluación continua será un valor entre 0 y 10 y se calculará como sigue: 0.2 * [1] + 0.4 *[2] + 0.35 * [3] + 0.05 * [4]. El alumno dispone de 6 convocatorias para superar esta asignatura. La Normativa deEvaluación de la UFV recoge todo lo relativo a los procesos de evaluación y consumo de convocatorias.
+Cualquier tipo de fraude o plagio por parte del alumno en una actividad evaluable, será sancionado según serecoge en la Normativa de Convivencia de la UFV. A estos efectos, se considerará "plagio" cualquier intento dedefraudar el sistema de evaluación, como copia en ejercicios, exámenes, prácticas, trabajos o cualquier otro tipode entrega, bien de otro compañero, bien de materiales o dispositivos no autorizados, con el fin de hacer creer alprofesor que son propios.
+BIBLIOGRAFÍA Y OTROS RECURSOS
+Básica
+Página 4
+P. Javier Herrera, Mary Luz Mouronte-López, Javier Sánchez-Soriano Material de la asignatura 2024
+Complementaria
+Greg Perry, Dean Miller  C Programming Absolute Beginner's Guide
+Narasimha Karumanchi Data Structures and Algorithms Made Easy: Data Structures and Algorithmic Puzzles
+Página 5

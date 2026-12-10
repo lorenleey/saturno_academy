@@ -1,0 +1,121 @@
+Guía Docente
+DATOS DE IDENTIFICACIÓN
+Titulación:
+Grado en Ingeniería de Sistemas de Inteligencia Artificial
+Ámbito
+Ingeniería Informática y de Sistemas.
+Facultad/Escuela:
+Escuela Politécnica Superior
+Asignatura:
+Empresa y Transformación Digital
+Tipo:
+Obligatoria
+Créditos ECTS:
+3
+Curso:
+2
+Código:
+8847
+Periodo docente:
+Cuarto semestre
+Materia:
+Desarrollo Profesional
+Módulo:
+Formación Integral del Ingeniero de Inteligencia Artificial
+Tipo de enseñanza:
+Presencial
+Idioma:
+Castellano
+Total de horas dededicación del alumno:
+75
+Equipo Docente
+Correo Electrónico
+Javier Sánchez Soriano
+javier.sanchez@ufv.es
+DESCRIPCIÓN DE LA ASIGNATURA
+La actividad del ingeniero y su aporte a la sociedad se realiza dentro de una empresa. Es por ello necesarioconocer el funcionamiento de las organizaciones empresariales para poder desarrollar todo el potencial de lassoluciones de inteligencia artificial, las cuales deben integrarse dentro de las funciones y procesos de unaorganización y se deben definir para proporcionar rendimientos económicos y sociales. En esta asignatura sepresentan las estructuras habituales de una organización, sus funciones, procesos, roles y responsabilidades paradefinir una cadena de valor que aporte valor diferencial a la solución de inteligencia artificial. También se explicanconceptos de economía y modelos de negocio que ayudan a identificar soluciones digitales con objetivos derentabilidad a largo plazo y se expone el marco legal y regulatorio al cual estas soluciones deben ajustarse para
+Página 1
+garantizar un adecuado servicio a la sociedad y desplegar sistemas de inteligencia artificial confiables. Finalmentese desarrolla la visión de gobernanza de una organización como el conjunto de estructuras, procesos ymecanismos de relación que aseguran la aportación de valor de las soluciones tecnológicas en inteligenciaartificial.
+Esta asignatura corresponde al módulo Formación Integral del Ingeniero de Inteligencia Artificial y, dentro de éste,a la materia Desarrollo Profesional. Se imparte en el segundo semestre del segundo curso de los estudios deGrado en Ingeniería de Sistemas de Inteligencia Artificial, y requiere de una dedicación de 75 horas por parte delalumno.
+OBJETIVO
+El objetivo principal es conocer las bases de una organización empresarial para poder desarrollar en ellasoluciones digitales de inteligencia artificial con éxito. Para ello se establecen los siguientes objetivos secundarios:
+Los fines especficos de la asignatura son:
+Conocer las funciones y procesos habituales de una organización.
+Entender el concepto de cadena de valor.
+Asimilar los principales conceptos de economía que permiten definir soluciones de inteligencia artificial rentables.
+Identificar potenciales modelos de negocio digitales y su integración dentro de una organización.
+Definir modelos de organización y modelos operativos acordes a los modelos de negocio.
+Conocer las principales normas y leyes que afectan al desarrollo de negocios digitales y en particular aquellasrelacionadas directamente con la inteligencia artificial.
+Aplicar modelos de gobernanza para asegurar la entrega de valor.
+CONOCIMIENTOS PREVIOS
+Como conocimientos previos y complementarios de la asignatura Empresa y Transformación digital se encuentranlos de la asignatura Fundamentos de Inteligencia Artificial \(1º\)
+CONTENIDOS
+Funciones, procesos y cadena de valor de la empresa.
+l
+Fundamentos de economía y administración de empresas.
+l
+Economía y empresa: macroeconomía y microeconomía.
+l
+Evolución histórica y tendencias de los modelos de empresa digital.
+l
+Negocios digitales disruptivos.
+l
+Gobierno y regulación de la economía y la sociedad digitales.
+l
+Regulación sobre inteligencia artificial.
+l
+Gobernanza de las organizaciones, modelos y herramientas.
+l
+Página 2
+ACTIVIDADES FORMATIVAS
+ACTIVIDADES PRESENCIALES
+Lecciones expositivas, sesiones de casos prácticos y presentación de trabajos, con el objetivo de favorecer laparticipación del alumno y las interacciones alumno-profesor y alumno-alumno, como vía para fomentar elaprendizaje colaborativo y la capacidad de autoaprendizaje, todo ello mediante estrategias de resolución deproblemas y metodologías de intervención.  
+ACTIVIDADES NO PRESENCIALES
+Estudio individual para trabajar en la fijación de los conceptos abordados en las clases expositivas. Lectura defichas de conceptos preparadas previamente a las horas de clase por el profesor. Lectura de dosieres sobre loscasos previamente distribuidos. Elaboración de trabajos. 
+Todo el estudio y trabajo realizado por el alumno será supervisado y guiado por el profesor mediante tutoríasindividuales o en grupo. Con el fin de facilitar al alumno el acceso a los materiales y la planificación de su trabajo,así como la comunicación con el profesor y el resto de los alumnos, se empleará el Aula Virtual, que es unaplataforma de aprendizaje que ofrece diferentes recursos electrónicos para complementar el aprendizaje delalumno.
+DISTRIBUCIÓN DE LOS TIEMPOS DE TRABAJO
+ACTIVIDAD PRESENCIAL
+TRABAJO AUTÓNOMO/ACTIVIDAD NOPRESENCIAL
+30   horas
+45   horas
+CLASES EXPOSITIVAS PARTICIPATIVAS.Sesiones donde el profesor de forma expositivapresenta un contenido concreto que puede estarapoyado en la utilización de recursos detecnológicos de presentación. Tras la exposiciónsuele haber un periodo de explicación de dudas odebate sobre lo expuesto que ayuda a la reflexiónsobre el conocimiento trasmitido por el profesor. 17h
+l
+ACTIVIDADES PARTICIPATIVAS GRUPALES.Incluyen trabajo en equipo, resolución de ejerciciosy problemas, presentaciones, seminarios, debates,foros y chats. Pueden desarrollarse en escenariospresenciales o virtuales. 11h
+l
+EVALUACIÓN. Actividad orientada a evaluar elaprendizaje del alumno. Conlleva un feedback demejora y posiblemente una calificación, siendo estaobligada en la evaluación final de la asignatura,donde el profesor da fe de los resultados deaprendizaje alcanzados por el estudiante. 2h
+l
+TRABAJO PERSONAL INDIVIDUAL YESTUDIO AUTÓNOMO. El alumno trabaja loscontenidos de la asignatura o materia. Sedestina a la adquisición por parte del alumno deconocimiento tanto teórico como práctico.Puede incluir lecturas, revisión dedocumentación, resolución de cuestionarios,ejercicios y problemas, realización de memorias,trabajos o proyectos, así como elaboración depresentaciones, realizados de forma autónomapor el alumno. Puede ser realizada enescenarios virtuales o presenciales. 45h
+l
+RESULTADOS DE APRENDIZAJE
+Página 3
+Detectar la oportunidad para el emprendimiento y la innovación orientada al mercado aprovechando el uso de laInteligencia Artificial.Enunciar los modelos de negocio y emprendimiento en el marco de las empresas basadas en la InteligenciaArtificial.Elaborar un proyecto empresarial ligado a la aplicación de la inteligencia artificial.
+RESULTADOS DE APRENDIZAJE ESPECIFICOS
+Comprende y describe el entorno empresarial y su papel en la sociedad.
+Identifica y describe las áreas funcionales de una empresa y sus responsabilidades, así como el análisis y diseño delos procesos de negocio y los aspectos financieros básicos: costes e inversiones.
+Conoce y entiende las normas laborales y las relaciones entre la planificación, las estrategias industriales ycomerciales, la calidad y el beneficio.
+Concibe y analiza diferentes modelos de negocio basados en la explotación de los datos.
+Conoce los procesos de creación de empresa y comprende las particularidades de la gestión emprendedora digital.
+Identifica oportunidades para aplicaciones innovadoras de IA y orientadas a datos en entornos tecnológicos encontinua evolución.
+SISTEMA DE EVALUACIÓN DEL APRENDIZAJE
+El sistema de evaluación contempla 3 tipos de pruebas:
+[1] Examen escrito. Prueba individual para evaluar la capacidad del alumno en relación con losplanteamientos teórico-prácticos expuestos y fruto de su posterior trabajo autónomo basado en el estudio ytrabajo individual. Pueden existir varias pruebas de este tipo a lo largo del curso. En su totalidad el ítem [1]presenta un peso del 60% en la nota final.
+[2] Prácticas de laboratorio, ejercicios, trabajos y proyectos individuales y grupales. Representa un peso del35% en la nota final.
+[3] Asistencia y participación. Representa un peso del 5% en la nota final. Es requisito haber asistido comomínimo al 80% de las sesiones. En caso contrario este concepto se calificará con 0 puntos.
+En las dos primeras pruebas \([1] y [2]\) es necesario obtener un mínimo de 5 puntos sobre 10 para poder aprobar laasignatura. Aquellos alumnos que estén exentos de la obligación de asistir a clase, bien por segunda matrícula osucesivas, bien por contar con autorización expresa de la Dirección de Grado, serán evaluados por el mismo tipode pruebas. El 5% de la participación en clase podrán obtenerlo asistiendo al menos a 3 tutorías con el profesorresponsable de la asignatura.
+Recuperación en convocatoria extraordinaria: los alumnos que no hayan alcanzado la nota mínima en el examenescrito y/o prácticas de laboratorio, ejercicios, trabajos y proyectos individuales, habiendo suspendido por tanto laconvocatoria ordinaria, podrán optar a una recuperación en la convocatoria extraordinaria. El alumno se presentarásolo a las partes que tenga evaluadas por debajo de 5 puntos.
+La nota ponderada de la evaluación continua será un valor entre 0 y 10 y se calculará como sigue: 0,6 * [1] + 0,35 *[2] + 0,05 * [3].
+El alumno dispone de 6 convocatorias para superar esta asignatura. La Normativa de Evaluación de la UFV recogetodo lo relativo a los procesos de evaluación y consumo de convocatorias. Cualquier tipo de fraude o plagio porparte del alumno en una actividad evaluable será sancionado según se recoge en la Normativa de Convivencia dela UFV. A estos efectos se considera plagio cualquier intento de defraudar al sistema de evaluación, como copiaen ejercicios, exámenes, prácticas, trabajos o cualquier tipo otro tipo de entrega, bien de otro compañero, bien de
+Página 4
+materiales o dispositivos no autorizados, con el fin de hacer creer al profesor que son propios.
+BIBLIOGRAFÍA Y OTROS RECURSOS
+Básica
+Juan Ignacio Rouyet. Material de la asignatura. 2024
+Ismail, S.  Organizaciones Exponenciales. Bubok Publishing. 2016
+Complementaria
+Muñoz, C., Veuthey, E., Zornoza, J.  Introducción a la contabilidad costes. Civitas. 2008
+Ostelwalder, A., Pigneur, Y.  Generación de Modelos de Negocio Deusto. 2011
+Vicente Tamames, M. Plan de negocio o business Plan eficaz. Te ayudo a emprender. 2015
+Ries, E. El Método Lean Startup. Deusto. 2013
+Doerr, J.  Mide lo que importa. Conecta. 2017
+Harnish, V.  Scaling Up. Gazelles. 2017
+Página 5

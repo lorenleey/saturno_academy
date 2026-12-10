@@ -1,0 +1,114 @@
+Guía Docente
+DATOS DE IDENTIFICACIÓN
+Titulación:
+Grado en Ingeniería de Sistemas de Inteligencia Artificial
+Ámbito
+Ingeniería Informática y de Sistemas.
+Facultad/Escuela:
+Escuela Politécnica Superior
+Asignatura:
+Cálculo
+Tipo:
+Formación Básica
+Créditos ECTS:
+6
+Curso:
+1
+Código:
+8801
+Periodo docente:
+Primer semestre
+Materia:
+Matemáticas
+Módulo:
+Formación Básica
+Tipo de enseñanza:
+Presencial
+Idioma:
+Castellano
+Total de horas dededicación del alumno:
+150
+Equipo Docente
+Correo Electrónico
+Yolanda Cerezo López
+y.cerezo@ufv.es
+DESCRIPCIÓN DE LA ASIGNATURA
+La ciencia matemática proporciona los fundamentos necesarios para comprender y aplicar los conceptos y técnicasa la Ingeniería de Sistemas de Inteligencia Artificial. Las matemáticas constituyen uno de los principalesinstrumentos para elaborar y utilizar modelos cuantitativos útiles para la descripción, el análisis y la resolución desituaciones que requieran el análisis y modelización de problemas de Inteligencia Artificial. Los modelosfuncionales desde las ramas del cálculo diferencial e integral se desarrollarán en una variable, junto con elrazonamiento que permite explorar los modelos en varias variables para comprender y describir el cambio y lavariación aplicable en diversas disciplinas científicas.
+La asignatura de Cálculo propone a los alumnos el que descubran la belleza de las matemáticas y su utilidad como
+Página 1
+lenguaje para explicar el comportamiento en la ingeniería desvelando la realidad. Se enfoca en cómo lasmatemáticas interactúan con la actividad humana y cómo se convierten en una herramienta esencial para la tomade decisiones, buscando relaciones, lenguajes y métodos para ordenar y armonizar resultados, y descubrir nuevasformas de relación entre los objetos ya existentes. Para ello el alumno debe conocer el lenguaje matemático, debeser capaz de discernir qué información es relevante y pasarla a notación matemática, sistematizar, modelizar,analizar e interpretar los resultados, para posteriormente buscar las herramientas necesarias para poder simular larealidad e interpretarla. El quehacer matemático es simultáneamente descubrimiento y creación. La verdad enmatemáticas tiene tres caras:
+1\) la propia de las relaciones entre objetos \(necesidad\)
+2\) la de las expresiones del quehacer matemático, histórico y falible
+3\) la verdad lógica - validez o consistencia - exigida en las teorías maduras.
+OBJETIVO
+Los fines especficos de la asignatura son:
+El alumno aplicará el pensamiento efectivo en la resolución de problemas utilizando las técnicas estudiadas yherramientas de simulación.
+El alumno conocerá la relación entre la mente humana y la realidad, contemplando el cálculo matemático desde suscualidades intrínsecas: el razonamiento lógico, la abstracción y la utilidad.
+El alumno descubrirá el rigor como una característica inherente al método matemático.
+El alumno se habituará a la modelización matemática de problemas de naturaleza ingenieril.
+El alumno comprenderá los límites de las herramientas en su aplicación
+CONOCIMIENTOS PREVIOS
+Nivel de las asignaturas de Matemáticas de Bachillerato correspondientes a la modalidad de Ciencias yTecnología.
+CONTENIDOS
+o Bloque I: Análisis de contexto
+Introducción a la asignatura. Áreas de aplicación de las Matemáticas. Formulación de modelos elementales eninteligencia artificial.
+o Bloque II: Análisis de comportamiento
+Marco teórico: revisión de los conceptos de función, derivada y representación de funciones de una variable.Derivabilidad y estudio de funciones de varias variables. Derivadas sucesivas. Optimización de funciones.Aproximación de funciones. Aplicabilidad en la resolución e interpretación de comportamiento de modelosfuncionales. Apertura al razonamiento en funciones en varias variables.
+o Bloque III: Análisis profundo
+Marco teórico:revisión de los conceptos de integración, áreas,.. Integral de Riemann. Integrales Impropias. Análisisde resultados obtenidos a partir de la integración en la resolución de problemas de IA y su interpretación encontextos específicos. Apertura al razonamiento en funciones en varias variables.
+ACTIVIDADES FORMATIVAS
+Página 2
+Clases presenciales con exposicion de contenidos y actividades por parte del profesor con participacion de losalumnos. Se aplican metodologías activas con exposicion activa y participativa por parte de los alumnos.
+Las prácticas se integran en el trabajo del marco teórico mediante actividades de resolucion de forma individual oen grupo, de ejercicios de aplicacion de los conocimientos fundamentales. 
+Los laboratorios se desarrollan mediante las actividades: resolución de ejercicios, trabajos en grupo, talleres yaprendizaje basado en problemas. Se desarrollaran mediante actividades de analisis y discusion de situacionesplanteadas en el aula, aplicando los conocimientos adquiridos y enfocandolos a la toma de decisiones. Sepromueve el trabajo en equipo y por pares con aprendizaje cooperativo.
+Ademas, el alumno contara con un espacio virtual con la plataforma Canvas \(en el Campus e-Learning\),donde podra trabajar tanto de forma individual, como de forma colaborativa con otros compañeros, mantenertutorias en sesiones presenciales o en videoconferencia en remoto. Los foros serán espacios de trabajo yrelación.  
+Tutorias:
+-Individuales: con el objetivo de revisar y debatir los temas presentados en clase y aclarar dudas o dar seguimientoal trabajo del alumno.
+-Grupales: para el seguimiento del aprendizaje colaborativo del alumno se desarrollaran sesiones sincronas.Las citas seran fijadas por el profesor y comunicadas al grupo de alumnos.
+Las pruebas de evaluacion de demostracion de los objetivos marcados mediante los resultados de aprendizaje, serealizaran con pruebas objetivas de evaluacion \(examenes\) en las que el alumno demostrara su capacidad deaprendizaje autonomo.
+DISTRIBUCIÓN DE LOS TIEMPOS DE TRABAJO
+ACTIVIDAD PRESENCIAL
+TRABAJO AUTÓNOMO/ACTIVIDAD NOPRESENCIAL
+60   horas
+90   horas
+Clases expositivas 30h
+l
+Actividades participativas \(individual y grupal\) 16h
+l
+Laboratorios, Talleres y Prácticas 10h
+l
+Evaluación 4h
+l
+Trabajo en grupo 10h
+Estudio teórico y práctico 70h
+Trabajo Virtual en red 10h
+RESULTADOS DE APRENDIZAJE
+Describir los conceptos estadísticos y matemáticos aplicables a la modelización y resolución de problemas deInteligencia Artificial.Aplicar de forma metodológica técnicas matemáticas, estadísticas y de programación en la solución a problemasde Inteligencia Artificial.
+RESULTADOS DE APRENDIZAJE ESPECIFICOS
+Distinguir en las funciones: su comportamiento, tipología, dominio, propiedades y análisis para funciones de una ovarias variables.
+Página 3
+Conocerá el concepto y determinará el límite y continuidad de una función y su relación con la derivabilidad.
+Calcular el Dominio, el Recorrido y las simetrías de una función expresada tanto de forma implícita como explicita.
+Trabajar con funciones expresadas como valor absoluto.
+Representar gráficamente una función haciendo un estudio de la misma, utilizando los conceptos de derivada ylímite.
+Sustituir funciones complejas por polinomios para realizar aproximaciones, conociendo el error producido.
+Utilizar los conceptos básicos de optimización para determinar extremos relativos con y sin restricciones.
+Aplicar los conceptos del cálculo diferencial para modelización y resolución de problemas de razón de cambio en elcontexto de la Inteligencia Artificial.
+SISTEMA DE EVALUACIÓN DEL APRENDIZAJE
+Convocatoria Ordinaria:
+Se evaluará considerando los siguientes parámetros y ponderación en la calificación final:
+- Exámenes escritos de carácter teórico-práctico 65%
+- Presentación y defensa de trabajos grupales e individuales 30% \(trabajo del papel de las matemáticas en larealidad, prácticas por bloque temático, aprendizajes por sesión y resultados del trabajo autónomo y propuesta deaplicación de IA como tema integrador\)
+- Participación activa y pertinente en las clases expositivas: 5% \(solo será evaluada cuando la asistencia registradadel alumno sea de al menos el 80%\)
+Convocatoria Extraordinaria:
+Se realizará una única prueba teórico-práctica correspondiente al 65 % de la calificación final. Para superar conéxito la asignatura, se debe obtener al menos una nota de 5 sobre 10 en esta parte.
+Las prácticas y trabajos \(30%\) podrán recuperarse, presentando  a través del aula virtual los trabajos y ejerciciosindique el profesor, siempre antes de la fecha de examen de la convocatoria extraordinaria. Esta parte no tendráque repetirse si ha sido aprobada en la ordinaria.
+Cuestiones generales:
+La parte correspondiente a la participación en clase \(5%\) no se recuperará, salvo dispensa expresa de la Direccióndel Grado, en cuyo caso, podrá recuperarse asistiendo a un número variable de tutorías con el profesor/losprofesores responsable/s de la asignatura. Estos alumnos podrán seguir el sistema de evaluación continua, conseguimiento de la actividad, prácticas y trabajos en el aula virtual.
+En cualquiera de los casos anteriores para poder ponderar los elementos detallados en la evaluación tantoordinaria como extraordinaria el alumno debe tener una calificación de al menos 5 en los exámenes escritos.
+Cualquier tipo de fraude o plagio por parte del alumno en una actividad evaluable, será sancionado según serecoge en la Normativa de Convivencia de la UFV. A estos efectos, se considerará "plagio" cualquier intento dedefraudar el sistema de evaluación, como copia en ejercicios, exámenes, prácticas, trabajos o cualquier otro tipode entrega, bien de otro compañero, bien de materiales o dispositivos no autorizados, con el fin de hacer creer alprofesor que son propios.
+BIBLIOGRAFÍA Y OTROS RECURSOS
+Básica
+Ron Larson, Bruce H. Edwards ; revisión técnica Marlene Aguilar Abalo ... [et al.]. Cálculo 1 de una variable / 9ªed. México :McGraw-Hill,2010.
+Michael Spivak. Cálculo infinitesimal / 2ª ed. Barcelona :Reverté,D.L. 1994.
+Página 4
