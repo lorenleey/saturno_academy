@@ -94,8 +94,14 @@ def test_runner_es_idempotente(conn, tmp_path):
     assert total == 1
 
 
-def test_runner_sobre_migrations_dir_real_vacia():
-    """El directorio real `backend/app/db/migrations/` existe y esta vacio."""
+def test_runner_sobre_migrations_dir_real_no_falla():
+    """Aplicar las migraciones reales de `backend/app/db/migrations/` no falla.
+
+    Desde la tarea 1.5 el directorio ya no esta vacio (incluye
+    `001_usuarios_asignaciones.sql`), por lo que esta prueba verifica que
+    el runner las aplica todas sin error, en lugar de asumir una lista
+    vacia.
+    """
     migrations_dir = (
         Path(__file__).resolve().parent.parent / "app" / "db" / "migrations"
     )
@@ -105,4 +111,5 @@ def test_runner_sobre_migrations_dir_real_vacia():
     finally:
         conn.close()
 
-    assert resultados == []
+    assert all(resultado.applied for resultado in resultados)
+    assert "001_usuarios_asignaciones" in {r.version for r in resultados}
