@@ -254,7 +254,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: la prueba Hypothesis (100 iteraciones) pasa en verde.
     - [MUST]
 
-  - [ ] 3.7 Repositorios base
+  - [x] 3.7 Repositorios base
     - Implementar `backend/app/repositories/base.py` con helpers de acceso SQL parametrizado (sin concatenación de strings) reutilizables por los servicios.
     - Requisitos: infraestructura (soporta RN-23)
     - Dependencias: 1.13
