@@ -226,7 +226,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: `POST /auth/demo-login` con el `user_id` de Lucía devuelve `200` y un token válido; con `DEMO_MODE=false` devuelve `404` o `403`.
     - [MUST]
 
-  - [ ] 3.3 Dependencias de autorización por rol y asignación
+  - [x] 3.3 Dependencias de autorización por rol y asignación
     - Implementar `require_student_self` y `require_mentor_for(student_id)` que consultan `asignacion` (activa) en cada petición, sin caché.
     - Requisitos: REQ-01 (AC1-AC5), REQ-20 (AC1, AC2, AC5), REQ-23 (AC4), RN-01, RN-02
     - Dependencias: 3.2
@@ -240,7 +240,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: una petición con JSON inválido devuelve `422` con ese formato exacto.
     - [MUST]
 
-  - [ ] 3.5 Respuesta 404 uniforme mentor/inexistente
+  - [x] 3.5 Respuesta 404 uniforme mentor/inexistente
     - Implementar que `require_mentor_for` devuelva una respuesta (código, cuerpo y cabeceras) idéntica tanto si el estudiante no existe como si no hay asignación activa, y registre el intento en `acceso_mentor_log` con `resultado='denegado'`.
     - Requisitos: REQ-20 (AC3), REQ-23 (AC2, AC3)
     - Dependencias: 3.3, 3.4
