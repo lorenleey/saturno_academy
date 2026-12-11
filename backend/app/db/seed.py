@@ -54,6 +54,14 @@ Encadena, en este orden exacto:
      `seed_taxonomia_prototipo` (necesita las competencias y reglas de la
      taxonomia del prototipo ya insertadas). No participa en la
      verificacion final del catalogo (paso 3).
+   - `seed_escenario_d_irene` (2.12): necesidades funcionales de Irene
+     (Estudiante G, Escenario D): exactamente `recordatorios_frecuentes` y
+     `objetivos_pequenos` (catalogo cerrado, sin texto libre ni
+     diagnostico) y `visibilidad_categoria` 'necesidades_funcionales' con
+     `visible_mentor=0` explicito. Sin historial (REQ-13 AC6). Se carga
+     DESPUES de `seed_usuarios_sinteticos` (necesita
+     `ids_por_clave["estudiante_g"]`). No participa en la verificacion
+     final del catalogo (paso 3).
 3. Antes de hacer commit, ejecuta la verificacion final de
    `tools.verificar_catalogo.ejecutar_verificacion` (construida en la
    tarea 2.1) contra `seeds/catalogo_real/` y `docs/fuentes/texto/`.
@@ -150,6 +158,10 @@ from app.db.seed_escenario_cg import (  # noqa: E402
     ResumenSeedEscenarioCG,
     seed_escenario_cg,
 )
+from app.db.seed_escenario_d_irene import (  # noqa: E402
+    ResumenSeedEscenarioDIrene,
+    seed_escenario_d_irene,
+)
 from app.db.seed_escenario_f_elena import (  # noqa: E402
     ResumenSeedEscenarioFElena,
     seed_escenario_f_elena,
@@ -211,6 +223,7 @@ class ResumenSeed:
     escenario_f_elena: ResumenSeedEscenarioFElena
     escenario_b_sofia: ResumenSeedEscenarioBSofia
     escenario_cg: ResumenSeedEscenarioCG
+    escenario_d_irene: ResumenSeedEscenarioDIrene
     advertencias_esperadas: tuple[DiscrepanciaClasificada, ...]
 
 
@@ -379,6 +392,10 @@ def ejecutar_seed(
             estudiante_d_id=resumen_usuarios_sinteticos.ids_por_clave["estudiante_d"],
             estudiante_f_id=resumen_usuarios_sinteticos.ids_por_clave["estudiante_f"],
         )
+        resumen_escenario_d_irene = seed_escenario_d_irene(
+            conn,
+            estudiante_g_id=resumen_usuarios_sinteticos.ids_por_clave["estudiante_g"],
+        )
 
         # 3. Verificacion final (lee ficheros, no la conexion SQLite).
         informe = ejecutar_verificacion(docs_dir=docs_texto_dir, seeds_dir=seeds_catalogo_real_dir)
@@ -412,6 +429,7 @@ def ejecutar_seed(
         escenario_f_elena=resumen_escenario_f_elena,
         escenario_b_sofia=resumen_escenario_b_sofia,
         escenario_cg=resumen_escenario_cg,
+        escenario_d_irene=resumen_escenario_d_irene,
         advertencias_esperadas=advertencias_esperadas,
     )
 
@@ -471,6 +489,11 @@ def _formatear_resumen(resumen: ResumenSeed) -> str:
         f"(competencia_estudiante_id={resumen.escenario_cg.daniel_competencia_estudiante_id}); "
         f"Pablo {resumen.escenario_cg.pablo_grado_confianza} "
         f"(competencia_estudiante_id={resumen.escenario_cg.pablo_competencia_estudiante_id})"
+    )
+    lineas.append(
+        "- seed_escenario_d_irene: "
+        f"Irene necesidades={','.join(resumen.escenario_d_irene.codigos_necesidades)} "
+        f"visible_mentor={resumen.escenario_d_irene.visible_mentor}"
     )
     lineas.append(
         f"- advertencias esperadas (gap conocido del extractor, ver "
