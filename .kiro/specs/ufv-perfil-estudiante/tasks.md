@@ -219,7 +219,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: `GET /health` devuelve `200` con `{"sqlite": "ok"}`.
     - [MUST]
 
-  - [ ] 3.2 Autenticación demo
+  - [x] 3.2 Autenticación demo
     - Implementar `POST /api/v1/auth/demo-login` (recibe `user_id`, devuelve JWT HS256 con `sub`, `rol`, `exp` corto), `GET /api/v1/auth/personas` (lista de personas demo) y dependencia `CurrentUser`. Habilitado solo si `DEMO_MODE=true`.
     - Requisitos: REQ-01 (AC4), RN-01
     - Dependencias: 3.1, 2.14

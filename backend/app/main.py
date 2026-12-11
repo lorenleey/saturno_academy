@@ -8,12 +8,13 @@ El modo demo (login sin contrasena) requiere ``DEMO_MODE=true``.
 
 import sqlite3
 
-from fastapi import APIRouter, Depends, FastAPI
+from fastapi import Depends, FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from app.api.deps import get_db
-from app.core.config import API_PREFIX, cors_origins
+from app.api.v1.router import api_v1_router
+from app.core.config import cors_origins
 from app.core.errors import registrar_manejadores
 
 app = FastAPI(title="Saturno Academy UFV - Sistema 01")
@@ -46,6 +47,5 @@ def health(db: sqlite3.Connection = Depends(get_db)):
 # `/health` (sondeo de infraestructura) y `/api/v1/health` (mismo prefijo que
 # el resto de la API) comparten la misma funcion.
 app.add_api_route("/health", health, methods=["GET"], tags=["infraestructura"])
-api_router = APIRouter(prefix=API_PREFIX)
-api_router.add_api_route("/health", health, methods=["GET"], tags=["infraestructura"])
-app.include_router(api_router)
+api_v1_router.add_api_route("/health", health, methods=["GET"], tags=["infraestructura"])
+app.include_router(api_v1_router)
