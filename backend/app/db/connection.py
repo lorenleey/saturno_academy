@@ -34,12 +34,18 @@ def get_db_path() -> Path:
     return Path(env_path) if env_path else DEFAULT_DB_PATH
 
 
-def get_connection(db_path: str | Path | None = None) -> sqlite3.Connection:
+def get_connection(
+    db_path: str | Path | None = None, *, check_same_thread: bool = True
+) -> sqlite3.Connection:
     """Abre una conexion SQLite con los PRAGMAs requeridos ya aplicados.
 
     Args:
         db_path: ruta al fichero de base de datos. Si es ``None``, se usa
             :func:`get_db_path`. Se admite ``":memory:"`` para pruebas.
+        check_same_thread: la API FastAPI abre la conexion en un hilo del
+            pool y la usa en otro (dependencias y endpoints sincronos), por
+            lo que la capa web la abre con ``False``. Una conexion nunca se
+            comparte entre peticiones concurrentes.
 
     Returns:
         Una conexion sqlite3 lista para usar, con ``row_factory`` en
@@ -54,7 +60,7 @@ def get_connection(db_path: str | Path | None = None) -> sqlite3.Connection:
     if resolved_path != ":memory:":
         Path(resolved_path).parent.mkdir(parents=True, exist_ok=True)
 
-    conn = sqlite3.connect(resolved_path)
+    conn = sqlite3.connect(resolved_path, check_same_thread=check_same_thread)
     conn.row_factory = sqlite3.Row
 
     conn.execute("PRAGMA foreign_keys = ON")

@@ -1,0 +1,62 @@
+"""Fixtures compartidas de las pruebas de la API (Bloque 3).
+
+- ``seeded_db_path`` (sesion): ejecuta UNA vez el seed completo sobre una base
+  temporal. Las pruebas de solo lectura la usan directamente.
+- ``db_path`` (funcion): copia de la base sembrada para pruebas que modifican
+  datos.
+- ``client``: ``TestClient`` apuntando a ``db_path`` con ``DEMO_MODE=true``.
+"""
+
+from __future__ import annotations
+
+import shutil
+import sqlite3
+import sys
+from pathlib import Path
+
+import pytest
+
+BACKEND_DIR = Path(__file__).resolve().parents[1]
+REPO_ROOT = BACKEND_DIR.parent
+for ruta in (BACKEND_DIR, REPO_ROOT):
+    if str(ruta) not in sys.path:
+        sys.path.insert(0, str(ruta))
+
+from app.db.seed import ejecutar_seed  # noqa: E402
+
+
+@pytest.fixture(scope="session")
+def seeded_db_path(tmp_path_factory) -> Path:
+    ruta = tmp_path_factory.mktemp("api_seed") / "saturno_base.db"
+    ejecutar_seed(ruta)
+    return ruta
+
+
+@pytest.fixture()
+def db_path(seeded_db_path, tmp_path) -> Path:
+    destino = tmp_path / "saturno.db"
+    shutil.copyfile(seeded_db_path, destino)
+    return destino
+
+
+@pytest.fixture()
+def client(db_path, monkeypatch):
+    from fastapi.testclient import TestClient
+
+    from app.main import app
+
+    monkeypatch.setenv("SATURNO_DB_PATH", str(db_path))
+    monkeypatch.setenv("DEMO_MODE", "true")
+    with TestClient(app) as c:
+        yield c
+
+
+def id_usuario(db_path: Path | str, nombre: str) -> int:
+    """Id de un usuario sintetico por su nombre ficticio."""
+    conn = sqlite3.connect(str(db_path))
+    try:
+        fila = conn.execute("SELECT id FROM usuario WHERE nombre_demo = ?", (nombre,)).fetchone()
+    finally:
+        conn.close()
+    assert fila is not None, f"No existe el usuario sintetico {nombre!r}"
+    return fila[0]

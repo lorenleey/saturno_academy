@@ -212,7 +212,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
 
 - [ ] 3. Backend FastAPI: capas, autenticación, autorización y errores
 
-  - [ ] 3.1 App FastAPI base y /health
+  - [x] 3.1 App FastAPI base y /health
     - Crear `backend/app/main.py` con prefijo `/api/v1`, CORS para el frontend local y endpoint `/health` (estado de SQLite).
     - Requisitos: infraestructura
     - Dependencias: 1.13
