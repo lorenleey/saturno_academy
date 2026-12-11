@@ -41,6 +41,19 @@ Encadena, en este orden exacto:
      (necesita las competencias de la taxonomia del prototipo ya
      insertadas). No participa en la verificacion final del catalogo
      (paso 3).
+   - `seed_escenario_cg` (2.11): perfiles de Daniel (Estudiante D,
+     Escenario C) y Pablo (Estudiante F, Escenario G): siembra el ESTADO
+     resultante de una inferencia pendiente/bajo (como si el motor de
+     inferencia del Bloque 4 ya hubiera actuado): una experiencia que
+     sustenta, via `R-PROY-01`, una `competencia_estudiante` inferida
+     "Gestión_de_proyectos" para Daniel, y una experiencia declarada
+     "Proyecto web personal" que sustenta, via `R-WEB-01`, una
+     "Desarrollo_Web" inferida para Pablo. Se carga DESPUES de
+     `seed_usuarios_sinteticos` (necesita
+     `ids_por_clave["estudiante_d"]`/`["estudiante_f"]`) y de
+     `seed_taxonomia_prototipo` (necesita las competencias y reglas de la
+     taxonomia del prototipo ya insertadas). No participa en la
+     verificacion final del catalogo (paso 3).
 3. Antes de hacer commit, ejecuta la verificacion final de
    `tools.verificar_catalogo.ejecutar_verificacion` (construida en la
    tarea 2.1) contra `seeds/catalogo_real/` y `docs/fuentes/texto/`.
@@ -133,6 +146,10 @@ from app.db.seed_escenario_b_sofia import (  # noqa: E402
     ResumenSeedEscenarioBSofia,
     seed_escenario_b_sofia,
 )
+from app.db.seed_escenario_cg import (  # noqa: E402
+    ResumenSeedEscenarioCG,
+    seed_escenario_cg,
+)
 from app.db.seed_escenario_f_elena import (  # noqa: E402
     ResumenSeedEscenarioFElena,
     seed_escenario_f_elena,
@@ -193,6 +210,7 @@ class ResumenSeed:
     escenario_a: ResumenSeedEscenarioA
     escenario_f_elena: ResumenSeedEscenarioFElena
     escenario_b_sofia: ResumenSeedEscenarioBSofia
+    escenario_cg: ResumenSeedEscenarioCG
     advertencias_esperadas: tuple[DiscrepanciaClasificada, ...]
 
 
@@ -356,6 +374,11 @@ def ejecutar_seed(
             conn,
             estudiante_c_id=resumen_usuarios_sinteticos.ids_por_clave["estudiante_c"],
         )
+        resumen_escenario_cg = seed_escenario_cg(
+            conn,
+            estudiante_d_id=resumen_usuarios_sinteticos.ids_por_clave["estudiante_d"],
+            estudiante_f_id=resumen_usuarios_sinteticos.ids_por_clave["estudiante_f"],
+        )
 
         # 3. Verificacion final (lee ficheros, no la conexion SQLite).
         informe = ejecutar_verificacion(docs_dir=docs_texto_dir, seeds_dir=seeds_catalogo_real_dir)
@@ -388,6 +411,7 @@ def ejecutar_seed(
         escenario_a=resumen_escenario_a,
         escenario_f_elena=resumen_escenario_f_elena,
         escenario_b_sofia=resumen_escenario_b_sofia,
+        escenario_cg=resumen_escenario_cg,
         advertencias_esperadas=advertencias_esperadas,
     )
 
@@ -440,6 +464,13 @@ def _formatear_resumen(resumen: ResumenSeed) -> str:
         f"disponibilidad_actual={resumen.escenario_b_sofia.horas_semanales_actual}h "
         f"experiencias={resumen.escenario_b_sofia.total_experiencias} "
         f"competencias_acreditadas={resumen.escenario_b_sofia.total_competencias_acreditadas}"
+    )
+    lineas.append(
+        "- seed_escenario_cg: "
+        f"Daniel {resumen.escenario_cg.daniel_grado_confianza} "
+        f"(competencia_estudiante_id={resumen.escenario_cg.daniel_competencia_estudiante_id}); "
+        f"Pablo {resumen.escenario_cg.pablo_grado_confianza} "
+        f"(competencia_estudiante_id={resumen.escenario_cg.pablo_competencia_estudiante_id})"
     )
     lineas.append(
         f"- advertencias esperadas (gap conocido del extractor, ver "
