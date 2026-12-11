@@ -14,8 +14,10 @@ from fastapi.responses import JSONResponse
 
 from app.api.deps import get_db
 from app.core.config import API_PREFIX, cors_origins
+from app.core.errors import registrar_manejadores
 
 app = FastAPI(title="Saturno Academy UFV - Sistema 01")
+registrar_manejadores(app)
 
 app.add_middleware(
     CORSMiddleware,

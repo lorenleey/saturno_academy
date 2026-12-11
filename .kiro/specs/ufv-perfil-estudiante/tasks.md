@@ -233,7 +233,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: desactivar una asignación en la BD y repetir la misma petición de Mentor 1 sobre ese estudiante cambia la respuesta de `200` a la respuesta de denegación en la siguiente llamada.
     - [MUST]
 
-  - [ ] 3.4 Formato de error uniforme
+  - [x] 3.4 Formato de error uniforme
     - Implementar manejador de excepciones global que devuelve `{"error": {"code", "message", "details"}}` para 400/401/403/404/409/422/500.
     - Requisitos: infraestructura (soporta REQ-20, REQ-23)
     - Dependencias: 3.1
