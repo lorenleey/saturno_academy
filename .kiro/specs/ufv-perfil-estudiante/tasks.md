@@ -22,99 +22,99 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
 
 ## Tasks
 
-- [ ] 1. Entorno, estructura del repositorio y base de datos SQLite
+- [x] 1. Entorno, estructura del repositorio y base de datos SQLite
 
-  - [ ] 1.1 Crear estructura del repositorio
+  - [x] 1.1 Crear estructura del repositorio
     - Crear `backend/app/{api/v1,core,auth,privacy,services,inference,repositories,db}`, `backend/tests/`, `frontend/src/{pages,components,api,styles}`, `frontend/tests/`, `frontend/e2e/`, `seeds/{catalogo_real,sintetico,prototipo}/`, `tools/`, `docs/`, según la estructura descrita en design.md.
     - Requisitos: infraestructura (sin REQ directo)
     - Dependencias: ninguna
     - Criterio de finalización: las carpetas existen; `backend/` y `frontend/` tienen un README breve cada una.
     - [MUST]
 
-  - [ ] 1.2 Configurar entorno backend Python
+  - [x] 1.2 Configurar entorno backend Python
     - Crear entorno virtual, `requirements.txt` (fastapi, uvicorn, pydantic, pyjwt, pytest, hypothesis, pyyaml) y `backend/app/main.py` mínimo que arranca con `uvicorn`.
     - Requisitos: infraestructura
     - Dependencias: 1.1
     - Criterio de finalización: `uvicorn app.main:app` arranca sin error y responde en `/`.
     - [MUST]
 
-  - [ ] 1.3 Configurar entorno frontend
+  - [x] 1.3 Configurar entorno frontend
     - Inicializar proyecto con Vite + React (JavaScript) y Tailwind CSS en `frontend/`.
     - Requisitos: infraestructura
     - Dependencias: 1.1
     - Criterio de finalización: `npm install` y `npm run build` terminan sin error (no ejecutar `npm run dev` de forma automática; se indica al usuario que lo use manualmente).
     - [MUST]
 
-  - [ ] 1.4 Gestor de conexión SQLite, PRAGMAs y runner de migraciones
+  - [x] 1.4 Gestor de conexión SQLite, PRAGMAs y runner de migraciones
     - Implementar `backend/app/db/connection.py` (apertura de conexión, `PRAGMA foreign_keys=ON`, `PRAGMA secure_delete=ON`, modo WAL) y `backend/app/db/migrate.py` que aplica migraciones SQL numeradas en orden.
     - Requisitos: RN-22, RN-23, RN-26
     - Dependencias: 1.2
     - Criterio de finalización: ejecutar el runner sobre una BD vacía no falla y registra qué migraciones se aplicaron.
     - [MUST]
 
-  - [ ] 1.5 Migración 001: usuarios y asignaciones
+  - [x] 1.5 Migración 001: usuarios y asignaciones
     - Crear tablas `usuario`, `asignacion`, `perfil_estudiante` con las restricciones de design.md (`CHECK rol`, `UNIQUE(mentor_id, estudiante_id)`, índices).
     - Requisitos: REQ-01, REQ-20, REQ-23
     - Dependencias: 1.4
     - Criterio de finalización: la migración se aplica sin error; insertar un usuario con `rol` inválido falla por `CHECK`.
     - [MUST]
 
-  - [ ] 1.6 Migración 002: catálogo oficial UFV
+  - [x] 1.6 Migración 002: catálogo oficial UFV
     - Crear `fuente_catalogo`, `grado`, `asignatura`, `resultado_aprendizaje`, `resultado_asignatura`, `relacion_asignatura_resultado` con los estados de verificación por campo y los `CHECK`/triggers de design.md (incluido el trigger que exige `fuente_catalogo.tipo='guia_docente'` para relaciones `documentada`).
     - Requisitos: REQ-29, RN-22
     - Dependencias: 1.5
     - Criterio de finalización: insertar una asignatura con `ects_estado` fuera de (`verificado`,`pendiente_de_verificar`) falla; insertar una relación `documentada` sin fuente de tipo `guia_docente` de esa asignatura falla.
     - [MUST]
 
-  - [ ] 1.7 Migración 003: taxonomía del prototipo y reglas de inferencia
+  - [x] 1.7 Migración 003: taxonomía del prototipo y reglas de inferencia
     - Crear `competencia` (`CHECK ambito='prototipo'`), `competencia_relacion`, `asignatura_competencia` (`CHECK origen='inferida'`), `regla_inferencia`, `experiencia_tema`.
     - Requisitos: REQ-30, RN-25
     - Dependencias: 1.6
     - Criterio de finalización: insertar `asignatura_competencia` con `origen != 'inferida'` falla por `CHECK`.
     - [MUST]
 
-  - [ ] 1.8 Migración 004: expediente sintético
+  - [x] 1.8 Migración 004: expediente sintético
     - Crear `matricula` (con `creditos_estado`) y `autoevaluacion_resultado` (sin FK a `acreditacion` ni `competencia_estudiante`).
     - Requisitos: REQ-02, REQ-30, RN-23, RN-24
     - Dependencias: 1.7
     - Criterio de finalización: insertar una matrícula referenciando una asignatura inexistente falla por FK.
     - [MUST]
 
-  - [ ] 1.9 Migración 005: experiencias, evidencias y competencias del estudiante
+  - [x] 1.9 Migración 005: experiencias, evidencias y competencias del estudiante
     - Crear `experiencia`, `evidencia`, `competencia_estudiante`, `conflicto_competencia`, `inferencia_evidencia`, `inferencia_evento`, `acreditacion` con los `CHECK` y triggers de design.md (p. ej. `acreditacion.evidencia_id` debe tener `tipo_evidencia='de_competencia'`).
     - Requisitos: REQ-03, REQ-04, REQ-05, REQ-06, REQ-07, RN-03, RN-04, RN-05, RN-24
     - Dependencias: 1.7, 1.8
     - Criterio de finalización: insertar una `acreditacion` apuntando a una evidencia `tipo_evidencia != 'de_competencia'` falla por el trigger.
     - [MUST]
 
-  - [ ] 1.10 Migración 006: información temporal y opcional
+  - [x] 1.10 Migración 006: información temporal y opcional
     - Crear `interes`, `objetivo`, `objetivo_competencia`, `disponibilidad`, `preferencia_aprendizaje`, `catalogo_necesidad`, `necesidad_funcional` (FK a `catalogo_necesidad`, sin texto libre), `visibilidad_categoria` (`DEFAULT 0`, `CHECK categoria IN (...)`), `catalogo_finalidad_dato`.
     - Requisitos: REQ-09, REQ-10, REQ-11, REQ-12, REQ-13, REQ-27, REQ-28, RN-09, RN-21
     - Dependencias: 1.5
     - Criterio de finalización: insertar una `necesidad_funcional` con código fuera de `catalogo_necesidad` falla por FK.
     - [MUST]
 
-  - [ ] 1.11 Migración 007: historial, trazabilidad y auditoría
+  - [x] 1.11 Migración 007: historial, trazabilidad y auditoría
     - Crear `historial_version`, `registro_modificacion`, `registro_eliminacion`, `acceso_mentor_log`, `grafo_proyeccion_estado`.
     - Requisitos: REQ-08, REQ-14, REQ-17, REQ-18, REQ-20, RN-12, RN-13, RN-16, RN-26
     - Dependencias: 1.5
     - Criterio de finalización: las cinco tablas existen y aceptan una fila mínima válida cada una.
     - [MUST]
 
-  - [ ]* 1.12 Pruebas de esquema
+  - [x]* 1.12 Pruebas de esquema
     - Escribir pruebas pytest que verifiquen los `CHECK` y triggers clave de las migraciones 001-006 (al menos uno por tabla con restricción relevante).
     - Requisitos: REQ-29, REQ-30, RN-22, RN-23
     - Dependencias: 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.11
     - Criterio de finalización: `pytest backend/tests/test_schema.py` pasa en verde.
     - [MUST]
 
-  - [ ] 1.13 Checkpoint - Ensure all tests pass
+  - [x] 1.13 Checkpoint - Ensure all tests pass
     - Ensure all tests pass, ask the user if questions arise.
     - [MUST]
 
-- [ ] 2. Catálogo oficial UFV y datos sintéticos
+- [x] 2. Catálogo oficial UFV y datos sintéticos
 
-  - [ ] 2.1 Verificador automático del catálogo (tools/)
+  - [x] 2.1 Verificador automático del catálogo (tools/)
     - Implementar script en `tools/` que reconstruye el inventario (asignaturas, resultados globales, relaciones) extrayendo texto de F1, F2 y F3, y lo compara contra los ficheros de `seeds/catalogo_real/`.
     - Requisitos: REQ-29, RN-22
     - Dependencias: 1.6
@@ -122,91 +122,91 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - **Riesgo de secuencia:** depende de poder descargar/leer los PDF F1-F3 desde las URLs del Anexo A; si no hay acceso de red en el entorno de ejecución, el script debe poder correr en modo "comparación contra copia local" de los PDF guardados en `docs/fuentes/` (ver bloque 10 y sección de riesgos). La comparación final contra los datos realmente cargados se traslada a la tarea 2.6 (no ocurre en 2.1), de forma que un fallo de red al construir/probar el verificador ya no bloquea de forma circular a 2.2-2.4.
     - [MUST]
 
-  - [ ] 2.2 Seed catálogo real: grado y asignaturas 1º-3º
+  - [x] 2.2 Seed catálogo real: grado y asignaturas 1º-3º
     - Cargar en `seeds/catalogo_real/` el `grado`, las 34 asignaturas de 1º a 3º curso (Anexo A.1) con código, cuatrimestre, ECTS, tipología e idioma verificados, y los 26 resultados globales (Anexo A.2, COMP1 `pendiente_de_verificar`), con sus filas en `fuente_catalogo` (F1, F2).
     - Requisitos: REQ-29 (AC1-AC4, AC6-AC8), RN-22, RN-23
     - Dependencias: 1.6, 2.1
     - Criterio de finalización: consulta SQL cuenta 34 asignaturas verificadas y 180 ECTS en 1º-3º, y COMP1 con `estado='pendiente_de_verificar'`.
     - [MUST]
 
-  - [ ] 2.3 Seed relaciones documentadas y resultados propios de asignatura
+  - [x] 2.3 Seed relaciones documentadas y resultados propios de asignatura
     - Cargar las relaciones `documentada` de 1º y 2º curso (Anexo A.3, `metodo_vinculo='texto_identico'`, `fuente_catalogo.tipo='guia_docente'`) y los `resultado_asignatura` de ejemplo (8826, 8805, 8807).
     - Requisitos: REQ-29 (AC9), REQ-30 (AC3), RN-25
     - Dependencias: 2.2
     - Criterio de finalización: consulta SQL muestra que las 23 asignaturas de 1º y 2º curso tienen cada una al menos una relación `documentada` (52 filas en total en `relacion_asignatura_resultado`, con varias asignaturas aportando más de una relación cada una, según el Anexo A.3) y cero relaciones `documentada` para asignaturas de 3º/4º curso u optativas.
     - [MUST]
 
-  - [ ] 2.4 Seed asignaturas solo-F4
+  - [x] 2.4 Seed asignaturas solo-F4
     - Cargar únicamente nombre e idioma de las asignaturas de 4º curso, optativas, PAE, PFG y AFC listadas en F4, con código/curso/ECTS/tipología `pendiente_de_verificar` y sin completar por analogía.
     - Requisitos: REQ-29 (AC5, AC6)
     - Dependencias: 2.2
     - Criterio de finalización: consulta SQL confirma que ninguna de estas filas tiene `ects_estado='verificado'`.
     - [MUST]
 
-  - [ ] 2.5 Seed taxonomía del prototipo y reglas de inferencia
+  - [x] 2.5 Seed taxonomía del prototipo y reglas de inferencia
     - Cargar en `seeds/prototipo/` entre 12 y 15 competencias (`ambito='prototipo'`) y las reglas `regla_inferencia` versionadas en YAML, incluida `R-WEB-01` (tema `desarrollo_web` → `Desarrollo_Web`, peso 1) y una regla para `Gestión_de_proyectos`.
     - Requisitos: REQ-30 (AC5), RN-05, RN-25
     - Dependencias: 1.7
     - Criterio de finalización: consulta SQL lista las competencias del prototipo y al menos 2 reglas activas.
     - [MUST]
 
-  - [ ] 2.6 Comando único de seed
+  - [x] 2.6 Comando único de seed
     - Implementar `scripts/seed.py` (o `backend/app/db/seed.py`) que: (1) aplica migraciones (1.4-1.11); (2) carga los seeds 2.2-2.5 en orden; (3) una vez cargados los datos, ejecuta la comparación final del verificador (construido en 2.1) contra el contenido ya insertado en `seeds/catalogo_real/`; (4) aborta o revierte sin dejar datos parciales si el verificador reporta diferencias no esperadas (fuera de 8822/8825, marcadas `revision_manual=1`, que son diferencias esperadas).
     - Requisitos: RN-22, RN-23
     - Dependencias: 2.1, 2.2, 2.3, 2.4, 2.5
     - Criterio de finalización: ejecutar el comando dos veces consecutivas sobre una BD nueva termina ambas en éxito (idempotente o con recreación limpia de la BD), y la comparación final del verificador no reporta diferencias no esperadas.
     - [MUST]
 
-  - [ ] 2.7 Seed usuarios y asignaciones sintéticas
+  - [x] 2.7 Seed usuarios y asignaciones sintéticas
     - Cargar en `seeds/sintetico/` Mentor 1 (asignado a A, C, D, E, F, G), Mentor 2 (asignado solo a B) y los Estudiantes A-G, todos con `es_sintetico=1`.
     - Requisitos: REQ-01, REQ-20, REQ-23
     - Dependencias: 1.5, 2.6
     - Criterio de finalización: `GET` conceptual sobre `asignacion` muestra 6 asignaciones de Mentor 1 y 1 de Mentor 2, todas `activa=1`.
     - [MUST]
 
-  - [ ] 2.8 Seed expedientes Estudiante A "Lucía" y B "Marcos" (Escenario A)
+  - [x] 2.8 Seed expedientes Estudiante A "Lucía" y B "Marcos" (Escenario A)
     - Cargar matrículas coherentes con asignaturas de 1º curso (y Estadística II para B) con ECTS verificados; A con 60 créditos/nota media 7.5/12h-tardes-carga alta; B con 66 créditos/nota media 7.3/4h-fines de semana-carga baja.
     - Requisitos: REQ-02 (AC5, AC6), REQ-11, RN-23; Escenario A
     - Dependencias: 2.2, 2.7
     - Criterio de finalización: suma de `matricula.creditos` de A = 60 y de B = 66, ambos con `creditos_estado='coincide_catalogo'`.
     - [MUST]
 
-  - [ ] 2.9 Seed expediente Estudiante E "Elena" (Escenario F)
+  - [x] 2.9 Seed expediente Estudiante E "Elena" (Escenario F)
     - Cargar matrícula de 30 créditos (p. ej. 8800, 8801, 8802, 8803, 8804, 8820), nota media 7.0, sin experiencias, competencias, objetivos ni contexto.
     - Requisitos: REQ-02, REQ-24; Escenario F
     - Dependencias: 2.2, 2.7
     - Criterio de finalización: consulta SQL confirma 30 créditos para Elena y 0 filas en `experiencia`, `competencia_estudiante` (origen declarada/inferida) y `objetivo` para ella.
     - [MUST]
 
-  - [ ] 2.10 Seed perfil Estudiante C "Sofía" (Escenario B)
+  - [x] 2.10 Seed perfil Estudiante C "Sofía" (Escenario B)
     - Cargar disponibilidad inicial (10h, mañanas_y_tardes, moderada) con fecha 2024-01-15 y una versión posterior (3h, fines_de_semana, baja) con fecha 2024-09-10 en `historial_version`; 3 experiencias y 5 competencias acreditadas.
     - Requisitos: REQ-11, REQ-14, REQ-16; Escenario B
     - Dependencias: 1.10, 1.11, 2.7
     - Criterio de finalización: consulta a `disponibilidad` devuelve el valor de 2024-09-10 y `historial_version` conserva el de 2024-01-15.
     - [MUST]
 
-  - [ ] 2.11 Seed perfiles Estudiante D "Daniel" y F "Pablo" (Escenarios C y G)
+  - [x] 2.11 Seed perfiles Estudiante D "Daniel" y F "Pablo" (Escenarios C y G)
     - Daniel: experiencia que sustenta una `competencia_estudiante` inferida "Gestión_de_proyectos" en estado `pendiente`. Pablo: experiencia declarada "Proyecto web personal" (tema `desarrollo_web`) que sustenta "Desarrollo_Web" inferida pendiente con Grado_Confianza bajo (1 evidencia).
     - Requisitos: REQ-06, REQ-07; Escenarios C, G
     - Dependencias: 1.9, 2.5, 2.7
     - Criterio de finalización: consulta SQL muestra para Pablo una fila en `competencia_estudiante` (origen inferida, estado pendiente, grado_confianza bajo) con una fila asociada en `inferencia_evidencia`.
     - [MUST]
 
-  - [ ] 2.12 Seed necesidades funcionales Estudiante G "Irene" (Escenario D)
+  - [x] 2.12 Seed necesidades funcionales Estudiante G "Irene" (Escenario D)
     - Cargar `necesidad_funcional` con códigos `recordatorios_frecuentes` y `objetivos_pequenos` del catálogo cerrado, visibilidad desactivada por defecto.
     - Requisitos: REQ-13; Escenario D
     - Dependencias: 1.10, 2.7
     - Criterio de finalización: consulta SQL muestra exactamente esos dos códigos para Irene y ninguna fila de texto libre asociada.
     - [MUST]
 
-  - [ ]* 2.13 Pruebas de humo del seed
+  - [x]* 2.13 Pruebas de humo del seed
     - Verificar: (1) ninguna tabla de catálogo tiene filas sintéticas y viceversa; (2) ningún `asignatura.ects_estado` fuera de `verificado` tiene créditos `coincide_catalogo`; (3) toda relación `documentada` tiene `fuente_catalogo.tipo='guia_docente'` de esa misma asignatura; (4) créditos superados de cada expediente son múltiplos de 3; (5) COMP1 permanece `pendiente_de_verificar`.
     - Requisitos: REQ-02, REQ-29, REQ-30, RN-22, RN-23
     - Dependencias: 2.2, 2.3, 2.4, 2.8, 2.9, 2.10, 2.11, 2.12
     - Criterio de finalización: `pytest backend/tests/test_seed_smoke.py` pasa en verde con las 5 comprobaciones.
     - [MUST]
 
-  - [ ] 2.14 Checkpoint - Ensure all tests pass
+  - [x] 2.14 Checkpoint - Ensure all tests pass
     - Ensure all tests pass, ask the user if questions arise.
     - [MUST]
 
