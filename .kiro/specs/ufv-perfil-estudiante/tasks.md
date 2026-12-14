@@ -296,7 +296,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: `GET /me/academic` para Lucía devuelve 60 créditos y `creditos_estado='coincide_catalogo'` en cada matrícula.
     - [MUST]
 
-  - [ ]* 3.13 Property test Property 18: Coherencia de créditos del expediente sintético
+  - [x]* 3.13 Property test Property 18: Coherencia de créditos del expediente sintético
     - **Property 18: Coherencia de créditos del expediente sintético**
     - **Validates: Requirements 2.5, 2.6**
     - Dependencias: 3.12
@@ -310,7 +310,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: cada campo de `GET /me/profile` para Lucía incluye `origen` y `creado_en`.
     - [MUST]
 
-  - [ ]* 3.15 Property test Property 15: Trazabilidad en todo dato
+  - [x]* 3.15 Property test Property 15: Trazabilidad en todo dato
     - **Property 15: Trazabilidad en todo dato**
     - **Validates: Requirements 17.1, 17.2, 17.4, 2.2**
     - Dependencias: 3.14
@@ -338,7 +338,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: para un estudiante sin acreditadas, el endpoint devuelve lista vacía con mensaje de ausencia, no error.
     - [MUST]
 
-  - [ ]* 3.19 Property test Property 9: Solo la evidencia de competencia acredita
+  - [x]* 3.19 Property test Property 9: Solo la evidencia de competencia acredita
     - **Property 9: Solo la evidencia de competencia acredita**
     - **Validates: Requirements 5.1, 5.3, 5.6, 5.7, 30.6, 30.7, 30.8, 3.7**
     - Dependencias: 3.16, 3.18
