@@ -213,6 +213,20 @@ def primera_version_historial(
     )
 
 
+def list_autoevaluaciones(conn: sqlite3.Connection, estudiante_id: int) -> list[sqlite3.Row]:
+    """Autoevaluaciones de resultados de aprendizaje (globales o propios de la guia)."""
+    return fetch_all(
+        conn,
+        "SELECT au.id, au.matricula_id, au.resultado_id, au.resultado_asignatura_id, au.autoevaluado_en, "
+        "g.codigo AS codigo_global, g.texto AS texto_global, p.texto AS texto_propio "
+        "FROM autoevaluacion_resultado au "
+        "LEFT JOIN resultado_aprendizaje g ON g.id = au.resultado_id "
+        "LEFT JOIN resultado_asignatura p ON p.id = au.resultado_asignatura_id "
+        "WHERE au.estudiante_id = ? ORDER BY au.id",
+        (estudiante_id,),
+    )
+
+
 def list_necesidades(conn: sqlite3.Connection, estudiante_id: int) -> list[sqlite3.Row]:
     return fetch_all(
         conn,

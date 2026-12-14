@@ -19,6 +19,8 @@ from app.schemas.profile import (
     AcademicOut,
     AccreditedCompetenciesOut,
     CompetenciaDeclaradaOut,
+    CompetenciaInferidaOut,
+    InferredCompetenciesOut,
     DeclaredCompetenciesOut,
     DeclaredCompetencyIn,
     DeclaredCompetencyUpdateIn,
@@ -32,6 +34,7 @@ from app.services import (
     accreditation_service,
     competency_service,
     experience_service,
+    inference_service,
     mentor_service,
     profile_service,
 )
@@ -153,6 +156,41 @@ def delete_declared(
 ) -> Response:
     competency_service.delete_declared(db, user.id, declared_id)
     return Response(status_code=204)
+
+
+@router.get("/competencies/inferred", response_model=InferredCompetenciesOut)
+def list_inferred(user: CurrentUser = Depends(require_student_self), db: sqlite3.Connection = Depends(get_db)):
+    """Inferidas con explicacion, confianza, evidencias y estado. Son posibilidades, no hechos."""
+    return inference_service.list_inferred(db, user.id)
+
+
+@router.post("/competencies/inferred/{inferred_id}/confirm", response_model=CompetenciaInferidaOut)
+def confirm_inferred(
+    inferred_id: int,
+    user: CurrentUser = Depends(require_student_self),
+    db: sqlite3.Connection = Depends(get_db),
+):
+    """Reconocimiento personal: no es una certificacion ni acredita la competencia."""
+    return inference_service.confirm(db, user.id, inferred_id)
+
+
+@router.post("/competencies/inferred/{inferred_id}/reject", response_model=CompetenciaInferidaOut)
+def reject_inferred(
+    inferred_id: int,
+    user: CurrentUser = Depends(require_student_self),
+    db: sqlite3.Connection = Depends(get_db),
+):
+    return inference_service.reject(db, user.id, inferred_id)
+
+
+@router.post("/competencies/inferred/{inferred_id}/mark-reviewed", response_model=CompetenciaInferidaOut)
+def mark_inferred_reviewed(
+    inferred_id: int,
+    user: CurrentUser = Depends(require_student_self),
+    db: sqlite3.Connection = Depends(get_db),
+):
+    """Limpia la marca de evidencias nuevas pendientes de revision."""
+    return inference_service.mark_reviewed(db, user.id, inferred_id)
 
 
 @router.get("/competencies/accredited", response_model=AccreditedCompetenciesOut)

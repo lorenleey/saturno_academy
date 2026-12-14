@@ -138,6 +138,24 @@ class CompetenciaRefOut(BaseModel):
     ambito: Literal["prototipo"] = "prototipo"
 
 
+class ConflictoRefOut(BaseModel):
+    """Afirmaciones comparables e incompatibles (declarada vs acreditada), pendientes de revision humana.
+
+    Ambos datos permanecen visibles; el sistema no resuelve el conflicto (RN-20).
+    """
+
+    id: int
+    estado: Literal["pendiente", "revisado_por_estudiante"]
+    detectado_en: str
+    revisado_en: str | None
+    nivel_declarado: str
+    nivel_acreditado: str
+
+
+class ConflictoOut(ConflictoRefOut):
+    competencia: CompetenciaRefOut
+
+
 class DeclaredCompetencyIn(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
@@ -156,6 +174,7 @@ class CompetenciaDeclaradaOut(BaseModel):
     competencia: CompetenciaRefOut
     nivel: NivelDominio | None
     meta: DataItemMeta
+    conflicto: ConflictoRefOut | None = None
 
 
 class DeclaredCompetenciesOut(BaseModel):
@@ -180,6 +199,7 @@ class CompetenciaAcreditadaOut(BaseModel):
     fecha_obtencion: str
     evidencia: EvidenciaCompetenciaOut
     meta: DataItemMeta
+    conflicto: ConflictoRefOut | None = None
 
 
 class EvidenciaAcademicaOut(BaseModel):
@@ -217,6 +237,12 @@ class CompetenciaInferidaOut(BaseModel):
     evidencias: list[EvidenciaSustentanteOut]
     meta: DataItemMeta
 
+
+class InferredCompetenciesOut(BaseModel):
+    """Posibilidades que el estudiante debe validar (no hechos confirmados)."""
+
+    items: list[CompetenciaInferidaOut]
+    mensaje: str | None = None
 
 # --------------------------------------------------------------------- informacion temporal
 
@@ -262,6 +288,27 @@ class NecesidadFuncionalOut(BaseModel):
 # --------------------------------------------------------------------- perfil completo
 
 
+class InferredCompetenciesOut(BaseModel):
+    """Posibilidades que el estudiante debe validar (no hechos confirmados)."""
+
+    items: list[CompetenciaInferidaOut]
+    mensaje: str | None = None
+
+
+class AutoevaluacionOut(BaseModel):
+    """Autoevaluacion de un resultado de aprendizaje: NO es una acreditacion (RN-24)."""
+
+    id: int
+    matricula_id: int
+    ambito: Literal["global", "asignatura"]
+    resultado_id: int
+    codigo: str | None
+    texto: str | None
+    origen: Literal["autoevaluado"] = "autoevaluado"
+    nota: str = "Autoevaluación del estudiante: no es una acreditación ni confirma competencias."
+    meta: DataItemMeta
+
+
 class StudentProfileOut(BaseModel):
     """Perfil completo del propio estudiante (nunca se entrega a un mentor)."""
 
@@ -276,5 +323,6 @@ class StudentProfileOut(BaseModel):
     disponibilidad: DisponibilidadOut | None
     preferencias_aprendizaje: PreferenciasAprendizajeOut | None
     necesidades_funcionales: list[NecesidadFuncionalOut]
+    autoevaluaciones: list[AutoevaluacionOut]
     visibilidad: dict[str, bool]
     ausencias: list[str]

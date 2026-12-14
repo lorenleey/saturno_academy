@@ -9,16 +9,13 @@ experiencia nunca acredita competencias (REQ-03 AC7, RN-24).
 from __future__ import annotations
 
 import sqlite3
-from datetime import datetime, timezone
 
 from app.core.errors import AppError, no_encontrado
+from app.core.tiempo import ahora_iso
 from app.repositories import experiencia_repo, perfil_repo
 from app.schemas.profile import EvidenceIn, ExperienceIn, ExperienceOut, ExperiencesPageOut
+from app.services import inference_service
 from app.services.profile_service import MSG_SIN_EXPERIENCIAS, build_experiences
-
-
-def ahora_iso() -> str:
-    return datetime.now(timezone.utc).isoformat(timespec="milliseconds").replace("+00:00", "Z")
 
 
 def _datos(entrada: ExperienceIn) -> dict:
@@ -72,6 +69,7 @@ def create_experience(db: sqlite3.Connection, estudiante_id: int, entrada: Exper
     ahora = ahora_iso()
     experiencia_id = experiencia_repo.insert_experiencia(db, estudiante_id, _datos(entrada), ahora)
     experiencia_repo.replace_temas(db, experiencia_id, entrada.temas)
+    inference_service.recalcular(db, estudiante_id, ahora)
     db.commit()
     return _una(db, estudiante_id, experiencia_id)
 
@@ -87,6 +85,7 @@ def update_experience(
     experiencia_repo.replace_temas(db, experiencia_id, entrada.temas)
     # Solo fecha y categoria; el valor anterior no se conserva (REQ-08 AC1).
     experiencia_repo.registrar_modificacion(db, "experiencias", estudiante_id, ahora)
+    inference_service.recalcular(db, estudiante_id, ahora)
     db.commit()
     return _una(db, estudiante_id, experiencia_id)
 
@@ -95,7 +94,7 @@ def delete_experience(db: sqlite3.Connection, estudiante_id: int, experiencia_id
     if perfil_repo.get_experiencia(db, estudiante_id, experiencia_id) is None:
         raise no_encontrado()
     experiencia_repo.delete_experiencia(db, experiencia_id)
-    experiencia_repo.purge_inferidas_sin_soporte(db, estudiante_id)
+    inference_service.recalcular(db, estudiante_id)  # retira inferidas sin evidencia
     experiencia_repo.registrar_eliminacion(db, "experiencias", estudiante_id, ahora_iso())
     db.commit()
 
@@ -120,6 +119,8 @@ def add_evidence(
     _recalcular_estado(db, experiencia_id)
     experiencia_repo.touch_experiencia(db, experiencia_id, ahora)
     experiencia_repo.registrar_modificacion(db, "evidencias", estudiante_id, ahora)
+    # La verificacion puede cambiar puntos y confianza de la inferencia; nunca acredita.
+    inference_service.recalcular(db, estudiante_id, ahora)
     db.commit()
     return _una(db, estudiante_id, experiencia_id)
 
@@ -134,8 +135,8 @@ def delete_evidence(
         raise no_encontrado()
     ahora = ahora_iso()
     experiencia_repo.delete_evidencia(db, evidencia_id)
-    experiencia_repo.purge_inferidas_sin_soporte(db, estudiante_id)
     _recalcular_estado(db, experiencia_id)
+    inference_service.recalcular(db, estudiante_id, ahora)
     experiencia_repo.touch_experiencia(db, experiencia_id, ahora)
     experiencia_repo.registrar_eliminacion(db, "evidencias", estudiante_id, ahora)
     db.commit()

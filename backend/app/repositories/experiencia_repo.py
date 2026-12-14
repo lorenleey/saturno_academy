@@ -136,27 +136,6 @@ def execute_many_in(conn, sql_plantilla: str, valores: list[int]) -> None:
     execute(conn, sql_plantilla.format(placeholders(len(valores))), valores)
 
 
-def purge_inferidas_sin_soporte(conn, estudiante_id: int) -> None:
-    """Elimina inferidas que se quedaron sin evidencia sustentante.
-
-    Una inferida sin filas en ``inferencia_evidencia`` no es valida (design.md).
-    El recalculo completo de score y explicacion pertenece al motor (Bloque 4).
-    """
-    ids = [
-        f["id"]
-        for f in fetch_all(
-            conn,
-            "SELECT ce.id FROM competencia_estudiante ce WHERE ce.estudiante_id = ? AND ce.origen = 'inferida' "
-            "AND NOT EXISTS (SELECT 1 FROM inferencia_evidencia ie WHERE ie.competencia_estudiante_id = ce.id)",
-            (estudiante_id,),
-        )
-    ]
-    if not ids:
-        return
-    execute_many_in(conn, "DELETE FROM inferencia_evento WHERE competencia_estudiante_id IN ({})", ids)
-    execute_many_in(conn, "DELETE FROM competencia_estudiante WHERE id IN ({})", ids)
-
-
 # ----------------------------------------------------------------- trazabilidad minima
 
 

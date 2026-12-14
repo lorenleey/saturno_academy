@@ -17,6 +17,7 @@ from app.schemas.profile import (
     CATEGORIAS_OPCIONALES,
     AcademicOut,
     AsignaturaExpedienteOut,
+    AutoevaluacionOut,
     CompetenciaAcreditadaOut,
     CompetenciaDeclaradaOut,
     CompetenciaInferidaOut,
@@ -296,6 +297,23 @@ def build_necesidades(db: sqlite3.Connection, estudiante_id: int) -> list[Necesi
     ]
 
 
+def autoevaluacion_out(f: sqlite3.Row) -> AutoevaluacionOut:
+    global_ = f["resultado_id"] is not None
+    return AutoevaluacionOut(
+        id=f["id"],
+        matricula_id=f["matricula_id"],
+        ambito="global" if global_ else "asignatura",
+        resultado_id=f["resultado_id"] if global_ else f["resultado_asignatura_id"],
+        codigo=f["codigo_global"] if global_ else None,
+        texto=f["texto_global"] if global_ else f["texto_propio"],
+        meta=DataItemMeta(origen="autoevaluado", creado_en=f["autoevaluado_en"]),
+    )
+
+
+def build_autoevaluaciones(db: sqlite3.Connection, estudiante_id: int) -> list[AutoevaluacionOut]:
+    return [autoevaluacion_out(f) for f in perfil_repo.list_autoevaluaciones(db, estudiante_id)]
+
+
 def build_visibilidad(db: sqlite3.Connection, estudiante_id: int) -> dict[str, bool]:
     """Las cuatro categorias opcionales; todas ``False`` salvo activacion explicita."""
     guardada = perfil_repo.get_visibilidad(db, estudiante_id)
@@ -341,6 +359,7 @@ def get_student_profile(db: sqlite3.Connection, estudiante_id: int) -> StudentPr
         disponibilidad=disponibilidad,
         preferencias_aprendizaje=preferencias,
         necesidades_funcionales=necesidades,
+        autoevaluaciones=build_autoevaluaciones(db, estudiante_id),
         visibilidad=build_visibilidad(db, estudiante_id),
         ausencias=ausencias,
     )

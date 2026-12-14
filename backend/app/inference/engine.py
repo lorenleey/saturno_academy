@@ -58,6 +58,11 @@ Estado = Literal["pendiente", "confirmada", "rechazada"]
 # Una evidencia sustentante se identifica por (tipo_fuente, fuente_id).
 ClaveEvidencia = tuple[str, int]
 
+_DETERMINANTES = frozenset(
+    {"mi", "mis", "tu", "tus", "su", "sus", "nuestro", "nuestra", "nuestros", "nuestras",
+     "el", "la", "los", "las", "un", "una", "unos", "unas"}
+)
+
 _MASCULINOS_EN_A = frozenset(
     {
         "programa", "problema", "sistema", "mapa", "idioma", "tema", "día", "dia", "diagrama",
@@ -209,6 +214,8 @@ def _con_articulo(titulo: str) -> str:
     else:
         primera_baja = primera
     clave = primera_baja.lower()
+    if clave in _DETERMINANTES:  # "Mi sitio web" -> "mi sitio web" (sin articulo extra)
+        return " ".join([primera_baja, *resto])
     if clave.endswith("os"):
         articulo = "unos"
     elif clave.endswith("as"):

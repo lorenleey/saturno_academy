@@ -442,7 +442,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: la prueba Hypothesis (100 iteraciones) pasa en verde.
     - [MUST]
 
-  - [ ] 4.9 Recálculo con nuevas evidencias (Escenario G)
+  - [x] 4.9 Recálculo con nuevas evidencias (Escenario G)
     - Al añadir una evidencia de experiencia que verifica una experiencia relacionada, recalcular score/grado/explicación, marcar `nuevas_evidencias=1`, y si el estado era `confirmada` mantenerlo pero exigir revisión (el flag se limpia al revisar).
     - Requisitos: REQ-06 (AC9); Escenario G
     - Dependencias: 4.7
@@ -456,21 +456,21 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: la prueba Hypothesis (100 iteraciones) pasa en verde.
     - [MUST]
 
-  - [ ] 4.11 No reproponer rechazadas salvo evidencia nueva relevante
+  - [x] 4.11 No reproponer rechazadas salvo evidencia nueva relevante
     - Implementar que una inferencia `rechazada` no reaparezca salvo que se añada evidencia nueva posterior al rechazo con ≥2 puntos; en ese caso pasa a `pendiente` con `nuevas_evidencias=1` y se registra `inferencia_evento(accion='reabierta_por_evidencia')`, conservando el evento de rechazo original.
     - Requisitos: REQ-07 (AC3), RN-06
     - Dependencias: 4.9
     - Criterio de finalización: prueba de ejemplo (pytest) reproduce exactamente este flujo con Daniel (Escenario C) y verifica que, sin evidencia nueva relevante, la inferencia rechazada no vuelve a aparecer.
     - [MUST]
 
-  - [ ] 4.12 InferenceService: persistencia de candidatos
+  - [x] 4.12 InferenceService: persistencia de candidatos
     - Implementar el servicio que invoca `evaluate` tras cambios en experiencias/evidencias/matrículas (conectado a 3.16) y hace upsert en `competencia_estudiante`/`inferencia_evidencia`.
     - Requisitos: REQ-06 (AC1)
     - Dependencias: 4.11, 3.16
     - Criterio de finalización: crear una experiencia con tema `desarrollo_web` para un estudiante sin inferencias genera automáticamente una fila `competencia_estudiante` (origen inferida, pendiente).
     - [MUST]
 
-  - [ ] 4.13 Endpoints de inferencias: listar, confirmar, rechazar, marcar revisada
+  - [x] 4.13 Endpoints de inferencias: listar, confirmar, rechazar, marcar revisada
     - Implementar `GET /me/competencies/inferred`, `POST .../confirm`, `POST .../reject`, `POST .../mark-reviewed`, con registro en `inferencia_evento` (REQ-07 AC4) y `409` si el estado ya está resuelto.
     - Requisitos: REQ-06 (AC4-AC9), REQ-07 (AC1-AC4)
     - Dependencias: 4.12

@@ -202,6 +202,17 @@ def test_la_explicacion_nombra_todas_las_evidencias_con_orden_estable():
         )
 
 
+def test_titulos_que_ya_empiezan_por_determinante_no_llevan_otro_articulo():
+    def frase(titulo):
+        h = HechoExperiencia(1, "proyecto", titulo, ("desarrollo_web",))
+        return _uno(evaluate([h], [R_WEB_01])).evidencias[0].frase
+
+    assert frase("Mi sitio web") == "declaraste mi sitio web"
+    assert frase("La tienda online") == "declaraste la tienda online"
+    assert frase("API de pagos").endswith(" API de pagos")  # las siglas conservan su mayuscula
+    assert frase("Programa de mentoría") == "declaraste un programa de mentoría"
+
+
 def test_las_asignaturas_se_nombran_y_van_antes_que_las_experiencias():
     regla = Regla(20, 1, "asignatura", {"asignatura_codigo": "8826"}, WEB, 1)
     r = _uno(evaluate([PABLO, HechoAsignatura(1, "8826", "Aprendizaje Automático I", 8.0)], [R_WEB_01, regla]))
