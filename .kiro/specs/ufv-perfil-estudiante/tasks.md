@@ -384,7 +384,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Ensure all tests pass, ask the user if questions arise. Recorrido manual: demo-login como Pablo → `GET /me/profile` → demo-login como Mentor 1 → `GET /mentor/students/{pablo_id}/summary`.
     - [MUST]
 
-- [ ] 4. Motor de inferencias explicables
+- [x] 4. Motor de inferencias explicables
 
   - [x] 4.1 Módulo puro del motor de inferencia
     - Implementar `backend/app/inference/engine.py` con `evaluate(facts, rules, existing_state) -> InferenceResult`, sin I/O, según la interfaz de design.md.
@@ -512,7 +512,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: tras autoevaluar un resultado, `GET /me/competencies/accredited` no cambia.
     - [SHOULD]
 
-  - [ ] 4.19 Checkpoint - Ensure all tests pass
+  - [x] 4.19 Checkpoint - Ensure all tests pass
     - Ensure all tests pass, ask the user if questions arise. Verificar manualmente el Escenario G completo (Pablo: bajo → medio) con pytest.
     - [MUST]
 
@@ -1151,10 +1151,10 @@ Todos los REQ-xx con `Priority: Must` en requirements.md tienen al menos una tar
 Última actualización: cierre del Bloque 3 (tareas 3.1 a 3.25 completadas; 500 pruebas del backend en verde).
 
 ### Pendiente (siguiente trabajo)
-- **Bloque 4 (motor de inferencias):** 4.1 a 4.18 sin empezar. Incluye `GET /me/competencies/inferred`, confirmar/rechazar/mark-reviewed, recálculo con nuevas evidencias (Escenario G) y detección de conflictos (4.15).
+- **Bloque 4 (motor de inferencias):** completado (ver "Estado tras el Bloque 4" al final).
 - **Bloque 5 en adelante:** mapa (`/me/map`, `/mentor/students/{id}/map`), pantallas del frontend, privacidad avanzada, historial, documentación y Neo4j opcional. Sin empezar.
 - **Frontend:** solo existe el entorno Vite + React + Tailwind y una pantalla de bienvenida. Para ver lo hecho hasta ahora, usar `/docs` de la API o `docs/demo_bloque3.html` (se regenera con `tools/demo_bloque3.py`).
-- **Rutas del diseño aún no implementadas en backend (bloques posteriores):** `/me/competencies/inferred*`, `/me/interests`, `/me/goals`, `/me/availability`, `/me/learning-preferences`, `/me/functional-needs`, `/me/data-purposes`, `/me/visibility`, `/me/mentor-access-log`, `/me/history`, `/me/timeline`, `/me/provenance`, `/me/map`, `/me/subjects/.../self-assess`, `/me/conflicts/.../mark-reviewed`, `/mentor/students/{id}/strengths|map|context`.
+- **Rutas del diseño aún no implementadas en backend (bloques posteriores):** `/me/interests`, `/me/goals`, `/me/availability`, `/me/learning-preferences`, `/me/functional-needs`, `/me/data-purposes`, `/me/visibility`, `/me/mentor-access-log`, `/me/history`, `/me/timeline`, `/me/provenance`, `/me/map`, `/mentor/students/{id}/strengths|map|context`.
 
 ### Incidencias y decisiones a revisar
 1. **Valores de `nivel` (Nivel_Dominio):** los requisitos no los fijan. El prototipo usa `basico`, `intermedio` y `avanzado` (`app/schemas/profile.py`). Confirmar o cambiar.
@@ -1168,3 +1168,23 @@ Todos los REQ-xx con `Priority: Must` en requirements.md tienen al menos una tar
 9. **`origin/main`** se movió a un commit del Bloque 3 sin que se hiciera `push` desde esta sesión (posible sincronización del IDE). Comprobar el estado del remoto.
 10. **Pruebas lentas:** las pruebas de propiedades (100 iteraciones cada una) hacen que la suite completa tarde unos 3,5 minutos. Valorar marcarlas para ejecutarlas por separado.
 11. **Consola de Windows:** los textos con tildes pueden verse como caracteres raros en PowerShell; es solo la consola, los datos son UTF-8 correctos.
+
+## Estado tras el Bloque 4 (motor de inferencias)
+
+Tareas 4.1 a 4.19 completadas. Motor puro en `backend/app/inference/engine.py`; persistencia y acciones del estudiante en `backend/app/services/inference_service.py`.
+
+### Decisiones tomadas donde los documentos no precisan (revisar)
+1. **Reglas `evidencia_experiencia` (R-WEB-02, R-PROY-02):** no suman puntos aparte, tal como indica la tabla de puntuación de design.md. Un certificado de participación solo verifica la experiencia (1 punto pasa a 2). Las reglas se cargan y validan, pero su efecto está en la verificación.
+2. **`nuevas_evidencias`:** se marca solo con evidencia **nueva o mejorada** (p. ej. una experiencia que pasa a verificada). Quitar una evidencia recalcula puntos y confianza pero no activa la marca. Confirmar o rechazar también la limpia, y `mark-reviewed` la limpia sin cambiar el estado (idempotente).
+3. **Qué cuenta como "verificada" en la explicación:** experiencias verificadas y asignaturas aprobadas (el expediente es el soporte documental). No hay reglas de asignatura sembradas, así que hoy solo cuentan experiencias.
+4. **Conflicto (RN-20):** hay conflicto cuando ambos niveles existen y son **distintos**. Los niveles no tienen orden ni equivalencias. Si el estudiante cambia su nivel declarado y sigue siendo incompatible, un conflicto ya revisado vuelve a `pendiente`. Si deja de ser incompatible, el registro se elimina.
+5. **Rechazadas:** una rechazada se "congela" (no se modifica) mientras no llegue evidencia nueva o mejorada de al menos 2 puntos. Si su evidencia desaparece por completo, se elimina (incluidos sus eventos de trazabilidad).
+6. **Explicación:** la frase de cada evidencia se genera con una heurística determinista de artículos ("un proyecto web personal", "mi sitio web"). Puede fallar en géneros poco habituales; no afecta a puntos ni a la confianza. La explicación sembrada de Daniel (redactada a mano) se reemplaza por la generada en su primer recálculo.
+7. **Autoevaluación (4.18):** el identificador `ra_id` se interpreta según `?ambito=global|asignatura` (por defecto `global`). El resultado debe estar relacionado con la asignatura de la matrícula (relación del catálogo o resultado propio de su guía). Se permite en cualquier estado de matrícula.
+8. **Mark-reviewed y confirmar sobre inferidas no pendientes:** confirmar o rechazar solo es posible desde `pendiente` (409 en otro caso); `mark-reviewed` funciona en cualquier estado.
+
+### Pendiente o diferido
+- **Mapa activo (REQ-15):** el filtrado de rechazadas del mapa se verificará en el Bloque 6; en el Bloque 4 se comprueba el contrato que lo alimenta (fortalezas del mentor y estado en la API del estudiante).
+- **Conflictos hacia el mentor:** REQ-22 AC4 (mostrar el conflicto al mentor) corresponde a 7.16 y no se ha expuesto todavía; hoy el mentor no ve declaradas ni conflictos.
+- **Asignaturas como evidencia:** el motor las soporta con reglas `asignatura_codigo`, pero no hay reglas sembradas para ellas (no se han inventado relaciones académicas).
+- **Pruebas lentas:** la suite completa (633 pruebas) tarda unos 3 minutos por las pruebas de propiedades de flujo completo (cada ejemplo restaura la base).
