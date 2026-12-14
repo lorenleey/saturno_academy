@@ -109,6 +109,12 @@ class ContextoPBT:
     def sql(self, consulta: str, params: tuple = ()):
         return sql(self.db_path, consulta, params)
 
+    def restaurar(self) -> None:
+        """Vuelve a la base sembrada (estado de partida identico para cada ejemplo)."""
+        for sufijo in ("-wal", "-shm"):
+            Path(str(self.db_path) + sufijo).unlink(missing_ok=True)
+        shutil.copyfile(self.semilla, self.db_path)
+
 
 @pytest.fixture(scope="module")
 def pbt(seeded_db_path, tmp_path_factory):
@@ -124,6 +130,8 @@ def pbt(seeded_db_path, tmp_path_factory):
     mp.setenv("DEMO_MODE", "true")
     try:
         with TestClient(app) as c:
-            yield ContextoPBT(c, destino)
+            ctx = ContextoPBT(c, destino)
+            ctx.semilla = seeded_db_path
+            yield ctx
     finally:
         mp.undo()

@@ -449,7 +449,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: tras añadir el certificado de bootcamp de Pablo, su inferencia pasa a score 3, `grado_confianza='medio'` y `nuevas_evidencias=1`.
     - [MUST]
 
-  - [ ]* 4.10 Property test Property 10: Clasificación de la experiencia y efecto de la verificación
+  - [x]* 4.10 Property test Property 10: Clasificación de la experiencia y efecto de la verificación
     - **Property 10: Clasificación de la experiencia y efecto de la verificación**
     - **Validates: Requirements 3.4, 3.5, 6.9**
     - Dependencias: 4.9, 3.16
@@ -477,7 +477,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: `POST /me/competencies/inferred/{id}/reject` sobre la inferencia de Daniel cambia su estado a `rechazada` y una segunda llamada devuelve `409`.
     - [MUST]
 
-  - [ ]* 4.14 Property test Property 8: Rechazadas fuera del mapa y de las fortalezas
+  - [x]* 4.14 Property test Property 8: Rechazadas fuera del mapa y de las fortalezas
     - **Property 8: Rechazadas fuera del mapa y de las fortalezas**
     - **Validates: Requirements 7.3, 15.3, 22.5**
     - Dependencias: 4.13
