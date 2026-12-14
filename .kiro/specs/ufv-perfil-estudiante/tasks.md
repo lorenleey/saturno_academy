@@ -386,21 +386,21 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
 
 - [ ] 4. Motor de inferencias explicables
 
-  - [ ] 4.1 Módulo puro del motor de inferencia
+  - [x] 4.1 Módulo puro del motor de inferencia
     - Implementar `backend/app/inference/engine.py` con `evaluate(facts, rules, existing_state) -> InferenceResult`, sin I/O, según la interfaz de design.md.
     - Requisitos: REQ-06 (AC1)
     - Dependencias: 3.25
     - Criterio de finalización: `evaluate([], [], [])` devuelve una lista vacía (sin evidencias, sin propuestas).
     - [MUST]
 
-  - [ ] 4.2 Carga de reglas declarativas
+  - [x] 4.2 Carga de reglas declarativas
     - Implementar el emparejamiento de `criterio` (asignatura aprobada, experiencia con tema, evidencia de experiencia) contra los hechos, usando las reglas cargadas en 2.5.
     - Requisitos: REQ-06 (AC1, AC2), RN-05
     - Dependencias: 4.1
     - Criterio de finalización: con el hecho "experiencia declarada, tema desarrollo_web" y la regla `R-WEB-01`, `evaluate` genera un candidato para "Desarrollo_Web".
     - [MUST]
 
-  - [ ] 4.3 Puntuación por evidencia sustentante
+  - [x] 4.3 Puntuación por evidencia sustentante
     - Implementar la tabla de puntos de design.md (asignatura ≥7→2, <7→1; experiencia verificada→2, declarada→1) y la acotación del total a máximo 8.
     - Requisitos: REQ-06 (AC3, AC4), RN-05
     - Dependencias: 4.2
@@ -414,21 +414,21 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: la prueba Hypothesis (100 iteraciones) pasa en verde.
     - [MUST]
 
-  - [ ] 4.5 Grado_Confianza y umbral de evidencia única
+  - [x] 4.5 Grado_Confianza y umbral de evidencia única
     - Implementar los umbrales (≥5 alto, 3-4 medio, 1-2 bajo, 0 sin inferencia) y la regla "una competencia con una única evidencia nunca supera medio".
     - Requisitos: REQ-06 (AC3, AC8), RN-05, RN-20
     - Dependencias: 4.3
     - Criterio de finalización: con score 1, Pablo obtiene `grado_confianza='bajo'`.
     - [MUST]
 
-  - [ ] 4.6 Generación de explicación por plantilla
+  - [x] 4.6 Generación de explicación por plantilla
     - Implementar la plantilla "Inferida porque {evidencias}. Confianza {grado}: {n} evidencias, de ellas {k} verificadas.", con evidencias en orden estable (tipo y fecha).
     - Requisitos: REQ-06 (AC2, AC6), REQ-07 (AC1)
     - Dependencias: 4.5
     - Criterio de finalización: la explicación generada para Pablo coincide textualmente con el ejemplo de design.md (Escenario G, paso inicial).
     - [MUST]
 
-  - [ ] 4.7 Upsert sin duplicado, determinismo e idempotencia
+  - [x] 4.7 Upsert sin duplicado, determinismo e idempotencia
     - Implementar la clave `(estudiante, competencia, origen='inferida')` y garantizar que reaplicar `evaluate` sobre su propio resultado no cambia nada.
     - Requisitos: REQ-06 (AC1, AC3)
     - Dependencias: 4.6
