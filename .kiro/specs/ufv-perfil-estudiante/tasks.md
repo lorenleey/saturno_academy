@@ -359,7 +359,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: `GET /mentor/students` con el token de Mentor 2 devuelve solo a Marcos.
     - [MUST]
 
-  - [ ]* 3.22 Property test Property 4: Coherencia de la vista "Qué ve mi mentor"
+  - [x]* 3.22 Property test Property 4: Coherencia de la vista "Qué ve mi mentor"
     - **Property 4: Coherencia de la vista "Qué ve mi mentor"**
     - **Validates: Requirements 19.1, 19.2, 19.3, 19.4**
     - Dependencias: 3.21
