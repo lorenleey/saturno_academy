@@ -289,7 +289,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: la prueba Hypothesis (100 iteraciones) pasa en verde.
     - [MUST]
 
-  - [ ] 3.12 Endpoint de información académica
+  - [x] 3.12 Endpoint de información académica
     - Implementar `GET /me/academic` (expediente, notas, créditos, `creditos_estado`, fecha de última actualización).
     - Requisitos: REQ-02 (AC1-AC6)
     - Dependencias: 3.7, 2.14
@@ -303,7 +303,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: la prueba Hypothesis (100 iteraciones) pasa en verde.
     - [MUST]
 
-  - [ ] 3.14 ProfileService y endpoint de perfil
+  - [x] 3.14 ProfileService y endpoint de perfil
     - Implementar `ProfileService` y `GET /me/profile` devolviendo cada dato con `DataItemMeta` (`origen`, `creado_en`, `modificado_en?`, `estado?`).
     - Requisitos: REQ-17 (AC1-AC4), REQ-24 (AC1)
     - Dependencias: 3.7, 3.12
@@ -317,21 +317,21 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: la prueba Hypothesis (100 iteraciones) pasa en verde.
     - [MUST]
 
-  - [ ] 3.16 ExperienceService y endpoints de experiencias
+  - [x] 3.16 ExperienceService y endpoints de experiencias
     - Implementar `GET/POST /me/experiences`, `PUT/DELETE /me/experiences/{id}`, `POST/DELETE /me/experiences/{id}/evidences[/{eid}]`, con clasificación `declarada`/`verificada` derivada en servicio y registro en `registro_modificacion` al editar.
     - Requisitos: REQ-03 (AC1-AC7), REQ-08 (AC1, AC3)
     - Dependencias: 3.7, 3.14
     - Criterio de finalización: crear una experiencia sin evidencias devuelve `estado_verificacion='declarada'`; añadir una evidencia de experiencia la cambia a `verificada`.
     - [MUST]
 
-  - [ ] 3.17 CompetencyService (declaradas) y endpoints
+  - [x] 3.17 CompetencyService (declaradas) y endpoints
     - Implementar `GET/POST /me/competencies/declared`, `PUT/DELETE /me/competencies/declared/{id}`.
     - Requisitos: REQ-04 (AC1-AC5)
     - Dependencias: 3.7, 3.14
     - Criterio de finalización: declarar una competencia con `nivel` la persiste con `origen='declarada'` y el nivel indicado.
     - [MUST]
 
-  - [ ] 3.18 AcreditationService y endpoint de acreditadas
+  - [x] 3.18 AcreditationService y endpoint de acreditadas
     - Implementar `GET /me/competencies/accredited`, que solo devuelve `competencia_estudiante` con `origen='acreditada'` y su evidencia `de_competencia` asociada.
     - Requisitos: REQ-05 (AC1-AC7)
     - Dependencias: 3.7, 3.14
@@ -345,14 +345,14 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: la prueba Hypothesis (100 iteraciones) pasa en verde.
     - [MUST]
 
-  - [ ] 3.20 PrivacyFilter (versión base) y MentorProfileOut
+  - [x] 3.20 PrivacyFilter (versión base) y MentorProfileOut
     - Implementar `PrivacyFilter.to_mentor_view(profile, visibility)` con el contenido siempre visible (académico, acreditadas, inferidas confirmadas, objetivos) y exclusión de inferidas no confirmadas/rechazadas y de competencias declaradas como fortaleza; definir el esquema `MentorProfileOut` como tipo distinto de `StudentProfileOut`.
     - Requisitos: REQ-19 (AC1, AC2), REQ-21 (AC1, AC2), REQ-22 (AC1, AC5)
     - Dependencias: 3.14, 3.16, 3.17, 3.18
     - Criterio de finalización: `to_mentor_view` sobre el perfil de Pablo no incluye la inferencia "Desarrollo_Web" (pendiente).
     - [MUST]
 
-  - [ ] 3.21 Endpoints de mentor (base) y vista "qué ve mi mentor"
+  - [x] 3.21 Endpoints de mentor (base) y vista "qué ve mi mentor"
     - Implementar `GET /mentor/students` (solo asignados), `GET /mentor/students/{id}/summary`, `GET /me/mentor-view`, ambos usando `PrivacyFilter.to_mentor_view`.
     - Requisitos: REQ-19 (AC1-AC4), REQ-20 (AC1, AC2), REQ-21 (AC1-AC4), REQ-23 (AC1)
     - Dependencias: 3.20, 3.5

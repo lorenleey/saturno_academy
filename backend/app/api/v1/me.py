@@ -1,0 +1,160 @@
+"""Rutas del estudiante sobre su propio perfil (``/me/*``).
+
+El router completo exige rol estudiante (403 generico para un mentor). Los
+datos siempre se resuelven con el id del token, nunca con un id de la peticion.
+"""
+
+from __future__ import annotations
+
+import sqlite3
+
+from fastapi import APIRouter, Depends, Response
+
+from app.api.deps import get_db
+from app.auth.deps import CurrentUser
+from app.auth.permissions import require_student_self
+from app.schemas.common import Paginacion
+from app.schemas.mentor import MentorProfileOut
+from app.schemas.profile import (
+    AcademicOut,
+    AccreditedCompetenciesOut,
+    CompetenciaDeclaradaOut,
+    DeclaredCompetenciesOut,
+    DeclaredCompetencyIn,
+    DeclaredCompetencyUpdateIn,
+    EvidenceIn,
+    ExperienceIn,
+    ExperienceOut,
+    ExperiencesPageOut,
+    StudentProfileOut,
+)
+from app.services import (
+    accreditation_service,
+    competency_service,
+    experience_service,
+    mentor_service,
+    profile_service,
+)
+
+router = APIRouter(prefix="/me", tags=["estudiante"], dependencies=[Depends(require_student_self)])
+
+
+@router.get("/academic", response_model=AcademicOut)
+def academic(user: CurrentUser = Depends(require_student_self), db: sqlite3.Connection = Depends(get_db)):
+    """Expediente, notas, creditos y fecha de ultima actualizacion (solo lectura)."""
+    return profile_service.get_academic(db, user.id)
+
+
+@router.get("/profile", response_model=StudentProfileOut)
+def profile(user: CurrentUser = Depends(require_student_self), db: sqlite3.Connection = Depends(get_db)):
+    """Perfil con origen, fechas y estado por dato."""
+    return profile_service.get_student_profile(db, user.id)
+
+
+@router.get("/mentor-view", response_model=MentorProfileOut)
+def mentor_view(user: CurrentUser = Depends(require_student_self), db: sqlite3.Connection = Depends(get_db)):
+    """Lo que ve el mentor: la MISMA funcion de filtrado que usa el endpoint del mentor."""
+    return mentor_service.mentor_view(db, user.id)
+
+
+# ------------------------------------------------------------------ experiencias
+
+
+@router.get("/experiences", response_model=ExperiencesPageOut)
+def list_experiences(
+    pagina: Paginacion = Depends(),
+    user: CurrentUser = Depends(require_student_self),
+    db: sqlite3.Connection = Depends(get_db),
+):
+    return experience_service.list_experiences(db, user.id, pagina.limit, pagina.offset)
+
+
+@router.post("/experiences", response_model=ExperienceOut, status_code=201)
+def create_experience(
+    entrada: ExperienceIn,
+    user: CurrentUser = Depends(require_student_self),
+    db: sqlite3.Connection = Depends(get_db),
+):
+    return experience_service.create_experience(db, user.id, entrada)
+
+
+@router.put("/experiences/{experience_id}", response_model=ExperienceOut)
+def update_experience(
+    experience_id: int,
+    entrada: ExperienceIn,
+    user: CurrentUser = Depends(require_student_self),
+    db: sqlite3.Connection = Depends(get_db),
+):
+    return experience_service.update_experience(db, user.id, experience_id, entrada)
+
+
+@router.delete("/experiences/{experience_id}", status_code=204)
+def delete_experience(
+    experience_id: int,
+    user: CurrentUser = Depends(require_student_self),
+    db: sqlite3.Connection = Depends(get_db),
+) -> Response:
+    experience_service.delete_experience(db, user.id, experience_id)
+    return Response(status_code=204)
+
+
+@router.post("/experiences/{experience_id}/evidences", response_model=ExperienceOut, status_code=201)
+def add_evidence(
+    experience_id: int,
+    entrada: EvidenceIn,
+    user: CurrentUser = Depends(require_student_self),
+    db: sqlite3.Connection = Depends(get_db),
+):
+    return experience_service.add_evidence(db, user.id, experience_id, entrada)
+
+
+@router.delete("/experiences/{experience_id}/evidences/{evidence_id}", response_model=ExperienceOut)
+def delete_evidence(
+    experience_id: int,
+    evidence_id: int,
+    user: CurrentUser = Depends(require_student_self),
+    db: sqlite3.Connection = Depends(get_db),
+):
+    return experience_service.delete_evidence(db, user.id, experience_id, evidence_id)
+
+
+# ------------------------------------------------------------------ competencias
+
+
+@router.get("/competencies/declared", response_model=DeclaredCompetenciesOut)
+def list_declared(user: CurrentUser = Depends(require_student_self), db: sqlite3.Connection = Depends(get_db)):
+    return competency_service.list_declared(db, user.id)
+
+
+@router.post("/competencies/declared", response_model=CompetenciaDeclaradaOut, status_code=201)
+def declare_competency(
+    entrada: DeclaredCompetencyIn,
+    user: CurrentUser = Depends(require_student_self),
+    db: sqlite3.Connection = Depends(get_db),
+):
+    return competency_service.declare(db, user.id, entrada)
+
+
+@router.put("/competencies/declared/{declared_id}", response_model=CompetenciaDeclaradaOut)
+def update_declared(
+    declared_id: int,
+    entrada: DeclaredCompetencyUpdateIn,
+    user: CurrentUser = Depends(require_student_self),
+    db: sqlite3.Connection = Depends(get_db),
+):
+    return competency_service.update_declared(db, user.id, declared_id, entrada)
+
+
+@router.delete("/competencies/declared/{declared_id}", status_code=204)
+def delete_declared(
+    declared_id: int,
+    user: CurrentUser = Depends(require_student_self),
+    db: sqlite3.Connection = Depends(get_db),
+) -> Response:
+    competency_service.delete_declared(db, user.id, declared_id)
+    return Response(status_code=204)
+
+
+@router.get("/competencies/accredited", response_model=AccreditedCompetenciesOut)
+def list_accredited(user: CurrentUser = Depends(require_student_self), db: sqlite3.Connection = Depends(get_db)):
+    return accreditation_service.list_accredited(db, user.id)

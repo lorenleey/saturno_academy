@@ -60,3 +60,26 @@ def id_usuario(db_path: Path | str, nombre: str) -> int:
         conn.close()
     assert fila is not None, f"No existe el usuario sintetico {nombre!r}"
     return fila[0]
+
+
+@pytest.fixture()
+def auth(client, db_path):
+    """``auth("Lucía")`` -> cabeceras Bearer de esa persona demo."""
+
+    def _auth(nombre: str) -> dict[str, str]:
+        r = client.post("/api/v1/auth/demo-login", json={"user_id": id_usuario(db_path, nombre)})
+        return {"Authorization": f"Bearer {r.json()['access_token']}"}
+
+    return _auth
+
+
+def sql(db_path: Path | str, consulta: str, params: tuple = ()):
+    """Ejecuta SQL directo sobre la base de pruebas (con commit) y devuelve las filas."""
+    conn = sqlite3.connect(str(db_path))
+    conn.execute("PRAGMA foreign_keys = ON")
+    try:
+        filas = conn.execute(consulta, params).fetchall()
+        conn.commit()
+        return filas
+    finally:
+        conn.close()
