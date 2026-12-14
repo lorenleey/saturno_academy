@@ -268,7 +268,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: `GET /catalog/subjects?semestre=1` incluye 8805 (Anual, curso 1, semestre_inicio=1, semestre_fin=2); la misma asignatura también aparece al consultar `semestre=2`.
     - [MUST]
 
-  - [ ]* 3.9 Property test Property 17: Semestres derivados y filtros del catálogo
+  - [x]* 3.9 Property test Property 17: Semestres derivados y filtros del catálogo
     - **Property 17: Semestres derivados y filtros del catálogo**
     - **Validates: Requirements 29.2, 29.11**
     - Dependencias: 3.8
@@ -282,7 +282,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: para la asignatura 8826 la respuesta incluye una relación `documentada` con `metodo_vinculo='texto_identico'`; para una asignatura de 3º curso no hay ninguna relación `documentada`.
     - [MUST]
 
-  - [ ]* 3.11 Property test Property 19: Relaciones documentadas con fuente específica
+  - [x]* 3.11 Property test Property 19: Relaciones documentadas con fuente específica
     - **Property 19: Relaciones documentadas con fuente específica**
     - **Validates: Requirements 29.9, 30.2, 30.3, 30.4, 30.5**
     - Dependencias: 3.10
