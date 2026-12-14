@@ -491,7 +491,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: declarar un nivel incompatible con una acreditación existente crea una fila en `conflicto_competencia` con `estado='pendiente'`.
     - [MUST]
 
-  - [ ]* 4.16 Property test Property 20: Conflictos solo entre afirmaciones comparables
+  - [x]* 4.16 Property test Property 20: Conflictos solo entre afirmaciones comparables
     - **Property 20: Conflictos solo entre afirmaciones comparables**
     - **Validates: Requirements 22.4**
     - Dependencias: 4.15
