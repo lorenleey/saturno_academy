@@ -210,7 +210,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Ensure all tests pass, ask the user if questions arise.
     - [MUST]
 
-- [ ] 3. Backend FastAPI: capas, autenticación, autorización y errores
+- [x] 3. Backend FastAPI: capas, autenticación, autorización y errores
 
   - [x] 3.1 App FastAPI base y /health
     - Crear `backend/app/main.py` con prefijo `/api/v1`, CORS para el frontend local y endpoint `/health` (estado de SQLite).
@@ -380,7 +380,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: la prueba Hypothesis (100 iteraciones) pasa en verde.
     - [MUST]
 
-  - [ ] 3.25 Checkpoint - Ensure all tests pass
+  - [x] 3.25 Checkpoint - Ensure all tests pass
     - Ensure all tests pass, ask the user if questions arise. Recorrido manual: demo-login como Pablo → `GET /me/profile` → demo-login como Mentor 1 → `GET /mentor/students/{pablo_id}/summary`.
     - [MUST]
 
