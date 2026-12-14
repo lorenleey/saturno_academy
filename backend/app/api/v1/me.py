@@ -7,8 +7,9 @@ datos siempre se resuelven con el id del token, nunca con un id de la peticion.
 from __future__ import annotations
 
 import sqlite3
+from typing import Literal
 
-from fastapi import APIRouter, Depends, Response
+from fastapi import APIRouter, Depends, Query, Response
 
 from app.api.deps import get_db
 from app.auth.deps import CurrentUser
@@ -18,6 +19,7 @@ from app.schemas.mentor import MentorProfileOut
 from app.schemas.profile import (
     AcademicOut,
     AccreditedCompetenciesOut,
+    AutoevaluacionOut,
     CompetenciaDeclaradaOut,
     CompetenciaInferidaOut,
     ConflictoOut,
@@ -39,6 +41,7 @@ from app.services import (
     inference_service,
     mentor_service,
     profile_service,
+    self_assessment_service,
 )
 
 router = APIRouter(prefix="/me", tags=["estudiante"], dependencies=[Depends(require_student_self)])
@@ -157,6 +160,34 @@ def delete_declared(
     db: sqlite3.Connection = Depends(get_db),
 ) -> Response:
     competency_service.delete_declared(db, user.id, declared_id)
+    return Response(status_code=204)
+
+
+@router.post(
+    "/subjects/{matricula_id}/learning-outcomes/{ra_id}/self-assess",
+    response_model=AutoevaluacionOut,
+    status_code=201,
+)
+def self_assess(
+    matricula_id: int,
+    ra_id: int,
+    ambito: Literal["global", "asignatura"] = Query("global", description="Ambito del resultado: global del grado o propio de la guia"),
+    user: CurrentUser = Depends(require_student_self),
+    db: sqlite3.Connection = Depends(get_db),
+):
+    """Autoevaluacion del estudiante: no acredita ni confirma competencias."""
+    return self_assessment_service.self_assess(db, user.id, matricula_id, ra_id, ambito)
+
+
+@router.delete("/subjects/{matricula_id}/learning-outcomes/{ra_id}/self-assess", status_code=204)
+def remove_self_assessment(
+    matricula_id: int,
+    ra_id: int,
+    ambito: Literal["global", "asignatura"] = Query("global"),
+    user: CurrentUser = Depends(require_student_self),
+    db: sqlite3.Connection = Depends(get_db),
+) -> Response:
+    self_assessment_service.remove(db, user.id, matricula_id, ra_id, ambito)
     return Response(status_code=204)
 
 

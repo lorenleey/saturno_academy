@@ -125,6 +125,7 @@ def _relacion_out(fila: sqlite3.Row) -> RelacionAsignaturaResultadoOut:
     if fila["resultado_codigo"] is not None:
         resultado = ResultadoRelacionadoOut(
             ambito="global",
+            id=fila["resultado_global_id"],
             codigo=fila["resultado_codigo"],
             tipo=fila["resultado_tipo"],
             texto=fila["resultado_texto"],
@@ -133,6 +134,7 @@ def _relacion_out(fila: sqlite3.Row) -> RelacionAsignaturaResultadoOut:
     else:
         resultado = ResultadoRelacionadoOut(
             ambito="asignatura",
+            id=fila["resultado_propio_id"],
             codigo=None,
             tipo=None,
             texto=fila["resultado_propio_texto"],
@@ -170,6 +172,7 @@ def get_learning_outcomes(
     """
     globales = [
         ResultadoGlobalOut(
+            id=f["id"],
             codigo=f["codigo"],
             tipo=f["tipo"],
             texto=f["texto"],

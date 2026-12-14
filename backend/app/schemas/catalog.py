@@ -64,6 +64,7 @@ class AsignaturasPageOut(BaseModel):
 
 
 class ResultadoGlobalOut(BaseModel):
+    id: int
     codigo: str
     tipo: Literal["CONT", "HAB", "COMP"]
     texto: str | None
@@ -76,6 +77,8 @@ class ResultadoRelacionadoOut(BaseModel):
     """Resultado vinculado a una asignatura: global o propio de la guia docente."""
 
     ambito: Literal["global", "asignatura"]
+    #: Id del resultado en su ambito (global o propio); lo usa la autoevaluacion.
+    id: int | None = None
     codigo: str | None
     tipo: str | None
     texto: str | None

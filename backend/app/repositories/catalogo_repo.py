@@ -167,6 +167,7 @@ def list_relations(
         conn,
         "SELECT rel.id, rel.origen, rel.metodo_vinculo, rel.revision_manual, "
         "a.id AS asignatura_id, a.codigo AS asignatura_codigo, a.nombre AS asignatura_nombre, "
+        "g.id AS resultado_global_id, p.id AS resultado_propio_id, "
         "g.codigo AS resultado_codigo, g.tipo AS resultado_tipo, g.texto AS resultado_texto, "
         "g.estado AS resultado_estado, p.texto AS resultado_propio_texto, "
         f"{_COLUMNAS_FUENTE.replace('f.id AS fuente_id', 'rel.fuente_id AS fuente_id')} "

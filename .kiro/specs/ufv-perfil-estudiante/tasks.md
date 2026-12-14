@@ -505,7 +505,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: inspección de la firma de `facts` en `engine.py` no incluye ninguno de esos campos; prueba de ejemplo lo confirma.
     - [MUST]
 
-  - [ ] 4.18 Endpoint de autoevaluación de resultados de aprendizaje
+  - [x] 4.18 Endpoint de autoevaluación de resultados de aprendizaje
     - Implementar `POST/DELETE /me/subjects/{matricula_id}/learning-outcomes/{ra_id}/self-assess`, que registra `autoevaluacion_resultado` sin generar acreditación ni inferencia confirmada.
     - Requisitos: REQ-30 (AC8)
     - Dependencias: 3.10, 4.17
