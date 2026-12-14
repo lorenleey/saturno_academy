@@ -83,3 +83,47 @@ def sql(db_path: Path | str, consulta: str, params: tuple = ()):
         return filas
     finally:
         conn.close()
+
+
+class ContextoPBT:
+    """Cliente y base compartidos por todos los ejemplos de una prueba de propiedades."""
+
+    def __init__(self, client, db_path: Path):
+        self.client = client
+        self.db_path = db_path
+        conn = sqlite3.connect(str(db_path))
+        try:
+            self.usuarios = {n: (i, r) for i, n, r in conn.execute("SELECT id, nombre_demo, rol FROM usuario")}
+        finally:
+            conn.close()
+
+    def headers(self, nombre: str) -> dict[str, str]:
+        from app.auth.security import crear_token
+
+        usuario_id, rol = self.usuarios[nombre]
+        return {"Authorization": f"Bearer {crear_token(usuario_id, rol)[0]}"}
+
+    def id(self, nombre: str) -> int:
+        return self.usuarios[nombre][0]
+
+    def sql(self, consulta: str, params: tuple = ()):
+        return sql(self.db_path, consulta, params)
+
+
+@pytest.fixture(scope="module")
+def pbt(seeded_db_path, tmp_path_factory):
+    """Contexto de ambito modulo (Hypothesis no admite fixtures de funcion)."""
+    from fastapi.testclient import TestClient
+
+    from app.main import app
+
+    destino = tmp_path_factory.mktemp("pbt") / "saturno.db"
+    shutil.copyfile(seeded_db_path, destino)
+    mp = pytest.MonkeyPatch()
+    mp.setenv("SATURNO_DB_PATH", str(destino))
+    mp.setenv("DEMO_MODE", "true")
+    try:
+        with TestClient(app) as c:
+            yield ContextoPBT(c, destino)
+    finally:
+        mp.undo()

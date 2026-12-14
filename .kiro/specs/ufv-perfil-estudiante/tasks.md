@@ -247,7 +247,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: comparar byte a byte la respuesta de Mentor 2 pidiendo el perfil de Lucía (no asignada) contra la de pedir un `student_id` inexistente: son idénticas.
     - [MUST]
 
-  - [ ]* 3.6 Property test Property 2: Denegación indistinguible
+  - [x]* 3.6 Property test Property 2: Denegación indistinguible
     - **Property 2: Denegación indistinguible**
     - **Validates: Requirements 20.3, 23.2, 23.3**
     - Dependencias: 3.5
@@ -373,7 +373,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: el token de Lucía (estudiante) usado contra `GET /mentor/students` devuelve `403`.
     - [MUST]
 
-  - [ ]* 3.24 Property test Property 1: Autorización por rol y asignación
+  - [x]* 3.24 Property test Property 1: Autorización por rol y asignación
     - **Property 1: Autorización por rol y asignación**
     - **Validates: Requirements 1.1, 1.2, 1.3, 1.5, 20.1, 20.2, 20.5, 23.1, 23.4**
     - Dependencias: 3.23
