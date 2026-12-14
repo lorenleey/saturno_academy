@@ -407,7 +407,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: para Pablo (1 experiencia declarada relacionada), el score calculado es 1.
     - [MUST]
 
-  - [ ]* 4.4 Property test Property 6: Completitud de toda inferencia y vacío sin evidencias
+  - [x]* 4.4 Property test Property 6: Completitud de toda inferencia y vacío sin evidencias
     - **Property 6: Completitud de toda inferencia y vacío sin evidencias**
     - **Validates: Requirements 6.1, 6.2, 6.3, 6.4, 6.7, 6.8, 15.5, 24.2**
     - Dependencias: 4.3
@@ -435,7 +435,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: ejecutar `evaluate` dos veces con los mismos hechos produce el mismo resultado (comparación estructural).
     - [MUST]
 
-  - [ ]* 4.8 Property test Property 7: Determinismo e idempotencia del motor
+  - [x]* 4.8 Property test Property 7: Determinismo e idempotencia del motor
     - **Property 7: Determinismo e idempotencia del motor**
     - **Validates: Requirements 6.1, 6.3**
     - Dependencias: 4.7
