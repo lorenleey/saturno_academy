@@ -1145,3 +1145,26 @@ Todos los REQ-xx con `Priority: Must` en requirements.md tienen al menos una tar
 - **Borrado no absoluto (RN-26):** las tareas 8.10 y 8.14 implementan solo mitigaciones de mejor esfuerzo (secure_delete, wal_checkpoint, VACUUM); ninguna tarea del plan puede garantizar la ausencia de restos en copias de seguridad o ficheros exportados, y así debe quedar documentado (tarea 10.4).
 - **Neo4j como dependencia opcional:** cualquier tarea del bloque 11 relacionada con Neo4j (11.1-11.4) requiere Java/Docker disponibles en la máquina de ejecución; su ausencia no afecta al MVP porque 6.1 y 6.2* ya cubren el contrato del grafo solo con `SqliteGraphProvider`.
 - **Extracción de PDF con herramienta propia (no oficial):** el método de 2.1 no es una fuente oficial en sí misma; design.md recomienda contrastar una muestra manualmente, lo cual se traduce en la tarea opcional 11.9.
+
+## Estado tras el Bloque 3 (pendientes e incidencias)
+
+Última actualización: cierre del Bloque 3 (tareas 3.1 a 3.25 completadas; 500 pruebas del backend en verde).
+
+### Pendiente (siguiente trabajo)
+- **Bloque 4 (motor de inferencias):** 4.1 a 4.18 sin empezar. Incluye `GET /me/competencies/inferred`, confirmar/rechazar/mark-reviewed, recálculo con nuevas evidencias (Escenario G) y detección de conflictos (4.15).
+- **Bloque 5 en adelante:** mapa (`/me/map`, `/mentor/students/{id}/map`), pantallas del frontend, privacidad avanzada, historial, documentación y Neo4j opcional. Sin empezar.
+- **Frontend:** solo existe el entorno Vite + React + Tailwind y una pantalla de bienvenida. Para ver lo hecho hasta ahora, usar `/docs` de la API o `docs/demo_bloque3.html` (se regenera con `tools/demo_bloque3.py`).
+- **Rutas del diseño aún no implementadas en backend (bloques posteriores):** `/me/competencies/inferred*`, `/me/interests`, `/me/goals`, `/me/availability`, `/me/learning-preferences`, `/me/functional-needs`, `/me/data-purposes`, `/me/visibility`, `/me/mentor-access-log`, `/me/history`, `/me/timeline`, `/me/provenance`, `/me/map`, `/me/subjects/.../self-assess`, `/me/conflicts/.../mark-reviewed`, `/mentor/students/{id}/strengths|map|context`.
+
+### Incidencias y decisiones a revisar
+1. **Valores de `nivel` (Nivel_Dominio):** los requisitos no los fijan. El prototipo usa `basico`, `intermedio` y `avanzado` (`app/schemas/profile.py`). Confirmar o cambiar.
+2. **Origen de las competencias acreditadas:** el enum de `DataItemMeta.origen` no tiene valor para acreditaciones. Se muestran como `origen='declarado'` con `estado='acreditada'`. Valorar añadir un valor propio al diseño.
+3. **Resultados propios de asignatura:** ninguna fila de `relacion_asignatura_resultado` los referencia (el seed 2.3 los carga aparte). `GET /catalog/learning-outcomes` los devuelve en `resultados_propios`, separados de las relaciones.
+4. **Borrado de experiencias o evidencias:** se retiran las evidencias sustentantes y las inferidas que quedan sin soporte. El recálculo de score y explicación del resto corresponde al motor (4.9, 4.12).
+5. **Temas de experiencia:** se validan contra los temas de las reglas de inferencia activas (lista cerrada). Un tema sin regla se rechaza con 422.
+6. **`httpx==0.28.1`** añadido a `requirements.txt` (lo necesita `TestClient`).
+7. **Fecha de última actualización del mentor:** se calcula solo con datos visibles para el mentor, para no revelar actividad en categorías no compartidas.
+8. **`tasks.meta.json`:** archivo de Kiro sin versionar a propósito.
+9. **`origin/main`** se movió a un commit del Bloque 3 sin que se hiciera `push` desde esta sesión (posible sincronización del IDE). Comprobar el estado del remoto.
+10. **Pruebas lentas:** las pruebas de propiedades (100 iteraciones cada una) hacen que la suite completa tarde unos 3,5 minutos. Valorar marcarlas para ejecutarlas por separado.
+11. **Consola de Windows:** los textos con tildes pueden verse como caracteres raros en PowerShell; es solo la consola, los datos son UTF-8 correctos.
