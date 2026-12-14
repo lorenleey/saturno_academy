@@ -261,7 +261,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: un repositorio de ejemplo (`usuario_repo.get_by_id`) devuelve una fila usando parámetros `?`.
     - [MUST]
 
-  - [ ] 3.8 Endpoints de catálogo
+  - [x] 3.8 Endpoints de catálogo
     - Implementar `GET /catalog/degree` y `GET /catalog/subjects` con filtros `curso`, `cuatrimestre`, `semestre`, `tipologia` y paginación (`limit`/`offset`, por defecto 50).
     - Requisitos: REQ-29 (AC1-AC3, AC11)
     - Dependencias: 3.7, 2.14
@@ -275,7 +275,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: la prueba Hypothesis (100 iteraciones) pasa en verde.
     - [MUST]
 
-  - [ ] 3.10 Endpoint de resultados de aprendizaje
+  - [x] 3.10 Endpoint de resultados de aprendizaje
     - Implementar `GET /catalog/learning-outcomes` (resultados globales con COMP1 pendiente, y relaciones por asignatura distinguiendo `documentada`/`inferida`).
     - Requisitos: REQ-29 (AC7, AC8), REQ-30 (AC1-AC5)
     - Dependencias: 3.8
