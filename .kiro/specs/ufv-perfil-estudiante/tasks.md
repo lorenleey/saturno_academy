@@ -366,7 +366,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: la prueba Hypothesis (100 iteraciones) pasa en verde.
     - [MUST]
 
-  - [ ] 3.23 Matriz de permisos aplicada a todas las rutas
+  - [x] 3.23 Matriz de permisos aplicada a todas las rutas
     - Aplicar `require_student_self`/`require_mentor_for` a todos los routers existentes (3.8-3.21) y bloquear que un estudiante invoque rutas de mentor y viceversa (403 genérico).
     - Requisitos: REQ-01 (AC2, AC3), tabla de matriz de permisos de design.md
     - Dependencias: 3.8, 3.10, 3.12, 3.14, 3.16, 3.17, 3.18, 3.21
