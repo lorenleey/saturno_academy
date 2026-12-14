@@ -498,7 +498,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: la prueba Hypothesis (100 iteraciones) pasa en verde.
     - [MUST]
 
-  - [ ] 4.17 Aislamiento del motor respecto a datos personales sensibles
+  - [x] 4.17 Aislamiento del motor respecto a datos personales sensibles
     - Garantizar en código y pruebas que `evaluate` nunca recibe necesidades funcionales, disponibilidad, preferencias ni intereses como hechos, y que no existen reglas sobre salud/personalidad/inteligencia.
     - Requisitos: REQ-25 (AC... aislamiento del motor), RN-09, RN-10, RN-11
     - Dependencias: 4.12
