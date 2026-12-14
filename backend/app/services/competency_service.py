@@ -14,13 +14,14 @@ from app.schemas.profile import (
     DeclaredCompetencyIn,
     DeclaredCompetencyUpdateIn,
 )
-from app.services.experience_service import ahora_iso
+from app.core.tiempo import ahora_iso
+from app.services import conflict_service
 from app.services.profile_service import build_declaradas
 
 MSG_SIN_DECLARADAS = "Todavía no has declarado competencias."
 
 
-def _salida(fila: sqlite3.Row) -> CompetenciaDeclaradaOut:
+def _salida(db: sqlite3.Connection, estudiante_id: int, fila: sqlite3.Row) -> CompetenciaDeclaradaOut:
     return CompetenciaDeclaradaOut(
         id=fila["id"],
         competencia=CompetenciaRefOut(
@@ -28,6 +29,7 @@ def _salida(fila: sqlite3.Row) -> CompetenciaDeclaradaOut:
         ),
         nivel=fila["nivel"],
         meta=DataItemMeta(origen="declarado", creado_en=fila["fecha_origen"], modificado_en=fila["modificado_en"]),
+        conflicto=conflict_service.conflictos_por_competencia(db, estudiante_id).get(fila["competencia_id"]),
     )
 
 
@@ -46,23 +48,27 @@ def declare(db: sqlite3.Connection, estudiante_id: int, entrada: DeclaredCompete
         )
     if experiencia_repo.existe_declarada(db, estudiante_id, entrada.competencia_id):
         raise conflicto("Ya has declarado esta competencia")
-    nuevo_id = experiencia_repo.insert_declarada(
-        db, estudiante_id, entrada.competencia_id, entrada.nivel, ahora_iso()
-    )
+    ahora = ahora_iso()
+    nuevo_id = experiencia_repo.insert_declarada(db, estudiante_id, entrada.competencia_id, entrada.nivel, ahora)
+    conflict_service.sincronizar(db, estudiante_id, entrada.competencia_id, ahora)
     db.commit()
-    return _salida(experiencia_repo.get_declarada(db, estudiante_id, nuevo_id))
+    return _salida(db, estudiante_id, experiencia_repo.get_declarada(db, estudiante_id, nuevo_id))
 
 
 def update_declared(
     db: sqlite3.Connection, estudiante_id: int, declarada_id: int, entrada: DeclaredCompetencyUpdateIn
 ) -> CompetenciaDeclaradaOut:
-    if experiencia_repo.get_declarada(db, estudiante_id, declarada_id) is None:
+    anterior = experiencia_repo.get_declarada(db, estudiante_id, declarada_id)
+    if anterior is None:
         raise no_encontrado()
     ahora = ahora_iso()
     experiencia_repo.update_declarada(db, declarada_id, entrada.nivel, ahora)
     experiencia_repo.registrar_modificacion(db, "competencias_declaradas", estudiante_id, ahora)
+    conflict_service.sincronizar(
+        db, estudiante_id, anterior["competencia_id"], ahora, nivel_declarado_cambiado=anterior["nivel"] != entrada.nivel
+    )
     db.commit()
-    return _salida(experiencia_repo.get_declarada(db, estudiante_id, declarada_id))
+    return _salida(db, estudiante_id, experiencia_repo.get_declarada(db, estudiante_id, declarada_id))
 
 
 def delete_declared(db: sqlite3.Connection, estudiante_id: int, declarada_id: int) -> None:

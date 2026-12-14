@@ -12,6 +12,7 @@ import sqlite3
 from app.core.errors import no_encontrado
 from app.repositories import perfil_repo, usuario_repo
 from app.schemas.auth import UsuarioOut
+from app.services import conflict_service
 from app.schemas.common import DataItemMeta
 from app.schemas.profile import (
     CATEGORIAS_OPCIONALES,
@@ -132,6 +133,7 @@ def build_experiences(db: sqlite3.Connection, filas: list[sqlite3.Row]) -> list[
 
 
 def build_declaradas(db: sqlite3.Connection, estudiante_id: int) -> list[CompetenciaDeclaradaOut]:
+    conflictos = conflict_service.conflictos_por_competencia(db, estudiante_id)
     return [
         CompetenciaDeclaradaOut(
             id=f["id"],
@@ -140,6 +142,7 @@ def build_declaradas(db: sqlite3.Connection, estudiante_id: int) -> list[Compete
             meta=DataItemMeta(
                 origen="declarado", creado_en=f["fecha_origen"], modificado_en=f["modificado_en"]
             ),
+            conflicto=conflictos.get(f["competencia_id"]),
         )
         for f in perfil_repo.list_competencias_estudiante(db, estudiante_id, "declarada")
     ]
@@ -155,6 +158,7 @@ def build_acreditadas(db: sqlite3.Connection, estudiante_id: int) -> list[Compet
     """
     salida: list[CompetenciaAcreditadaOut] = []
     vistas: set[int] = set()
+    conflictos = conflict_service.conflictos_por_competencia(db, estudiante_id)
     for f in perfil_repo.list_acreditadas(db, estudiante_id):
         if f["id"] in vistas:  # una acreditada con varias evidencias se muestra una vez
             continue
@@ -177,6 +181,7 @@ def build_acreditadas(db: sqlite3.Connection, estudiante_id: int) -> list[Compet
                     modificado_en=f["modificado_en"],
                     estado="acreditada",
                 ),
+                conflicto=conflictos.get(f["competencia_id"]),
             )
         )
     return salida
@@ -360,6 +365,7 @@ def get_student_profile(db: sqlite3.Connection, estudiante_id: int) -> StudentPr
         preferencias_aprendizaje=preferencias,
         necesidades_funcionales=necesidades,
         autoevaluaciones=build_autoevaluaciones(db, estudiante_id),
+        conflictos=conflict_service.list_conflicts(db, estudiante_id),
         visibilidad=build_visibilidad(db, estudiante_id),
         ausencias=ausencias,
     )

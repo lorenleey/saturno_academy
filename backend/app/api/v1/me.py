@@ -20,6 +20,7 @@ from app.schemas.profile import (
     AccreditedCompetenciesOut,
     CompetenciaDeclaradaOut,
     CompetenciaInferidaOut,
+    ConflictoOut,
     InferredCompetenciesOut,
     DeclaredCompetenciesOut,
     DeclaredCompetencyIn,
@@ -33,6 +34,7 @@ from app.schemas.profile import (
 from app.services import (
     accreditation_service,
     competency_service,
+    conflict_service,
     experience_service,
     inference_service,
     mentor_service,
@@ -156,6 +158,16 @@ def delete_declared(
 ) -> Response:
     competency_service.delete_declared(db, user.id, declared_id)
     return Response(status_code=204)
+
+
+@router.post("/conflicts/{conflict_id}/mark-reviewed", response_model=ConflictoOut)
+def mark_conflict_reviewed(
+    conflict_id: int,
+    user: CurrentUser = Depends(require_student_self),
+    db: sqlite3.Connection = Depends(get_db),
+):
+    """Marca un conflicto como revisado por el estudiante. No lo resuelve ni cambia ningun dato."""
+    return conflict_service.mark_reviewed(db, user.id, conflict_id)
 
 
 @router.get("/competencies/inferred", response_model=InferredCompetenciesOut)

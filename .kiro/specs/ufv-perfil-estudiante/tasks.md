@@ -484,7 +484,7 @@ Todo lo demás (resto de pantallas, privacidad avanzada, historial, pruebas P0 e
     - Criterio de finalización: la prueba Hypothesis (100 iteraciones) pasa en verde.
     - [MUST]
 
-  - [ ] 4.15 Detección de conflicto_competencia
+  - [x] 4.15 Detección de conflicto_competencia
     - Implementar la detección de conflicto solo entre una competencia `declarada` y otra `acreditada` con `nivel` incompatible, y `POST /me/conflicts/{id}/mark-reviewed`.
     - Requisitos: REQ-22 (AC4), RN-20
     - Dependencias: 4.13, 3.17, 3.18

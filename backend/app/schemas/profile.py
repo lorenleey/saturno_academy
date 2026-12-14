@@ -324,5 +324,6 @@ class StudentProfileOut(BaseModel):
     preferencias_aprendizaje: PreferenciasAprendizajeOut | None
     necesidades_funcionales: list[NecesidadFuncionalOut]
     autoevaluaciones: list[AutoevaluacionOut]
+    conflictos: list[ConflictoOut]
     visibilidad: dict[str, bool]
     ausencias: list[str]
