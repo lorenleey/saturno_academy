@@ -285,7 +285,8 @@ def test_daniel_rechazada_no_vuelve_sin_evidencia_nueva_relevante(client, auth, 
     i = _de(client, h, "Gestión_de_proyectos")
     assert i["id"] == ident and i["estado_inferencia"] == "rechazada"
     assert [x for x in _inferidas(client, h) if x["estado_inferencia"] == "pendiente"] == []
-    assert len(i["evidencias"]) == 1  # no se anade la evidencia menor a una rechazada
+    # Lo que se congela es la decision, no el contenido: la evidencia menor SI se registra
+    assert len(i["evidencias"]) == 2 and i["nuevas_evidencias"] is False
     assert sql(db_path, "SELECT accion FROM inferencia_evento WHERE competencia_estudiante_id = ? ORDER BY id", (ident,)) == [("rechazada",)]
 
 

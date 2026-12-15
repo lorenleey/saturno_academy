@@ -141,7 +141,10 @@ def recalcular(db: sqlite3.Connection, estudiante_id: int, ahora: str | None = N
     - crea las propuestas nuevas (``pendiente``);
     - actualiza score, confianza, explicacion y evidencias de las existentes;
     - marca ``nuevas_evidencias`` si hay evidencia nueva o mejorada;
-    - reabre una rechazada solo con evidencia nueva relevante (evento propio);
+    - reabre una rechazada solo con evidencia nueva o mejorada de >= 2 puntos (evento propio);
+      en caso contrario conserva su decision ``rechazada`` pero sincroniza igualmente
+      evidencias, score, confianza y explicacion con las evidencias actuales (lo que se
+      congela es la decision del estudiante, no el contenido);
     - elimina las inferidas que ya no tienen ninguna evidencia sustentante.
     """
     ahora = ahora or ahora_iso()
@@ -162,8 +165,9 @@ def recalcular(db: sqlite3.Connection, estudiante_id: int, ahora: str | None = N
             for e in c.evidencias:
                 inferencia_repo.insert_evidencia_sustentante(db, inferida_id, e, ahora)
             continue
-        if c.congelada:  # rechazada sin evidencia nueva relevante: no se toca
-            continue
+        # Tambien una rechazada que no se reabre (``c.congelada``) se sincroniza: el motor ya
+        # le fija ``estado='rechazada'`` y ``nuevas_evidencias=False``, asi que solo cambia el
+        # contenido (evidencias, score, confianza, explicacion), nunca la decision.
         evidencias_cambiadas = _sincronizar_evidencias(db, fila["id"], c, ahora)
         campos_cambiados = (
             fila["estado_inferencia"] != c.estado_inferencia

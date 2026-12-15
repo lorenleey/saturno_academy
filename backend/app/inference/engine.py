@@ -172,7 +172,10 @@ class Candidato:
     regla_version: int
     #: ``True`` solo en el paso en el que una rechazada se reabre por evidencia nueva relevante.
     reabierta: bool = False
-    #: ``True`` si es una rechazada que NO se reabre: el servicio no debe tocarla.
+    #: ``True`` si es una rechazada que NO se reabre. Lo que se congela es la DECISION del
+    #: estudiante (``estado_inferencia='rechazada'``, sin ``nuevas_evidencias`` ni evento de
+    #: reapertura), NO el contenido: evidencias, score, confianza y explicacion siguen
+    #: reflejando las evidencias actuales y el servicio debe persistirlos.
     congelada: bool = False
 
 
@@ -328,7 +331,11 @@ def _emparejar(hechos: Sequence[Hecho], reglas: Sequence[Regla]) -> dict[int, di
 
 
 def _evidencia_relevante_nueva(evidencias: Sequence[EvidenciaSustentante], previas: Mapping[ClaveEvidencia, int]) -> bool:
-    """Evidencia nueva o mejorada con al menos 2 puntos (reabre una rechazada)."""
+    """Evidencia nueva o mejorada con al menos 2 puntos (reabre una rechazada).
+
+    ``previas`` son las evidencias registradas en la ultima sincronizacion. Que una
+    evidencia desaparezca no cuenta como evidencia nueva.
+    """
     return any(e.puntos >= 2 and e.puntos > previas.get(e.clave, 0) for e in evidencias)
 
 
@@ -345,7 +352,10 @@ def evaluate(
 
     - Sin evidencias (o sin reglas que emparejen) devuelve ``[]``.
     - Una competencia solo aparece si al menos una evidencia concreta la sustenta.
-    - Una rechazada no reaparece salvo evidencia nueva con >= 2 puntos.
+    - Una rechazada conserva su decision (``rechazada``) salvo evidencia NUEVA o MEJORADA
+      con >= 2 puntos respecto a las evidencias ya registradas, que la reabre como
+      ``pendiente``. Su contenido (evidencias, score, confianza, explicacion) se recalcula
+      siempre; quitar una evidencia nunca la reabre.
     - Recalcular con evidencia nueva o mejorada marca ``nuevas_evidencias``.
     """
     hechos = list(facts)
