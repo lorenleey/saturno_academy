@@ -163,8 +163,19 @@ def marcar_evidencias_revisadas(conn: sqlite3.Connection, inferida_id: int) -> N
 
 
 def delete_inferida(conn: sqlite3.Connection, inferida_id: int) -> None:
+    """Elimina una inferida y sus evidencias sustentantes (olvido, REQ-06 AC4).
+
+    Los eventos de confirmacion/rechazo se CONSERVAN desvinculados: solo quedan
+    ``id``, ``accion``, ``fecha`` y ``usuario_id`` (REQ-07 AC4), sin referencia a la
+    competencia. No se guarda ninguna copia de evidencias, explicacion ni puntos.
+    """
     execute(conn, "DELETE FROM inferencia_evidencia WHERE competencia_estudiante_id = ?", (inferida_id,))
-    execute(conn, "DELETE FROM inferencia_evento WHERE competencia_estudiante_id = ?", (inferida_id,))
+    # Se desvincula de forma explicita (ademas de ON DELETE SET NULL) para no depender del PRAGMA.
+    execute(
+        conn,
+        "UPDATE inferencia_evento SET competencia_estudiante_id = NULL WHERE competencia_estudiante_id = ?",
+        (inferida_id,),
+    )
     execute(conn, "DELETE FROM competencia_estudiante WHERE id = ?", (inferida_id,))
 
 
