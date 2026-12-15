@@ -25,3 +25,6 @@ dist/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Estado local de ejecucion de tareas de Kiro (ids de sesion y marcas de tiempo; no es parte de la spec)
+.kiro/specs/**/tasks.meta.json
